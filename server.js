@@ -117,7 +117,7 @@ app.get('/university', async (req, res) => {
     try {
       const hl = await highlights.get(id);
       const sec = hl ? highlights.renderSection(u.name, hl) : '';
-      if (sec) html = html.replace('</main>', sec + '</main>').replace('</head>', '<link href="/css/highlights.css?v=20261204" rel="stylesheet"></head>');
+      if (sec) html = html.replace('</main>', sec + '</main>').replace('</head>', '<link href="/css/highlights.css?v=20261204b" rel="stylesheet"></head>');
     } catch (e) { console.error('highlights on university page:', e.message); }
     try {
       const g = await guide.buildGuide(id);

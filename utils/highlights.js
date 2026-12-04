@@ -103,17 +103,18 @@ const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } ca
 const src = u => `<a class="hl-src" href="${esc(u)}" target="_blank" rel="noopener nofollow">${esc(host(u))}</a>`;
 const SYM = { GBP: '£', USD: '$', EUR: '€', CAD: 'C$', AUD: 'A$' };
 const SCOPE_TR = { world: 'Dünya', national: 'Ülke', employability: 'İstihdam' };
+const numCls = v => (String(v).length > 9 ? 'hl-num hl-num-long' : 'hl-num');
 const scopeTr = s => (s && s.indexOf('subject:') === 0 ? s.slice(8) : (SCOPE_TR[s] || s || ''));
 
 function renderSection(name, h) {
   const d = h && h.data;
   if (!d || !hasContent(d)) return '';
   const tiles = [];
-  d.rankings.slice(0, 4).forEach(r => tiles.push(`<div class="hl-tile"><div class="hl-num">${esc(r.value)}</div><div class="hl-lbl">${esc(r.system)}${r.year ? ' ' + esc(r.year) : ''}${scopeTr(r.scope) ? ' · ' + esc(scopeTr(r.scope)) : ''}</div>${src(r.source_url)}</div>`));
+  d.rankings.slice(0, 4).forEach(r => tiles.push(`<div class="hl-tile"><div class="${numCls(r.value)}">${esc(r.value)}</div><div class="hl-lbl">${esc(r.system)}${r.year ? ' ' + esc(r.year) : ''}${scopeTr(r.scope) ? ' · ' + esc(scopeTr(r.scope)) : ''}</div>${src(r.source_url)}</div>`));
   const er = d.outcomes.employment_rate, ge = d.outcomes.graduate_earnings;
-  if (er) tiles.push(`<div class="hl-tile"><div class="hl-num">${esc(er.value)}</div><div class="hl-lbl">Mezun istihdamı${er.year ? ' · ' + esc(er.year) : ''}${er.definition ? '<br><span class="hl-def">' + esc(er.definition) + '</span>' : ''}</div>${src(er.source_url)}</div>`);
+  if (er) tiles.push(`<div class="hl-tile"><div class="${numCls(er.value)}">${esc(er.value)}</div><div class="hl-lbl">Mezun istihdamı${er.year ? ' · ' + esc(er.year) : ''}${er.definition ? '<br><span class="hl-def">' + esc(er.definition) + '</span>' : ''}</div>${src(er.source_url)}</div>`);
   if (ge) tiles.push(`<div class="hl-tile"><div class="hl-num">${esc((SYM[ge.currency] || ge.currency + ' ') + ge.amount.toLocaleString('tr-TR'))}</div><div class="hl-lbl">Mezun kazancı${ge.year ? ' · ' + esc(ge.year) : ''}${ge.definition ? '<br><span class="hl-def">' + esc(ge.definition) + '</span>' : ''}</div>${src(ge.source_url)}</div>`);
-  d.innovation.slice(0, 3).forEach(x => tiles.push(`<div class="hl-tile"><div class="hl-num">${esc(x.value)}</div><div class="hl-lbl">${esc(x.label_tr)}${x.note ? '<br><span class="hl-def">' + esc(x.note) + '</span>' : ''}</div>${src(x.source_url)}</div>`));
+  d.innovation.slice(0, 3).forEach(x => tiles.push(`<div class="hl-tile"><div class="${numCls(x.value)}">${esc(x.value)}</div><div class="hl-lbl">${esc(x.label_tr)}${x.note ? '<br><span class="hl-def">' + esc(x.note) + '</span>' : ''}</div>${src(x.source_url)}</div>`));
   const facts = [];
   if (d.facts.founded) facts.push(`Kuruluş: ${d.facts.founded}`);
   if (d.facts.students_total) facts.push(`${d.facts.students_total.toLocaleString('tr-TR')} öğrenci`);
