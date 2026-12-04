@@ -135,8 +135,8 @@
       <span class="pe-eyebrow" id="heroBadge"><i class="bi bi-globe-americas"></i> <span data-i18n="h.badge">Türkiye'nin Yurt Dışı Eğitim Platformu</span></span>
       <h1 data-i18n-html="h.title">Hayalindeki Üniversiteyi<br>Yurt Dışında Bul</h1>
       <p class="lead" data-i18n="h.sub">Yurt dışında okumak istiyorsun ama nereden başlayacağını bilmiyor musun? Biz yardımcı olalım.</p>
-      <form class="search-bar" role="search" onsubmit="event.preventDefault();onSearch()">
-        <input type="search" id="searchInput" data-i18n-ph="h.search.ph" placeholder="Okumak istediğin bölümü veya üniversite adını yaz…" autocomplete="off" aria-label="Üniversite veya bölüm ara" oninput="onSearch()">
+      <form class="search-bar" role="search" action="/programs" method="get">
+        <input type="search" id="searchInput" name="q" data-i18n-ph="h.search.ph" placeholder="Okumak istediğin bölümü veya üniversite adını yaz…" autocomplete="off" aria-label="Üniversite veya bölüm ara" required>
         <button type="submit" aria-label="Ara"><i class="bi bi-search"></i> <span data-i18n="h.search.btn">Ara</span></button>
       </form>
       <div class="hero-actions">

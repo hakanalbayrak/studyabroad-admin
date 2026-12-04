@@ -176,7 +176,7 @@ const fill = (s, tokens) => { const miss = []; const out = String(s || '').repla
 // Each returns Markdown or null (null = not enough data, the question stays hidden).
 const bullets = a => a.map(x => `- ${x}`).join('\n');
 const has = v => v != null && v !== '' && !(Array.isArray(v) && !v.length);
-const uniLink = c => `[${c.short} sayfasındaki tüm programlar](/university?id=${c.e.id})`;
+const uniLink = c => `[${c.short || (c.t && c.t.short) || (c.e && c.e.name) || 'Üniversite'} sayfasındaki tüm programlar](/university?id=${c.e.id})`;
 
 const DEFAULTS = {
   admit(c) {

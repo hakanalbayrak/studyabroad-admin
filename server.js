@@ -59,6 +59,7 @@ app.get(['/', '/index.html'], (req, res) => res.sendFile(path.join(__dirname, 'p
 app.get(['/portal', '/portal/'], (req, res) => res.sendFile(path.join(__dirname, 'public/portal/index.html')));
 app.get(['/affiliate', '/affiliate/'], (req, res) => res.sendFile(path.join(__dirname, 'public/affiliate/index.html')));
 app.get(['/admin', '/admin/'], (req, res) => res.sendFile(path.join(__dirname, 'public/admin/index.html')));
+app.get('/test.html', (req, res) => res.redirect(301, '/test'));
 app.get(/^\/[\w\/-]+\.html$/, (req, res, next) => {
   const f = path.resolve(__dirname, 'public', '.' + req.path);
   if (!f.startsWith(path.resolve(__dirname, 'public') + path.sep) || !fs.existsSync(f)) return next();
@@ -91,7 +92,7 @@ app.get('/university', async (req, res) => {
        WHERE e.id = ? AND e.status != 'inactive'`,
       [id]
     );
-    if (!u) return res.sendFile(path.join(__dirname, 'public/university.html'));
+    if (!u) return res.status(404).sendFile(path.join(__dirname, 'public/404.html'));
 
     if (!universityHtmlCache) universityHtmlCache = fs.readFileSync(path.join(__dirname, 'public/university.html'), 'utf8');
     const title = `${u.name} — PANELEDU`;
