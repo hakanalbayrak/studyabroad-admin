@@ -14,6 +14,7 @@ const blog = require('./utils/blog');
 app.use(chromeMiddleware);
 // Blog is rendered from content/blog/*.md; it must precede express.static (public/blog/ exists).
 const guide = require('./utils/guide');
+const highlights = require('./utils/highlights');
 const guidePosts = async () => { try { return [...await guide.listPublished(), ...await guide.listPublishedExams(), ...await guide.listPublishedRoutes(), ...await guide.listPublishedPathways()]; } catch (e) { console.error('guide list:', e.message); return []; } };
 app.get('/blog', async (req, res) => res.type('html').set('Cache-Control', 'public, max-age=300').send(blog.renderIndex(req.query, await guidePosts())));
 app.get('/blog/feed.xml', async (req, res) => res.type('application/rss+xml').send(blog.renderFeed(await guidePosts())));
@@ -113,6 +114,11 @@ app.get('/university', async (req, res) => {
       `<meta name="twitter:description" content="${htmlEsc(desc)}">`,
     ].filter(Boolean).join('\n  ');
     let html = universityHtmlCache.replace('<title>University — PANELEDU</title>', meta);
+    try {
+      const hl = await highlights.get(id);
+      const sec = hl ? highlights.renderSection(u.name, hl) : '';
+      if (sec) html = html.replace('</main>', sec + '</main>').replace('</head>', '<link href="/css/highlights.css?v=20261204" rel="stylesheet"></head>');
+    } catch (e) { console.error('highlights on university page:', e.message); }
     try {
       const g = await guide.buildGuide(id);
       if (g) html = html.replace('</main>', guide.renderUniversitySection(g) + '</main>').replace('</head>', '<link href="/css/guide.css?v=20261016" rel="stylesheet"></head>');
@@ -720,6 +726,26 @@ app.get('/api/public/universities/:id', async (req, res) => {
 
 // Paginated, server-filtered program search used by /programs.
 // ── University guides (public JSON for agents; admin editing) ───────────────
+// School highlights ("Neden bu okul?"): public JSON (published only) + admin bulk write / review
+app.get('/api/public/universities/:id/highlights', async (req, res) => {
+  try {
+    const h = await highlights.get(parseInt(req.params.id));
+    if (!h) return res.status(404).json({ error: 'No published highlights for this university.' });
+    res.set('Cache-Control', 'public, max-age=300'); res.json(h);
+  } catch (e) { res.status(500).json({ error: e.message }); }
+});
+app.get('/api/admin/highlights', requireRole('admin'), async (req, res) => {
+  try { res.json(await highlights.listAll()); } catch (e) { res.status(500).json({ error: e.message }); }
+});
+app.get('/api/admin/highlights/:id', requireRole('admin'), async (req, res) => {
+  try { res.json(await highlights.get(parseInt(req.params.id), { includeDraft: true }) || {}); } catch (e) { res.status(500).json({ error: e.message }); }
+});
+app.put('/api/admin/highlights', requireRole('admin'), async (req, res) => {
+  try { res.json({ ok: true, saved: await highlights.setMany((req.body || {}).items) }); } catch (e) { res.status(500).json({ error: e.message }); }
+});
+app.patch('/api/admin/highlights/:id', requireRole('admin'), async (req, res) => {
+  try { await highlights.setStatus(parseInt(req.params.id), (req.body || {}).status); res.json({ ok: true }); } catch (e) { res.status(500).json({ error: e.message }); }
+});
 app.get('/api/public/universities/:id/guide', async (req, res) => {
   try {
     const g = await guide.buildGuide(parseInt(req.params.id));

@@ -1,0 +1,21 @@
+/* "Neden bu okul?" section on the university page (Campus Pop tokens) */
+.hl-sec .hl-h { font-size: 1.45rem; margin: 0 0 8px; }
+.hl-sum { font-size: 1.02rem; max-width: 68ch; margin: 0 0 12px; }
+.hl-h3 { font-size: 1.02rem; margin: 22px 0 8px; }
+.hl-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+.hl-chip { background: var(--surface-2); border: 1px solid var(--line-soft); border-radius: 999px; padding: 3px 10px; font-size: .8rem; font-weight: 600; }
+.hl-chip-co { background: var(--mist); }
+.hl-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
+.hl-tile { background: var(--surface); border: var(--bw) solid var(--line); border-radius: var(--r-s); padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.hl-num { font-family: var(--f-display); font-weight: 800; font-size: 1.5rem; line-height: 1.1; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.hl-lbl { font-size: .82rem; font-weight: 600; color: var(--text); }
+.hl-def { font-weight: 400; color: var(--muted); font-size: .76rem; }
+.hl-src { font-size: .72rem; color: var(--muted); text-decoration: underline; overflow-wrap: anywhere; }
+.hl-src:hover, .hl-src:focus-visible { color: var(--accent); }
+.hl-list { margin: 0; padding-left: 1.15rem; display: grid; gap: 6px; max-width: 78ch; }
+.hl-list li { overflow-wrap: anywhere; }
+.hl-emp { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 0 0 10px; }
+.hl-more { margin-top: 16px; }
+.hl-more summary { cursor: pointer; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+.hl-note { color: var(--muted); font-size: .78rem; margin: 18px 0 0; max-width: 78ch; }
+@media (max-width: 600px) { .hl-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } .hl-num { font-size: 1.25rem; } }
