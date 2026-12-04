@@ -1,6 +1,48 @@
 # Roadmap
 
-## Priorities (decided 2026-10-09)
+## Roadmap v2 (2026-12-04): to the next level
+
+Merged from the earlier priorities (2026-10-09), TODO.md, and the UI/UX review of 2026-12-04 (`docs/UIUX_REVIEW.md`, item numbers C-n refer to it). Order inside a phase is the order of work. "Owner" marks what needs the owner; everything else can be built in a Claude session.
+
+**North star:** a Turkish student or parent finds the right programme in Turkish, trusts the people behind the site, and applies or leaves a contact in one sitting. Today the visual layer is good; search, data presentation and trust hold applications back.
+
+### Phase 0: prove the money path (this week)
+1. **Owner:** one real application end to end (shortcut and funnel, on a phone), transcript upload, admin Applications and Doc Review, one real email per template. Still the only path that earns money and still untested since the 2026-10-09 restyle.
+2. Analytics with funnel events (search, filter, card apply click, form start, submit, lead), privacy-friendly and self-hosted (C-20). Without it nothing below can be measured.
+3. One-hour fixes: home hero search goes to `/programs?q=` (C-2); "undefined" in guide articles (C-14); UK/Ireland label (C-13); English titles on login/register (C-17); real 404 for missing universities (C-8); `/test.html` redirect.
+4. **Owner (hosting):** allow GPTBot, ClaudeBot, PerplexityBot in the cPanel WAF; they get 403 although robots.txt and llms.txt invite them (C-3).
+
+### Phase 1: findability and trust (2 to 3 weeks)
+5. Turkish search: TR to EN subject synonyms, search in `field`, typo tolerance, zero-result suggestions (C-1).
+6. Trust pack (C-6): one server-side source for the three headline stats; company block with legal name, address, phone, WhatsApp (**Owner** supplies); KVKK notice next to every submit (**Owner**: text from counsel); "what happens after you apply" box; advisor faces (**Owner** supplies).
+7. Fees you can compare: normalised fee column for filter and sort, rounded display, one currency on every budget control (C-5). Keep filling the 6,838 empty fees (admin Fee Gaps, `docs/FEE_GAPS.md`).
+8. Turkish card facts: duration, intake, language, country through i18n; requirement summaries from Turkish templates (C-4). Curate the field filter into 10 to 12 Turkish groups (C-9).
+9. Application form: 4 required fields then submit, optional profile after; level-aware test questions; inline validation; autocomplete (C-12).
+10. Match results get "Başvur", "Listemi e-postama gönder", "Kaydet" (C-7). English test asks for the e-mail at the result step (C-21).
+11. University page: sticky phone bar "Başvur / Soru sor", facts strip from programme data, Turkish meta description (C-10, C-11, C-28). The sourced "Neden bu okul?" section (school highlights, live since 2026-12-04) continues until all 477 degree institutions are covered.
+
+### Phase 2: the missing middle of the funnel (1 to 2 months)
+12. Save / shortlist on programme and university cards, synced to the portal's existing "Kaydedilenler" (C-7).
+13. Programme detail pages with slugs: fees, Turkish requirements, intake, apply CTA, related programmes; about 40k indexable pages (bet 1). University slugs alongside.
+14. Programme comparison (2 to 4 side by side) with a shareable link; parent summary page per shortlist with yearly total in TRY (bets 2 and 9).
+15. Persistent personal matching: saved wizard profile, "Uygun / Kısmen uygun" badge on every card, prefilled application (bet 3).
+16. **Payments** for application / pre-acceptance fees. **Owner:** provider decision first.
+17. Performance hygiene: server-render the first 24 cards, featured-only universities endpoint, Cache-Control via `.htaccess`, per-language i18n bundle, 44 px tap targets (C-16, C-18, C-19).
+
+### Phase 3: content and scale (ongoing)
+18. Turkish content engine: country guides, cost of living, scholarship lists, admission guides for the top 50 schools from the existing guide system; per-programme guide pages for NL/BE; Boswell-Beta guide; the other 21 German schools (bet 5).
+19. Social proof: placed-student stories with consent, partner badges, response-time promise, reviews (bet 4). **Owner** supplies material.
+20. **AI data agent** (Epic 8 part 2) so fees, deadlines and requirements stay current without manual passes. **Owner:** partner-school list first.
+21. Turkish-first data layer (`*_tr` columns or a translation cache), real EN URLs with hreflang only if the English audience matters (bet 6).
+22. Staff console: modular admin with server-side search, lead pipeline with response timers, Turkish UI, HttpOnly cookie sessions instead of tokens in localStorage (C-31, C-32, bet 8).
+23. Data completeness backlog: logos (about 158 missing) and websites (21), Imperial/UCL and UK pathway-partner imports, official-page links for about 19,000 programmes, STEM weak spots, Twente Pathway last intake, Shorelight Turkey rules, Constructor fees (**Owner**), Maastricht AP Calculus (**Owner**), Pathway category merge (**Owner** decision).
+
+### What we deliberately do not do now
+- WordPress integration (dropped 2026-10-09).
+- Scraping personal LinkedIn profiles for career data: login-walled, against its terms, and personal data. Career paths come from institutional reports and official statistics, without names.
+- Bypassing CAPTCHAs or bot protection on school sites; blocked pages go to a human or stay empty.
+
+## Priorities (decided 2026-10-09, superseded by Roadmap v2 above)
 
 1. **Verify the money path** (do next): submit one test application end to end (shortcut and funnel mode, including a phone), confirm it shows correctly in the admin Applications and Doc Review sections, upload a transcript from a phone, send one real email of each restyled template, and open/edit one entity in the admin panel. The apply form, admin panel and emails were all restyled on 2026-10-09, and this is the only path that earns money.
 2. **Finish checking everything, then build the AI data agent** (Epic 8 part 2): partner-school list from the owner first; the review queue already exists.
@@ -1735,3 +1777,10 @@ Check: (1) The catalogue's existing INTO Manchester / London fees are 1.5-2x INT
 ## 2026-11-25 — Staff proposals + course-page fees (UK/US)
 - Staff-only proposal basket extended (admin + advisor only; visitors get 401): proposals can be saved server-side (`staff_proposals`, `/api/proposals`), reopened with current fees, PDF now carries the official application fee and official English scores (never the agency note), "Teklife ekle" button on university pages (`public/js/proposal-basket.js`).
 - Course-page fee reading for 38 UK/US institutions (8 agents): 346 more programmes got a fee only where the exact course (or a uniform level, e.g. Leeds Beckett bachelor, 65 pages) was read. Banded institutions are not extrapolated. Still empty: 143 institutions / 6,838 programmes; blocked sites (Cardiff, Hertfordshire, Durham, City St George's, QUB, NTU, Sheffield, Birmingham, Essex) are listed as Part C in `public/agent/tasks.json` for the Mac mini session.
+
+## 2026-12-04 — School highlights, Fee Gaps docs, UI/UX review
+- **School highlights** ("Neden bu okul?"): `utils/highlights.js`, table `entity_highlights`, `public/css/highlights.css`; server-rendered on the university page; public JSON `GET /api/public/universities/:id/highlights`; admin `GET/PUT /api/admin/highlights`, `PATCH /api/admin/highlights/:id`. Every shown figure carries its source link; items without an http(s) source are dropped at write time; no person names (heuristic review list + deny list in the working folder).
+- Data so far: College Scorecard bulk file (Nov 2026 release) for 140 US institutions (median earnings 10 years after entry, 6-year graduation rate), plus agent research for the first batches (rankings, graduate outcomes, employers, anonymised career paths, innovation figures). Only medium/high-confidence research is published; Wikipedia-sourced rankings are dropped. Research runs in waves of 10 agents x 4 institutions (Sonnet, medium effort: default effort produced about 3 tool calls per school and empty outcomes).
+- Known limits: QS and Complete University Guide pages return 403 to agents, so many QS ranks are missing; UK earnings mostly absent (HESA 403); some schools' own sites block agents.
+- Possible duplicate entity: "University of Manchester" (444) and "The University of Manchester" (347).
+- `docs/FEE_GAPS.md` (how to use admin Fee Gaps), `docs/UIUX_REVIEW.md` (review with evidence, 15 ranked improvements, 9 bigger bets).

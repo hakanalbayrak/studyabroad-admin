@@ -1,8 +1,10 @@
 # TODO — studyabroad-admin / paneledu.com
 
-Updated 2026-12-04. `[ ]` open, `[x]` done. "Owner" = needs the owner; "Claude" = can be done in a Claude session without input. Details and history are in ROADMAP.md; reminders are in REMINDERS.md.
+Updated 2026-12-04 (evening). Work order follows **Roadmap v2** at the top of ROADMAP.md. `[ ]` open, `[x]` done. "Owner" = needs the owner; "Claude" = can be done in a Claude session without input. Details and history are in ROADMAP.md; reminders are in REMINDERS.md.
 
 ## 1. Owner (needs a decision or a manual action)
+- [ ] **Hosting:** allow GPTBot, ClaudeBot and PerplexityBot in the cPanel WAF (they get 403 today).
+- [ ] **Trust pack inputs:** legal company name, address, phone, WhatsApp number, advisor photos; KVKK notice text for forms.
 - [ ] **Money path test**: submit one real application end to end (shortcut and funnel mode, on a phone), upload a transcript from the phone, check it in admin Applications and Doc Review, send one real email of each template, open/edit one entity in admin. This is the only path that earns money.
 - [ ] **Payments**: choose the provider for application / pre-acceptance fees (nothing can be built before this).
 - [ ] **AI data agent (Epic 8 part 2)**: give the partner-school list; the review queue already exists.
@@ -17,7 +19,17 @@ Updated 2026-12-04. `[ ]` open, `[x]` done. "Owner" = needs the owner; "Claude" 
 - [ ] **/modern-web-guidance** website analysis: run in a new session (the skill is not available in this one).
 
 ## 2. Claude (can be done without the owner)
-- [ ] Write real README/DEPLOYMENT notes for the new admin Fee Gaps section and staff proposals (short).
+- [ ] **Phase 0 quick fixes** (Roadmap v2 item 3): hero search to `/programs?q=`, "undefined" in guides, UK/Ireland label, login/register titles, real 404, `/test.html` redirect.
+- [ ] **Analytics** with funnel events (Roadmap v2 item 2).
+- [ ] **Turkish search** (synonyms, `field`, suggestions).
+- [ ] **Fee normalisation** for filter/sort and rounded display.
+- [ ] **Turkish card facts** and curated field filter.
+- [ ] **Application form** shortening; match results actions; English test e-mail at result.
+- [ ] **University page**: sticky bar, facts strip, Turkish meta.
+- [ ] **School highlights**: finish research waves for the remaining institutions (about 90 batches of 4 left on 2026-12-04), re-run low-confidence ones.
+- [ ] Save/shortlist, programme detail pages, comparison, persistent matching (Phase 2).
+- [x] Fee Gaps documentation (`docs/FEE_GAPS.md`).
+- [ ] Short documentation for staff proposals (Fee Gaps doc is done).
 - [ ] UK/US course-page fees: read the per-course fees of the blocked institutions (Cardiff, Hertfordshire, Durham, City St George's, QUB, Nottingham Trent, Sheffield, Birmingham, Essex) once a browser session is available (Part C in `public/agent/tasks.json`).
 - [ ] Application fees: 168 of 410 school/level units still have no official application fee (most schools do not publish it); re-check on request.
 - [ ] Logos: about 158 institutions have none; 21 entities have no website URL (Shorelight Accelerators, TOP Tech, MUDT, DIFC, UCD ISC, European School of Economics Milan/Florence/Rome, Ascencia Malta/Valencia, ECFY, Centre of Entertainment Arts).
