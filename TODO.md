@@ -19,14 +19,15 @@ Updated 2026-12-04 (evening). Work order follows **Roadmap v2** at the top of RO
 - [ ] **/modern-web-guidance** website analysis: run in a new session (the skill is not available in this one).
 
 ## 2. Claude (can be done without the owner)
-- [ ] **Phase 0 quick fixes** (Roadmap v2 item 3): hero search to `/programs?q=`, "undefined" in guides, UK/Ireland label, login/register titles, real 404, `/test.html` redirect.
+- [x] **Phase 0 quick fixes** done 2026-12-04 (only `/test.html` redirect left: needs `.htaccess`).
 - [ ] **Analytics** with funnel events (Roadmap v2 item 2).
 - [ ] **Turkish search** (synonyms, `field`, suggestions).
 - [ ] **Fee normalisation** for filter/sort and rounded display.
 - [ ] **Turkish card facts** and curated field filter.
 - [ ] **Application form** shortening; match results actions; English test e-mail at result.
 - [ ] **University page**: sticky bar, facts strip, Turkish meta.
-- [ ] **School highlights**: finish research waves for the remaining institutions (about 90 batches of 4 left on 2026-12-04), re-run low-confidence ones.
+- [x] **School highlights** research finished 2026-12-04 (all 114 batches).
+- [ ] School highlights: re-research the low-confidence institutions with a real browser; merge duplicate Manchester entities (444 / 347).
 - [ ] Save/shortlist, programme detail pages, comparison, persistent matching (Phase 2).
 - [x] Fee Gaps documentation (`docs/FEE_GAPS.md`).
 - [ ] Short documentation for staff proposals (Fee Gaps doc is done).
