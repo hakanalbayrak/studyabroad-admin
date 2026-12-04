@@ -959,7 +959,13 @@ app.get('/api/public/programs/search', async (req, res) => {
       'fee-desc': 'p.tuition_fee IS NULL, p.tuition_fee DESC, e.name, p.name',
       qs: 'e.qs_rank IS NULL, e.qs_rank, e.name, p.name',
     };
-    const order = SORT[req.query.sort] || 'e.featured DESC, e.qs_rank IS NULL, e.qs_rank, e.name, p.name';
+    let order = SORT[req.query.sort] || 'e.featured DESC, e.qs_rank IS NULL, e.qs_rank, e.name, p.name';
+    // With a text query and no explicit sort, programmes whose NAME matches every term group come first.
+    const orderVals = [];
+    if (ex.groups.length && !SORT[req.query.sort]) {
+      const conds = ex.groups.map(g => '(' + g.map(term => { orderVals.push('%' + String(term).trim().replace(/[\\%_]/g, m => '\\' + m) + '%'); return 'p.name LIKE ?'; }).join(' OR ') + ')');
+      order = 'CASE WHEN ' + conds.join(' AND ') + ' THEN 0 ELSE 1 END, ' + order;
+    }
     const from = `FROM programs p
       JOIN program_types pt ON pt.id = p.program_type_id
       JOIN entity_locations el ON el.id = p.entity_location_id
@@ -974,7 +980,7 @@ app.get('/api/public/programs/search', async (req, res) => {
       `SELECT p.*, pt.name AS type_name, pt.category AS type_category,
               e.id AS university_id, e.name AS university_name, e.logo_url AS university_logo_url,
               e.website_url AS university_website_url, e.qs_rank, e.the_rank, el.city, el.country
-       ${from} ORDER BY ${order} LIMIT ? OFFSET ?`, [...vals, per, (page - 1) * per]);
+       ${from} ORDER BY ${order} LIMIT ? OFFSET ?`, [...vals, ...orderVals, per, (page - 1) * per]);
     res.set('Cache-Control', 'public, max-age=60');
     res.json({ total, page, per, capped: all && total > ALL_CAP, interpreted: ex.interpreted, items });
   } catch (e) { res.status(500).json({ error: e.message }); }
