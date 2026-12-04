@@ -15,6 +15,7 @@ app.use(chromeMiddleware);
 // Blog is rendered from content/blog/*.md; it must precede express.static (public/blog/ exists).
 const guide = require('./utils/guide');
 const highlights = require('./utils/highlights');
+const searchTerms = require('./utils/searchTerms');
 const guidePosts = async () => { try { return [...await guide.listPublished(), ...await guide.listPublishedExams(), ...await guide.listPublishedRoutes(), ...await guide.listPublishedPathways()]; } catch (e) { console.error('guide list:', e.message); return []; } };
 app.get('/blog', async (req, res) => res.type('html').set('Cache-Control', 'public, max-age=300').send(blog.renderIndex(req.query, await guidePosts())));
 app.get('/blog/feed.xml', async (req, res) => res.type('application/rss+xml').send(blog.renderFeed(await guidePosts())));
@@ -155,7 +156,7 @@ app.get('/acceptance', (req, res) => {
 });
 
 app.get('/test', (req, res) => {
-  res.sendFile(path.join(__dirname, 'public/test.html'));
+  res.sendFile(path.join(__dirname, 'pages/test.html'));
 });
 
 
@@ -926,9 +927,16 @@ app.get('/api/public/programs/search', async (req, res) => {
     const where = ['p.status = "active"', 'e.status != "inactive"'];
     const vals = [];
     const q = String(req.query.q || '').trim().slice(0, 100);
-    if (q) {
-      const like = '%' + q.replace(/[\\%_]/g, m => '\\' + m) + '%';
-      where.push('(p.name LIKE ? OR e.name LIKE ?)'); vals.push(like, like);
+    // Turkish queries are translated to the English terms used in the catalogue (utils/searchTerms.js).
+    const ex = searchTerms.expand(q);
+    const COLS = ['p.name', 'p.field', 'e.name', 'el.country', 'el.city', 'pt.name'];
+    for (const group of ex.groups) {
+      const parts = [];
+      for (const term of group) {
+        const like = '%' + String(term).trim().replace(/[\\%_]/g, m => '\\' + m) + '%';
+        COLS.forEach(c => { parts.push(c + ' LIKE ?'); vals.push(like); });
+      }
+      if (parts.length) where.push('(' + parts.join(' OR ') + ')');
     }
     const inList = (col, arr) => { if (arr.length) { where.push(col + ' IN (' + arr.map(() => '?').join(',') + ')'); vals.push(...arr); } };
     inList('pt.name', csv(req.query.type));
@@ -968,7 +976,7 @@ app.get('/api/public/programs/search', async (req, res) => {
               e.website_url AS university_website_url, e.qs_rank, e.the_rank, el.city, el.country
        ${from} ORDER BY ${order} LIMIT ? OFFSET ?`, [...vals, per, (page - 1) * per]);
     res.set('Cache-Control', 'public, max-age=60');
-    res.json({ total, page, per, capped: all && total > ALL_CAP, items });
+    res.json({ total, page, per, capped: all && total > ALL_CAP, interpreted: ex.interpreted, items });
   } catch (e) { res.status(500).json({ error: e.message }); }
 });
 

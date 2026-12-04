@@ -562,6 +562,11 @@ async function runSearch() {
       if (d.capped) cap.textContent = _t('p.capped', 'İlk 2.500 program kontrol edildi. Daha doğru sonuç için ülke veya derece filtresi ekle.');
     } else {
       totalCount = d.total;
+      if (d.interpreted && state.q) {
+        const cap = document.getElementById('capNote');
+        cap.hidden = false;
+        cap.textContent = _t('p.interp', '“{q}” için şu terimlerle arandı: ').replace('{q}', state.q) + d.interpreted;
+      }
     }
     renderCards();
   } catch (e) {
