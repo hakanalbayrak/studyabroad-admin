@@ -1784,3 +1784,9 @@ Check: (1) The catalogue's existing INTO Manchester / London fees are 1.5-2x INT
 - Known limits: QS and Complete University Guide pages return 403 to agents, so many QS ranks are missing; UK earnings mostly absent (HESA 403); some schools' own sites block agents.
 - Possible duplicate entity: "University of Manchester" (444) and "The University of Manchester" (347).
 - `docs/FEE_GAPS.md` (how to use admin Fee Gaps), `docs/UIUX_REVIEW.md` (review with evidence, 15 ranked improvements, 9 bigger bets).
+
+## 2026-12-04 (evening) — School highlights research status
+- 102 of 114 research batches done (408 institutions): 213 medium/high confidence, 191 low. Published: 292 profiles (140 with College Scorecard data, the rest from research). Low-confidence research is not published.
+- Applied manual drops where a figure was national rather than institutional, older than 2020, from one faculty only, from a secondary source or a search snippet (list kept in the working script).
+- Reported by agents, NOT verified: Trinity Christian College announced closure at the end of 2025-26; NYIT Vancouver campus closing after spring 2026; Virginia Wesleyan renamed Batten University (July 2026); Berlin International now redirects to Whitecliffe (two entities in the catalogue); BEBS own diploma is not an official Spanish degree; TOP Tech College RNCP status should be checked.
+- Left: batches 103-114 (48 small institutions, expected yield low), re-research of low-confidence institutions with a real browser (QS and Complete University Guide pages return 403 to agents), Durham text without Turkish letters.
