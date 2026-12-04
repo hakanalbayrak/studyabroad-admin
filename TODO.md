@@ -21,7 +21,7 @@ Updated 2026-12-04 (evening). Work order follows **Roadmap v2** at the top of RO
 ## 2. Claude (can be done without the owner)
 - [x] **Phase 0 quick fixes** done 2026-12-04 (only `/test.html` redirect left: needs `.htaccess`).
 - [ ] **Analytics** with funnel events (Roadmap v2 item 2).
-- [ ] **Turkish search** (synonyms, `field`, suggestions).
+- [x] **Turkish search** live 2026-12-04 (synonyms, field/country/city/type). Left: typo tolerance, zero-result suggestions.
 - [ ] **Fee normalisation** for filter/sort and rounded display.
 - [ ] **Turkish card facts** and curated field filter.
 - [ ] **Application form** shortening; match results actions; English test e-mail at result.
