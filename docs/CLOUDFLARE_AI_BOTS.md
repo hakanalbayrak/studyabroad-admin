@@ -71,3 +71,14 @@ Hepsi 200 dönmeli. Claude oturumunda "botları kontrol et" demek yeterli; ayrı
 - Ad sunucusu değişikliği e-postayı etkileyebilir. 2. adımdaki kayıt karşılaştırması atlanmamalı.
 - Cloudflare önbelleği varsayılan olarak HTML'i önbelleğe almaz, yani sitenin davranışı değişmez. Statik dosyalar (CSS, JS, görseller) Cloudflare'den sunulur ve hızlanır.
 - Deploy sonrası eski CSS veya JS görünürse Cloudflare > Caching > Purge Everything.
+
+## IndexNow (2026-12-05)
+
+Bing, Yandex, Seznam, Naver ve Bing üzerinden ChatGPT araması ile Copilot'a hangi sayfanın değiştiğini dakikalar içinde bildirir.
+
+- Anahtar dosyası: `https://paneledu.com/39db389cd3b06e682f55295f023707b4.txt` (anahtar herkese açıktır, sahiplik kanıtı olarak kullanılır). Kod: `utils/indexnow.js`.
+- Her deploy'dan 60 saniye sonra sitemap'teki yeni URL'ler ve `lastmod` tarihi son gönderimden yeni olan blog yazıları otomatik gönderilir (`indexnow_sent` tablosu).
+- Üniversite kaydı (admin düzenleme) veya "Neden …?" bölümü değişince o üniversite sayfası anında gönderilir.
+- Elle gönderim: `POST /api/admin/indexnow` gövdesi `{}` (tüm sitemap) veya `{"urls": ["/university?id=12"]}`.
+- İlk tam gönderim: 587 URL, yanıt 200.
+- Google IndexNow kullanmaz. Google için sitemap ve Search Console yeterli.
