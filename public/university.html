@@ -199,6 +199,7 @@ function renderTypeTabs() {
   tabs.querySelectorAll('.type-tab').forEach(el => el.addEventListener('click', () => setType(el.dataset.type)));
 }
 function setType(t) {
+  if (t && t === activeType) t = ''; // second tap on the active tab goes back to "All"
   activeType = t;
   document.querySelectorAll('.type-tab').forEach(el => el.classList.toggle('active', el.dataset.type === t));
   applyFilters();

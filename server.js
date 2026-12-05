@@ -963,6 +963,20 @@ app.get('/api/public/programs/search', async (req, res) => {
     inList('pt.name', csv(req.query.type));
     inList('pt.category', csv(req.query.category));
     inList('p.field', csv(req.query.field));
+    // Faculty = one of matcher.FIELD_GROUPS (or 'Other'), expanded to the fine-grained fields it covers.
+    const fac = csv(req.query.faculty).filter(f => f === 'Other' || matcher.FIELD_GROUPS.includes(f));
+    if (fac.length) {
+      const map = await fieldsByGroup();
+      const fine = [].concat(...fac.filter(f => f !== 'Other').map(f => map[f] || []));
+      const ors = [];
+      if (fine.length) { ors.push('p.field IN (' + fine.map(() => '?').join(',') + ')'); vals.push(...fine); }
+      if (fac.includes('Other')) {
+        const known = [].concat(...Object.values(map));
+        ors.push('p.field IS NULL OR p.field = \'\'' + (known.length ? ' OR p.field NOT IN (' + known.map(() => '?').join(',') + ')' : ''));
+        vals.push(...known);
+      }
+      where.push(ors.length ? '(' + ors.join(' OR ') + ')' : '0');
+    }
     inList('el.country', csv(req.query.country));
     if (req.query.entity_id) { where.push('e.id = ?'); vals.push(parseInt(req.query.entity_id) || 0); }
     if (req.query.scholarship === '1') where.push('p.scholarship_available = 1');
@@ -1046,7 +1060,7 @@ app.get('/api/public/programs', async (req, res) => {
 app.get('/api/public/filter-options', async (req, res) => {
   try {
     const [[countries], [types], [fields], [categories], [[stats]]] = await Promise.all([
-      db.query(`SELECT DISTINCT el.country FROM entity_locations el JOIN entities e ON e.id=el.entity_id WHERE e.status != 'inactive' AND el.country IS NOT NULL ORDER BY el.country`),
+      db.query(`SELECT el.country, COUNT(p.id) AS n FROM entity_locations el JOIN entities e ON e.id=el.entity_id LEFT JOIN programs p ON p.entity_location_id=el.id AND p.status='active' WHERE e.status != 'inactive' AND el.country IS NOT NULL GROUP BY el.country ORDER BY n DESC, el.country`),
       db.query(`SELECT DISTINCT pt.name FROM program_types pt JOIN programs p ON p.program_type_id=pt.id WHERE p.status='active' ORDER BY pt.name`),
       db.query(`SELECT DISTINCT p.field FROM programs p WHERE p.status='active' AND p.field IS NOT NULL AND p.field != '' ORDER BY p.field`),
       db.query(`SELECT DISTINCT pt.category FROM program_types pt JOIN programs p ON p.program_type_id=pt.id WHERE p.status='active' ORDER BY pt.category`),
@@ -1063,6 +1077,7 @@ app.get('/api/public/filter-options', async (req, res) => {
       types: types.map(r => r.name),
       fields: fields.map(r => r.field),
       categories: categories.map(r => r.category),
+      faculties: [...matcher.FIELD_GROUPS, 'Other'],
       stats: {
         total_programs: stats.total_programs,
         total_unis: stats.total_unis,

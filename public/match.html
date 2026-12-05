@@ -78,7 +78,10 @@
   <div class="step">
     <div class="step-label" data-i18n="m.s1">1. Eğitim durumun</div>
     <div class="chips" data-group="edu" data-multi="0">
-      <button class="chip" data-val="highschool"><i class="bi bi-mortarboard"></i><span data-i18n="m.s1.high">Lise / 12. sınıf</span></button>
+      <button class="chip" data-val="hs9"><i class="bi bi-mortarboard"></i><span data-i18n="m.s1.g9">Lise 9. sınıf</span></button>
+      <button class="chip" data-val="hs10"><i class="bi bi-mortarboard"></i><span data-i18n="m.s1.g10">Lise 10. sınıf</span></button>
+      <button class="chip" data-val="hs11"><i class="bi bi-mortarboard"></i><span data-i18n="m.s1.g11">Lise 11. sınıf</span></button>
+      <button class="chip" data-val="hs12"><i class="bi bi-mortarboard"></i><span data-i18n="m.s1.g12">Lise 12. sınıf / mezun</span></button>
       <button class="chip" data-val="bachelor"><i class="bi bi-award"></i><span data-i18n="m.s1.bach">Lisans mezunu</span></button>
     </div>
   </div>
@@ -167,7 +170,6 @@
 <script>
   var sel = { edu:null, degree:null, fields:[], english:null, budget:null, region:null, apib:null };
   var degreeTouched = false;
-  var OPTIONAL = ['budget', 'region', 'apib', 'english'];
 
   // Programmatically select a single-choice chip in a group
   function pickChip(group, val) {
@@ -191,7 +193,8 @@
           var arr = sel[group];
           var idx = arr.indexOf(val);
           if (idx > -1) arr.splice(idx, 1); else arr.push(val);
-        } else if (btn.classList.contains('on') && OPTIONAL.indexOf(group) > -1) {
+        } else if (btn.classList.contains('on')) {
+          // A second tap on the selected option clears it.
           btn.classList.remove('on'); sel[group] = null;
         } else {
           grp.querySelectorAll('.chip').forEach(function (b) { b.classList.remove('on'); });
@@ -199,7 +202,7 @@
           sel[group] = val;
         }
         // Education status auto-suggests the degree to study (overridable)
-        if (group === 'edu' && !degreeTouched) {
+        if (group === 'edu' && !degreeTouched && sel.edu) {
           pickChip('degree', val === 'bachelor' ? 'master' : 'bachelor');
         }
         if (group === 'degree') degreeTouched = true;
@@ -231,7 +234,8 @@
     btn.disabled = true; btn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>' + (window.t ? window.t('m.searching') : 'Aranıyor…');
     try {
       var body = {
-        education: sel.edu || 'highschool',
+        education: sel.edu === 'bachelor' ? 'bachelor' : 'highschool',
+        grade: /^hs\d+$/.test(sel.edu || '') ? parseInt(sel.edu.slice(2), 10) : undefined,
         degree: sel.degree || (sel.edu === 'bachelor' ? 'master' : 'bachelor'),
         fields: sel.fields, english: sel.english, budget: sel.budget, region: sel.region, apib: sel.apib === 'yes'
       };

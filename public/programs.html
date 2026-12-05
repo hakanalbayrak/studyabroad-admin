@@ -238,9 +238,8 @@
         <button class="btn-ghost fp-close" type="button" onclick="toggleFilterPanel(false)" style="min-height:36px;padding:4px 12px;font-size:.84rem" data-i18n="p.filter.close">Kapat</button>
       </div>
       <div class="fgroup"><span class="lbl" data-i18n="p.degree.lbl">Derece</span><div class="chip-row" id="typeChips"></div></div>
-      <div class="fgroup" id="categoryGroup" hidden><span class="lbl" data-i18n="p.category.lbl">Kategori</span><div class="chip-row" id="categoryChips"></div></div>
-      <div class="fgroup"><span class="lbl" data-i18n="p.country.lbl">Ülke</span><div class="chip-row" id="countryChips"></div></div>
-      <div class="fgroup" id="fieldGroup" hidden><span class="lbl" data-i18n="p.field.lbl">Alan / Fakülte</span><div class="chip-row" id="fieldChips"></div><button class="more-btn" id="fieldMore" type="button" onclick="toggleMore('fieldChips','fieldMore')" hidden></button></div>
+      <div class="fgroup"><span class="lbl" data-i18n="p.country.lbl">Ülke</span><div class="chip-row" id="countryChips"></div><button class="more-btn" id="countryMore" type="button" onclick="toggleMore('countryChips','countryMore')" hidden></button></div>
+      <div class="fgroup" id="facultyGroup" hidden><span class="lbl" data-i18n="p.faculty.lbl">Fakülte</span><div class="chip-row" id="facultyChips"></div></div>
       <div class="fgroup"><span class="lbl" data-i18n="p.fee.lbl">Yıllık Ücret</span>
         <div class="chip-row" id="budgetChips">
           <div class="fchip" role="button" tabindex="0" data-budget="free" data-i18n="p.free">Ücretsiz</div>
@@ -379,7 +378,7 @@ function normalizeType(t) {
 
 // ── State ─────────────────────────────────────────────────────────────
 const PER_PAGE = 24;
-const state = { q: '', types: new Set(), categories: new Set(), fields: new Set(), countries: new Set(),
+const state = { q: '', types: new Set(), categories: new Set(), fields: new Set(), faculties: new Set(), countries: new Set(),
   budget: null, scholarship: false, engTypes: new Set(), sort: 'default', page: 1 };
 const BUDGET_LABEL = { free: 'Ücretsiz', lt5: '<5k', '5-10': '5k–10k', '10-15': '10k–15k', gt15: '15k+' };
 let bucketRaw = {};            // normalized bucket -> raw program_type names
@@ -406,6 +405,7 @@ function writeUrl() {
   if (state.types.size) p.set('type', [...state.types].join(','));
   if (state.categories.size) p.set('category', [...state.categories].join(','));
   if (state.fields.size) p.set('field', [...state.fields].join(','));
+  if (state.faculties.size) p.set('faculty', [...state.faculties].join(','));
   if (state.countries.size) p.set('country', [...state.countries].join(','));
   if (state.budget) p.set('budget', state.budget);
   if (state.scholarship) p.set('scholarship', '1');
@@ -421,6 +421,7 @@ function readUrl() {
   csv('type').forEach(v => state.types.add(normalizeType(v)));
   csv('category').forEach(v => state.categories.add(v));
   csv('field').forEach(v => state.fields.add(v));
+  csv('faculty').forEach(v => state.faculties.add(v));
   csv('country').forEach(v => state.countries.add(v));
   if (BUDGET_LABEL[p.get('budget')]) state.budget = p.get('budget');
   state.scholarship = p.get('scholarship') === '1';
@@ -449,25 +450,28 @@ async function init() {
   runSearch();
 }
 
-function buildFilterChips({ countries, types, fields, categories }) {
+const FACULTY = {
+  'Business & Economics': ['m.field.business', 'bi-briefcase'], 'Engineering': ['m.field.engineering', 'bi-gear-wide-connected'],
+  'Medicine & Health': ['m.field.medicine', 'bi-heart-pulse'], 'AI & Technology': ['m.field.ai', 'bi-cpu'],
+  'Social Sciences': ['m.field.social', 'bi-people'], 'Arts & Design': ['m.field.arts', 'bi-palette'],
+  'Natural Sciences': ['m.field.science', 'bi-stars'], 'Other': ['p.faculty.other', 'bi-three-dots'],
+};
+function facultyLabel(f) { return FACULTY[f] ? _t(FACULTY[f][0], f) : f; }
+const COUNTRY_SHOWN = 8;
+function buildFilterChips({ countries, types, faculties }) {
   bucketRaw = {};
   (types || []).forEach(raw => { const b = normalizeType(raw); (bucketRaw[b] = bucketRaw[b] || []).push(raw); });
   document.getElementById('typeChips').innerHTML = Object.keys(bucketRaw).sort().map(t =>
     `<div class="fchip" role="button" tabindex="0" data-type="${esc(t)}">${esc(typeBucketLabel(t))}</div>`).join('');
-  if (categories && categories.length) {
-    document.getElementById('categoryChips').innerHTML = categories.map(c =>
-      `<div class="fchip" role="button" tabindex="0" data-cat="${esc(c)}">${esc(categoryLabel(c))}</div>`).join('');
-    document.getElementById('categoryGroup').hidden = false;
+  if (faculties && faculties.length) {
+    document.getElementById('facultyChips').innerHTML = faculties.map(f =>
+      `<div class="fchip" role="button" tabindex="0" data-faculty="${esc(f)}"><i class="bi ${(FACULTY[f] || [])[1] || 'bi-dot'}"></i>${esc(facultyLabel(f))}</div>`).join('');
+    document.getElementById('facultyGroup').hidden = false;
   }
-  if (fields && fields.length) {
-    document.getElementById('fieldChips').innerHTML = fields.map((f, i) =>
-      `<div class="fchip${i >= 12 ? ' hide extra' : ''}" role="button" tabindex="0" data-field="${esc(f)}">${esc(f)}</div>`).join('');
-    document.getElementById('fieldGroup').hidden = false;
-    const mb = document.getElementById('fieldMore');
-    if (fields.length > 12) { mb.hidden = false; mb.textContent = _t('p.showall', 'Tümünü göster') + ' (' + fields.length + ')'; }
-  }
-  document.getElementById('countryChips').innerHTML = countries.map(c =>
-    `<div class="fchip" role="button" tabindex="0" data-country="${esc(c)}">${esc(countryName(c))}</div>`).join('');
+  document.getElementById('countryChips').innerHTML = countries.map((c, i) =>
+    `<div class="fchip${i >= COUNTRY_SHOWN ? ' hide extra' : ''}" role="button" tabindex="0" data-country="${esc(c)}">${esc(countryName(c))}</div>`).join('');
+  const cm = document.getElementById('countryMore');
+  if (countries.length > COUNTRY_SHOWN) { cm.hidden = false; cm.textContent = _t('p.showall', 'Tümünü göster') + ' (' + countries.length + ')'; }
 }
 
 function toggleMore(rowId, btnId) {
@@ -483,6 +487,7 @@ function chipActivate(el) {
   if (el.dataset.type !== undefined) toggleSet(state.types, el.dataset.type);
   else if (el.dataset.cat !== undefined) toggleSet(state.categories, el.dataset.cat);
   else if (el.dataset.field !== undefined) toggleSet(state.fields, el.dataset.field);
+  else if (el.dataset.faculty !== undefined) toggleSet(state.faculties, el.dataset.faculty);
   else if (el.dataset.country !== undefined) toggleSet(state.countries, el.dataset.country);
   else if (el.dataset.budget !== undefined) state.budget = state.budget === el.dataset.budget ? null : el.dataset.budget;
   else if (el.dataset.eng !== undefined) toggleSet(state.engTypes, el.dataset.eng);
@@ -503,13 +508,13 @@ function syncChips() {
   const mark = (sel, attr, has) => document.querySelectorAll(sel).forEach(el => el.classList.toggle('sel', has(el.dataset[attr])));
   mark('#typeChips .fchip', 'type', v => state.types.has(v));
   mark('#categoryChips .fchip', 'cat', v => state.categories.has(v));
-  mark('#fieldChips .fchip', 'field', v => state.fields.has(v));
+  mark('#facultyChips .fchip', 'faculty', v => state.faculties.has(v));
   mark('#countryChips .fchip', 'country', v => state.countries.has(v));
   mark('#budgetChips .fchip', 'budget', v => state.budget === v);
   mark('#engChips .fchip', 'eng', v => state.engTypes.has(v));
   document.getElementById('scholarChip').classList.toggle('sel', state.scholarship);
-  // expand the field list when a hidden field is selected
-  if (state.fields.size && document.querySelector('#fieldChips .fchip.hide.sel')) toggleMore('fieldChips', 'fieldMore');
+  // expand the country list when a hidden country is selected
+  if (document.querySelector('#countryChips .fchip.hide.sel')) toggleMore('countryChips', 'countryMore');
   renderPills();
 }
 
@@ -527,6 +532,7 @@ function buildParams(all) {
   if (state.types.size) p.set('type', [...state.types].flatMap(b => bucketRaw[b] || [b]).join(','));
   if (state.categories.size) p.set('category', [...state.categories].join(','));
   if (state.fields.size) p.set('field', [...state.fields].join(','));
+  if (state.faculties.size) p.set('faculty', [...state.faculties].join(','));
   if (state.countries.size) p.set('country', [...state.countries].join(','));
   if (state.budget) p.set('budget', state.budget);
   if (state.scholarship) p.set('scholarship', '1');
@@ -584,6 +590,7 @@ function renderPills() {
   state.types.forEach(t => pills.push({ label: typeBucketLabel(t), type: 'type', val: t }));
   state.categories.forEach(c => pills.push({ label: categoryLabel(c), type: 'category', val: c }));
   state.fields.forEach(f => pills.push({ label: f, type: 'field', val: f }));
+  state.faculties.forEach(f => pills.push({ label: facultyLabel(f), type: 'faculty', val: f }));
   state.countries.forEach(c => pills.push({ label: countryName(c), type: 'country', val: c }));
   if (state.budget) pills.push({ label: BUDGET_LABEL[state.budget], type: 'budget', val: '' });
   if (state.scholarship) pills.push({ label: _t('p.pills.schol', 'Burslu'), type: 'scholarship', val: '' });
@@ -599,6 +606,7 @@ function removePill({ type, val }) {
   if (type === 'type') state.types.delete(val);
   else if (type === 'category') state.categories.delete(val);
   else if (type === 'field') state.fields.delete(val);
+  else if (type === 'faculty') state.faculties.delete(val);
   else if (type === 'country') state.countries.delete(val);
   else if (type === 'budget') state.budget = null;
   else if (type === 'scholarship') state.scholarship = false;
@@ -606,7 +614,7 @@ function removePill({ type, val }) {
   state.page = 1; syncChips(); runSearch();
 }
 function clearAllFilters() {
-  state.q = ''; state.types.clear(); state.categories.clear(); state.fields.clear(); state.countries.clear();
+  state.q = ''; state.types.clear(); state.categories.clear(); state.fields.clear(); state.faculties.clear(); state.countries.clear();
   state.budget = null; state.scholarship = false; state.engTypes.clear(); state.page = 1;
   document.getElementById('searchInput').value = '';
   syncChips(); runSearch();

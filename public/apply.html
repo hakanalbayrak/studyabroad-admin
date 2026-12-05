@@ -208,6 +208,12 @@
         <div class="cc-sub" data-i18n="apply.grad.sub">Lise / üniversite mezunu</div>
       </div>
     </div>
+    <div class="chip-grid grade-row" id="scGradeRow" style="display:none;margin-top:-6px;margin-bottom:14px">
+      <div class="chip" data-f="scGradeRow" data-v="9" onclick="scGrade(this)">9. <span data-i18n="apply.grade">sınıf</span></div>
+      <div class="chip" data-f="scGradeRow" data-v="10" onclick="scGrade(this)">10. <span data-i18n="apply.grade">sınıf</span></div>
+      <div class="chip" data-f="scGradeRow" data-v="11" onclick="scGrade(this)">11. <span data-i18n="apply.grade">sınıf</span></div>
+      <div class="chip" data-f="scGradeRow" data-v="12" onclick="scGrade(this)">12. <span data-i18n="apply.grade">sınıf</span></div>
+    </div>
 
     <!-- GPA -->
     <label class="lbl" data-i18n="apply.gpa.lbl">GPA (100 üzerinden)</label>
@@ -230,7 +236,7 @@
     <!-- English test -->
     <label class="lbl" data-i18n="apply.eng.q">İngilizce sınav sonucu var mı?</label>
     <div class="yn-row">
-      <div class="yn-btn" data-v="yes" onclick="scYN('engTest',this);scToggle('engTestBox')" data-i18n="apply.yn.yes">Var</div>
+      <div class="yn-btn" data-v="yes" onclick="scYN('engTest',this);scYesBox(this,'engTestBox')\" data-i18n="apply.yn.yes">Var</div>
       <div class="yn-btn" data-v="no"  onclick="scYN('engTest',this);scHide('engTestBox')" data-i18n="apply.yn.no.plan">Yok / Planlamıyorum</div>
     </div>
     <div id="engTestBox" style="display:none">
@@ -252,7 +258,7 @@
     <!-- SAT -->
     <label class="lbl">SAT</label>
     <div class="yn-row">
-      <div class="yn-btn" data-v="yes" onclick="scYN('satHas',this);scToggle('satBox')" data-i18n="apply.yn.yes">Var</div>
+      <div class="yn-btn" data-v="yes" onclick="scYN('satHas',this);scYesBox(this,'satBox')\" data-i18n="apply.yn.yes">Var</div>
       <div class="yn-btn" data-v="no"  onclick="scYN('satHas',this);scHide('satBox')" data-i18n="apply.yn.no">Yok</div>
     </div>
     <div id="satBox" style="display:none" class="sub-box">
@@ -270,7 +276,7 @@
     <!-- GRE -->
     <label class="lbl">GRE</label>
     <div class="yn-row">
-      <div class="yn-btn" data-v="yes" onclick="scYN('greHas',this);scToggle('greBox')" data-i18n="apply.yn.yes">Var</div>
+      <div class="yn-btn" data-v="yes" onclick="scYN('greHas',this);scYesBox(this,'greBox')\" data-i18n="apply.yn.yes">Var</div>
       <div class="yn-btn" data-v="no"  onclick="scYN('greHas',this);scHide('greBox')" data-i18n="apply.yn.no">Yok</div>
     </div>
     <div id="greBox" style="display:none" class="sub-box">
@@ -287,7 +293,7 @@
     <!-- GMAT -->
     <label class="lbl">GMAT</label>
     <div class="yn-row">
-      <div class="yn-btn" data-v="yes" onclick="scYN('gmatHas',this);scToggle('gmatBox')" data-i18n="apply.yn.yes">Var</div>
+      <div class="yn-btn" data-v="yes" onclick="scYN('gmatHas',this);scYesBox(this,'gmatBox')\" data-i18n="apply.yn.yes">Var</div>
       <div class="yn-btn" data-v="no"  onclick="scYN('gmatHas',this);scHide('gmatBox')" data-i18n="apply.yn.no">Yok</div>
     </div>
     <div id="gmatBox" style="display:none" class="sub-box">
@@ -304,7 +310,7 @@
     <!-- AP -->
     <label class="lbl" data-i18n="apply.ap.lbl">AP (Advanced Placement) dersleri</label>
     <div class="yn-row">
-      <div class="yn-btn" data-v="yes" onclick="scYN('apHas',this);scToggle('apBox')" data-i18n="apply.took">Aldım</div>
+      <div class="yn-btn" data-v="yes" onclick="scYN('apHas',this);scYesBox(this,'apBox')\" data-i18n="apply.took">Aldım</div>
       <div class="yn-btn" data-v="no"  onclick="scYN('apHas',this);scHide('apBox')" data-i18n="apply.not.took">Almadım</div>
     </div>
     <div id="apBox" style="display:none" class="sub-box">
@@ -316,7 +322,7 @@
     <!-- IB -->
     <label class="lbl" data-i18n="apply.ib.lbl">IB (International Baccalaureate) dersleri</label>
     <div class="yn-row">
-      <div class="yn-btn" data-v="yes" onclick="scYN('ibHas',this);scToggle('ibBox')" data-i18n="apply.took">Aldım</div>
+      <div class="yn-btn" data-v="yes" onclick="scYN('ibHas',this);scYesBox(this,'ibBox')\" data-i18n="apply.took">Aldım</div>
       <div class="yn-btn" data-v="no"  onclick="scYN('ibHas',this);scHide('ibBox')" data-i18n="apply.not.took">Almadım</div>
     </div>
     <div id="ibBox" style="display:none" class="sub-box">
@@ -420,6 +426,12 @@
           <div class="cc-lbl" data-i18n="apply.grad.lbl">Mezun</div>
           <div class="cc-sub" data-i18n="apply.grad.sub">Lise / üniversite mezunu</div>
         </div>
+      </div>
+      <div class="chip-grid grade-row" id="fGradeRow" style="display:none;margin-top:-6px;margin-bottom:14px">
+        <div class="chip" data-f="fGradeRow" data-v="9" onclick="fGrade(this)">9. <span data-i18n="apply.grade">sınıf</span></div>
+        <div class="chip" data-f="fGradeRow" data-v="10" onclick="fGrade(this)">10. <span data-i18n="apply.grade">sınıf</span></div>
+        <div class="chip" data-f="fGradeRow" data-v="11" onclick="fGrade(this)">11. <span data-i18n="apply.grade">sınıf</span></div>
+        <div class="chip" data-f="fGradeRow" data-v="12" onclick="fGrade(this)">12. <span data-i18n="apply.grade">sınıf</span></div>
       </div>
       <label class="lbl" data-i18n="apply.eng.lbl">İngilizce seviyesi</label>
       <div class="chip-grid">
@@ -669,22 +681,30 @@ const ENG_SCORES = {
   Pearson: ['42-49','50-57','58-64','65-72','73+']
 };
 
-function scChip(field, el) {
-  document.querySelectorAll(`[data-f="${field}"]`).forEach(c => c.classList.remove('sel'));
-  el.classList.add('sel');
-  scSel[field] = el.dataset.v;
+// Single-choice chips: tapping the selected option again clears it. Returns the new value (or null).
+function pickOne(group, el, value) {
+  const was = el.classList.contains('sel');
+  group.forEach(c => c.classList.remove('sel'));
+  if (!was) el.classList.add('sel');
+  return was ? null : value;
 }
+function scChip(field, el) { scSel[field] = pickOne(document.querySelectorAll(`[data-f="${field}"]`), el, el.dataset.v); }
 function scCard(field, el) {
-  el.closest('.card-chips').querySelectorAll('.card-chip').forEach(c => c.classList.remove('sel'));
-  el.classList.add('sel');
-  scSel[field] = el.dataset.val;
+  scSel[field] = pickOne(el.closest('.card-chips').querySelectorAll('.card-chip'), el, el.dataset.val);
+  if (field === 'eduStatus') showGradeRow('scGradeRow', scSel, scSel.eduStatus === 'highschool');
 }
-function scYN(field, el) {
-  el.parentElement.querySelectorAll('.yn-btn').forEach(b => b.classList.remove('sel'));
-  el.classList.add('sel');
-  scSel[field] = el.dataset.v;
+function scGrade(el) { scSel.grade = pickOne(document.querySelectorAll('[data-f="scGradeRow"]'), el, el.dataset.v); }
+function showGradeRow(id, selObj, on) {
+  document.getElementById(id).style.display = on ? '' : 'none';
+  if (!on) { selObj.grade = null; document.querySelectorAll(`[data-f="${id}"]`).forEach(c => c.classList.remove('sel')); }
 }
+function eduNote(o) {
+  if (!o.eduStatus) return '';
+  return 'Eğitim: ' + (o.eduStatus === 'highschool' ? 'Lise öğrencisi' + (o.grade ? ' (' + o.grade + '. sınıf)' : '') : 'Mezun');
+}
+function scYN(field, el) { scSel[field] = pickOne(el.parentElement.querySelectorAll('.yn-btn'), el, el.dataset.v); }
 function scToggle(id) { document.getElementById(id).style.display = 'block'; }
+function scYesBox(el, id) { document.getElementById(id).style.display = el.classList.contains('sel') ? 'block' : 'none'; }
 function scHide(id)   { document.getElementById(id).style.display = 'none'; }
 
 function buildEngScoreChips() {
@@ -730,9 +750,7 @@ function buildIntakeOptions(monthsStr, nearestVal) {
 }
 
 function selectIntake(el, val) {
-  document.querySelectorAll('#scIntakeChips .chip').forEach(c => c.classList.remove('sel'));
-  el.classList.add('sel');
-  document.getElementById('scIntake').value = val;
+  document.getElementById('scIntake').value = pickOne(document.querySelectorAll('#scIntakeChips .chip'), el, val) || '';
 }
 
 function updateScBanner() {
@@ -817,7 +835,7 @@ async function scSubmit() {
   const progId = scProgData ? scProgData.id : (progSel ? progSel.value : URL_PROG);
 
   const noteParts = [];
-  if (scSel.eduStatus) noteParts.push('Eğitim: ' + (scSel.eduStatus === 'highschool' ? 'Lise öğrencisi' : 'Mezun'));
+  if (scSel.eduStatus) noteParts.push(eduNote(scSel));
   if (scSel.gpa)       noteParts.push('GPA: ' + scSel.gpa);
   if (scSel.engLevel)  noteParts.push('İngilizce: ' + scSel.engLevel);
   if (scSel.engTest === 'yes' && scSel.engTestType) noteParts.push(scSel.engTestType + (scSel.engTestScore ? ' ' + scSel.engTestScore : ''));
@@ -913,7 +931,16 @@ async function initFunnel() {
   showStep(1);
 }
 
+// Second tap on the chosen continent/country clears it and everything chosen after it.
+function clearFrom(level) {
+  if (level === 'continent') { fSel.continent = null; document.getElementById('countryChips').innerHTML = ''; }
+  if (level !== 'type') { fSel.country = null; document.getElementById('typeChips').innerHTML = ''; allCountryProgs = []; }
+  fSel.progType = null; fSel.schoolId = null; fSel.schoolName = ''; fSel.programId = null; fSel.programName = null;
+  document.getElementById('schoolSelect').innerHTML = '<option value="">Üniversite seçin…</option>';
+  document.getElementById('programSelect').innerHTML = '<option value="">Program seçin…</option>';
+}
 function pickContinent(el) {
+  if (el.classList.contains('sel')) { el.classList.remove('sel'); clearFrom('continent'); return; }
   document.querySelectorAll('[data-f="continent"]').forEach(c => c.classList.remove('sel'));
   el.classList.add('sel');
   fSel.continent = el.dataset.v;
@@ -931,6 +958,7 @@ function pickContinent(el) {
 }
 
 async function pickCountry(el) {
+  if (el.classList.contains('sel')) { el.classList.remove('sel'); clearFrom('country'); return; }
   document.querySelectorAll('[data-f="country"]').forEach(c => c.classList.remove('sel'));
   el.classList.add('sel');
   fSel.country = el.dataset.v;
@@ -950,9 +978,7 @@ async function pickCountry(el) {
 }
 
 function pickType(el) {
-  document.querySelectorAll('[data-f="progType"]').forEach(c => c.classList.remove('sel'));
-  el.classList.add('sel');
-  fSel.progType = el.dataset.v || null;
+  fSel.progType = pickOne(document.querySelectorAll('[data-f="progType"]'), el, el.dataset.v) || null;
   const filtered = fSel.progType
     ? allCountryProgs.filter(p => typeMatches(p.type_name, fSel.progType))
     : allCountryProgs;
@@ -990,8 +1016,12 @@ function onProgramChange() {
   is.innerHTML = '<option value="">Seçin…</option>' + months.map(m => `<option value="${esc(m)}">${esc(m)}</option>`).join('');
   if (nearest) { const opt = [...is.options].find(o => o.value.includes(nearest.split(' ')[0])); if (opt) opt.selected = true; }
 }
-function fChip(field, el) { document.querySelectorAll(`[data-f="${field}"]`).forEach(c => c.classList.remove('sel')); el.classList.add('sel'); fSel[field] = el.dataset.v; }
-function fCard(field, el) { el.closest('.card-chips').querySelectorAll('.card-chip').forEach(c => c.classList.remove('sel')); el.classList.add('sel'); fSel[field] = el.dataset.val; }
+function fChip(field, el) { fSel[field] = pickOne(document.querySelectorAll(`[data-f="${field}"]`), el, el.dataset.v); }
+function fCard(field, el) {
+  fSel[field] = pickOne(el.closest('.card-chips').querySelectorAll('.card-chip'), el, el.dataset.val);
+  if (field === 'eduStatus') showGradeRow('fGradeRow', fSel, fSel.eduStatus === 'highschool');
+}
+function fGrade(el) { fSel.grade = pickOne(document.querySelectorAll('[data-f="fGradeRow"]'), el, el.dataset.v); }
 
 function renderProgress() {
   document.getElementById('progBar').innerHTML = Array.from({length:TOTAL_STEPS}, (_,i) => `<div class="seg${i<curStep?' on':''}"></div>`).join('');
@@ -1035,7 +1065,7 @@ async function funnelSubmit() {
   if (firstErr) { document.getElementById(firstErr).focus(); return; }
 
   const notes = [
-    fSel.eduStatus ? ('Eğitim: ' + (fSel.eduStatus === 'highschool' ? 'Lise öğrencisi' : 'Mezun')) : '',
+    eduNote(fSel),
     fSel.fEngLevel ? ('İngilizce: ' + fSel.fEngLevel) : ''
   ].filter(Boolean).join(' | ');
   const body = {

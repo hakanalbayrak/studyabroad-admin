@@ -16,11 +16,12 @@ const FIELD_GROUPS = ['Business & Economics', 'Engineering', 'Medicine & Health'
 
 // First matching rule wins (order matters). Tested against all stored `programs.field` values.
 const FIELD_RULES = [
-  [/medic|dentist|nurs|pharm|health|veterin|nutrition|neuro|mental|biomedical|molecular|life sciences|pre-medical/i, 'Medicine & Health'],
-  [/artificial|computer|software|cyber|ui\/ux|game|business analytics|data/i, 'AI & Technology'],
+  [/medic|dentist|nurs|pharm|health|veterin|nutrition|neuro|\bmental|biomedical|molecular|life sciences|pre-medical/i, 'Medicine & Health'],
+  [/artificial|computer|computing science|computational|software|cyber|ui\/ux|game|business analytics|data/i, 'AI & Technology'],
   [/business|account|financ|econom|human resources|marketing|supply chain|tourism|hospitality|sports|luxury|innovation/i, 'Business & Economics'],
   [/architect|design|animation|film|fashion|music|fine arts|interior|graphics|landscape|restoration|entertainment|creative|art history/i, 'Arts & Design'],
   [/engineer|aerospace|mechanic|mechatron|electrical|automotive|chemical|construction|civil|industrial|building information|maths, physics/i, 'Engineering'],
+  [/humanit|social scien|politic|\blaw\b|communication scien|cognitive/i, 'Social Sciences'],
   [/chemistry|physics|science|environment|wildlife|food|agricult|biotech/i, 'Natural Sciences'],
   [/law|history|education|philosoph|international relations|language|literature|humanities|criminolog|psycholog|media|liberal|social|geograph/i, 'Social Sciences'],
 ];
@@ -32,10 +33,25 @@ const FIELD_OVERRIDE = {
   'Molecular Sciences & Biosciences': 'Natural Sciences', 'Geography, Landscape and Construction': 'Engineering',
   'Architecture and Engineering': 'Engineering', 'Business Analytics & Intelligence': 'Business & Economics',
 };
+// Second pass for fields the main rules miss (added 2026-12-05 for the faculty filter on /programs).
+const FIELD_FALLBACK = [
+  [/physiother|therap|midwif|optom|radiograph|paramedic|speech/i, 'Medicine & Health'],
+  [/comput|\bict\b|informat|quantum|forensic|geo-information|geomatic|\bgis\b|emerging tech|digital/i, 'AI & Technology'],
+  [/\bmba\b|manage|entrepreneur|fintech|logistic|trade|real estate|event|facility|consultan|operations|commerce|retail|banking|insurance/i, 'Business & Economics'],
+  [/electronic|robot|energy tech|smart industry|clean tech|textile tech|water tech|spatial planning|urban/i, 'Engineering'],
+  [/technology leadership/i, 'Business & Economics'],
+  [/\bxr\b|gamif/i, 'AI & Technology'],
+  [/teacher/i, 'Social Sciences'],
+  [/sustainab/i, 'Natural Sciences'],
+  [/\barts?\b|dance|circus|illustrat|photograph|painting|theat|drama|moving image|performing|heritage|craft|ceramic|jewel/i, 'Arts & Design'],
+  [/math|statistic|nanobio|genom|biodivers|aquacult|marine|climate|horticult|land and water|conservation|biolog|ecolog|earth|geolog|ocean|astro|energy|agri|forest/i, 'Natural Sciences'],
+  [/stud(y|ies)|politic|policy|public admin|communicat|journalis|linguist|religio|theolog|archaeolog|anthropolog|sociolog|children|development|governance|humanitarian|translat|cultur/i, 'Social Sciences'],
+];
 function macroField(field) {
   if (!field) return null;
   if (FIELD_OVERRIDE[field]) return FIELD_OVERRIDE[field];
   for (const [re, g] of FIELD_RULES) if (re.test(field)) return g;
+  for (const [re, g] of FIELD_FALLBACK) if (re.test(field)) return g;
   return null;
 }
 
