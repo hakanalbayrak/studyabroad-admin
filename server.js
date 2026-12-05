@@ -42,14 +42,23 @@ app.get('/blog/:slug', async (req, res) => {
 });
 
 // Dynamic sitemap: static pages, blog posts and every active university page.
+async function sitemapEntries() {
+  const urls = [['/', 'daily', '1.0'], ['/match', 'weekly', '0.9'], ['/programs', 'daily', '0.9'], ['/test', 'monthly', '0.7'], ['/blog', 'weekly', '0.8'], ['/about', 'yearly', '0.4'], ['/apply', 'monthly', '0.6']];
+  blog.loadPosts().forEach(p => urls.push(['/blog/' + p.slug, 'monthly', '0.7', p.updated || p.date]));
+  (await guidePosts()).forEach(p => urls.push(['/blog/' + p.slug, 'weekly', '0.7', p.date]));
+  const [rows] = await db.query("SELECT id FROM entities WHERE status != 'inactive' ORDER BY id");
+  rows.forEach(r => urls.push(['/university?id=' + r.id, 'weekly', '0.6']));
+  return urls;
+}
+const indexnow = require('./utils/indexnow');
+// IndexNow ownership proof: the key file must be served at the site root.
+app.get('/' + indexnow.KEY + '.txt', (req, res) => res.type('text/plain').send(indexnow.KEY));
+// After each start (i.e. every deploy) tell IndexNow engines about new or updated sitemap URLs.
+setTimeout(() => sitemapEntries().then(indexnow.syncSitemap).catch(e => console.error('indexnow sync:', e.message)), 60000);
 app.get('/sitemap.xml', async (req, res) => {
   try {
     const base = 'https://paneledu.com';
-    const urls = [['/', 'daily', '1.0'], ['/match', 'weekly', '0.9'], ['/programs', 'daily', '0.9'], ['/test', 'monthly', '0.7'], ['/blog', 'weekly', '0.8'], ['/about', 'yearly', '0.4'], ['/apply', 'monthly', '0.6']];
-    blog.loadPosts().forEach(p => urls.push(['/blog/' + p.slug, 'monthly', '0.7', p.updated || p.date]));
-    (await guidePosts()).forEach(p => urls.push(['/blog/' + p.slug, 'weekly', '0.7', p.date]));
-    const [rows] = await db.query("SELECT id FROM entities WHERE status != 'inactive' ORDER BY id");
-    rows.forEach(r => urls.push(['/university?id=' + r.id, 'weekly', '0.6']));
+    const urls = await sitemapEntries();
     const x = urls.map(([u, f, p, d]) => `<url><loc>${base}${u.replace(/&/g, '&amp;')}</loc>${d ? `<lastmod>${String(d).slice(0, 10)}</lastmod>` : ''}<changefreq>${f}</changefreq><priority>${p}</priority></url>`).join('');
     res.type('application/xml').set('Cache-Control', 'public, max-age=3600').send(`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${x}</urlset>`);
   } catch (e) { res.status(500).type('text/plain').send('sitemap error'); }
@@ -743,10 +752,22 @@ app.get('/api/admin/highlights/:id', requireRole('admin'), async (req, res) => {
   try { res.json(await highlights.get(parseInt(req.params.id), { includeDraft: true }) || {}); } catch (e) { res.status(500).json({ error: e.message }); }
 });
 app.put('/api/admin/highlights', requireRole('admin'), async (req, res) => {
-  try { res.json({ ok: true, saved: await highlights.setMany((req.body || {}).items) }); } catch (e) { res.status(500).json({ error: e.message }); }
+  try {
+    const items = (req.body || {}).items;
+    const saved = await highlights.setMany(items);
+    indexnow.ping((Array.isArray(items) ? items : []).filter(i => i && i.status === 'published').map(i => '/university?id=' + parseInt(i.entity_id, 10)));
+    res.json({ ok: true, saved });
+  } catch (e) { res.status(500).json({ error: e.message }); }
 });
 app.patch('/api/admin/highlights/:id', requireRole('admin'), async (req, res) => {
-  try { await highlights.setStatus(parseInt(req.params.id), (req.body || {}).status); res.json({ ok: true }); } catch (e) { res.status(500).json({ error: e.message }); }
+  try { await highlights.setStatus(parseInt(req.params.id), (req.body || {}).status); indexnow.ping(['/university?id=' + parseInt(req.params.id, 10)]); res.json({ ok: true }); } catch (e) { res.status(500).json({ error: e.message }); }
+});
+// IndexNow: POST {} sends every sitemap URL again; POST {urls:[...]} sends just those.
+app.post('/api/admin/indexnow', requireRole('admin'), async (req, res) => {
+  try {
+    const urls = Array.isArray((req.body || {}).urls) && req.body.urls.length ? req.body.urls : (await sitemapEntries()).map(e => e[0]);
+    res.json(await indexnow.submit(urls));
+  } catch (e) { res.status(500).json({ error: e.message }); }
 });
 app.get('/api/public/universities/:id/guide', async (req, res) => {
   try {

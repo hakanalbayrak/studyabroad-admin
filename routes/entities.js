@@ -1,5 +1,6 @@
 const router = require('express').Router();
 const db = require('../db');
+const indexnow = require('../utils/indexnow');
 const { autoGeoLookup } = require('../utils/geoLookup');
 const providers = require('../utils/providers');
 
@@ -309,6 +310,7 @@ router.put('/full/:id', async (req, res) => {
     }
 
     await conn.commit();
+    indexnow.ping(['/university?id=' + parseInt(req.params.id, 10)]);
     res.json({ success: true });
 
     // Auto-fill coordinates in the background if none were provided
@@ -330,6 +332,7 @@ router.put('/:id', async (req, res) => {
       'UPDATE entities SET name=?, type=?, website_url=?, logo_url=?, description_en=?, status=? WHERE id=?',
       [name, type, website_url || null, logo_url || null, description_en || null, status, req.params.id]
     );
+    indexnow.ping(['/university?id=' + parseInt(req.params.id, 10)]);
     res.json({ success: true });
   } catch (e) { res.status(500).json({ error: e.message }); }
 });
