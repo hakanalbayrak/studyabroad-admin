@@ -762,6 +762,9 @@ app.put('/api/admin/highlights', requireRole('admin'), async (req, res) => {
 app.patch('/api/admin/highlights/:id', requireRole('admin'), async (req, res) => {
   try { await highlights.setStatus(parseInt(req.params.id), (req.body || {}).status); indexnow.ping(['/university?id=' + parseInt(req.params.id, 10)]); res.json({ ok: true }); } catch (e) { res.status(500).json({ error: e.message }); }
 });
+app.post('/api/admin/faculty-sync', requireRole('admin'), async (req, res) => {
+  try { res.json(await faculty.sync()); } catch (e) { res.status(500).json({ error: e.message }); }
+});
 // IndexNow: POST {} sends every sitemap URL again; POST {urls:[...]} sends just those.
 app.post('/api/admin/indexnow', requireRole('admin'), async (req, res) => {
   try {
@@ -894,6 +897,8 @@ app.use('/api/admin/guide', requireRole('admin'), adminGuide);
 // GET  /api/public/match/schema : machine-readable profile description + taxonomy
 // GET|POST /api/public/match    : profile -> ranked schools with reasons
 const matcher = require('./utils/matcher');
+const faculty = require('./utils/faculty');
+faculty.start();
 let _fieldMap = { at: 0, map: null };
 async function fieldsByGroup() {
   if (_fieldMap.map && Date.now() - _fieldMap.at < 3600e3) return _fieldMap.map;
@@ -963,20 +968,8 @@ app.get('/api/public/programs/search', async (req, res) => {
     inList('pt.name', csv(req.query.type));
     inList('pt.category', csv(req.query.category));
     inList('p.field', csv(req.query.field));
-    // Faculty = one of matcher.FIELD_GROUPS (or 'Other'), expanded to the fine-grained fields it covers.
-    const fac = csv(req.query.faculty).filter(f => f === 'Other' || matcher.FIELD_GROUPS.includes(f));
-    if (fac.length) {
-      const map = await fieldsByGroup();
-      const fine = [].concat(...fac.filter(f => f !== 'Other').map(f => map[f] || []));
-      const ors = [];
-      if (fine.length) { ors.push('p.field IN (' + fine.map(() => '?').join(',') + ')'); vals.push(...fine); }
-      if (fac.includes('Other')) {
-        const known = [].concat(...Object.values(map));
-        ors.push('p.field IS NULL OR p.field = \'\'' + (known.length ? ' OR p.field NOT IN (' + known.map(() => '?').join(',') + ')' : ''));
-        vals.push(...known);
-      }
-      where.push(ors.length ? '(' + ors.join(' OR ') + ')' : '0');
-    }
+    // Faculty (one of matcher.FIELD_GROUPS or 'Other') is stored per program by utils/faculty.js.
+    inList('p.faculty', csv(req.query.faculty).filter(f => f === 'Other' || matcher.FIELD_GROUPS.includes(f)));
     inList('el.country', csv(req.query.country));
     if (req.query.entity_id) { where.push('e.id = ?'); vals.push(parseInt(req.query.entity_id) || 0); }
     if (req.query.scholarship === '1') where.push('p.scholarship_available = 1');

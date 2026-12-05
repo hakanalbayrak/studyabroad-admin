@@ -43,6 +43,13 @@ const FIELD_FALLBACK = [
   [/\bxr\b|gamif/i, 'AI & Technology'],
   [/teacher/i, 'Social Sciences'],
   [/sustainab/i, 'Natural Sciences'],
+  // Program-name patterns (used when a program has no usable field).
+  [/kinesiolog|physiolog|counsel/i, 'Medicine & Health'],
+  [/zoolog|animal|crop|soil|natural resource|renewable material|outdoor product/i, 'Natural Sciences'],
+  [/surveying|quantity survey/i, 'Engineering'],
+  [/compos|perform|acting|songwrit|\bbmus\b|\bmm\b|typograph|music|theatre|theater|publishing/i, 'Arts & Design'],
+  [/english|classics|gender|human rights|childhood|youth|curriculum|global affairs|citizenship|archeolog|german|french|spanish|italian|chinese|japanese|arabic|\bllm\b|leadership studies|ministry|church/i, 'Social Sciences'],
+  [/leadership|administration|\bmba\b/i, 'Business & Economics'],
   [/\barts?\b|dance|circus|illustrat|photograph|painting|theat|drama|moving image|performing|heritage|craft|ceramic|jewel/i, 'Arts & Design'],
   [/math|statistic|nanobio|genom|biodivers|aquacult|marine|climate|horticult|land and water|conservation|biolog|ecolog|earth|geolog|ocean|astro|energy|agri|forest/i, 'Natural Sciences'],
   [/stud(y|ies)|politic|policy|public admin|communicat|journalis|linguist|religio|theolog|archaeolog|anthropolog|sociolog|children|development|governance|humanitarian|translat|cultur/i, 'Social Sciences'],
@@ -229,4 +236,7 @@ function matchProfile(rawProfile, rows) {
   return { profile, total: schools.length, schools: schools.slice(0, profile.limit) };
 }
 
-module.exports = { FIELD_GROUPS, REGIONS, PROFILE_SCHEMA, macroField, regionOf, normalizeProfile, sqlScope, scoreProgram, matchProfile };
+// Faculty for the /programs filter: field first, then the program name, else 'Other'.
+const facultyOf = (field, name) => macroField(field) || macroField(name) || 'Other';
+
+module.exports = { facultyOf, FIELD_GROUPS, REGIONS, PROFILE_SCHEMA, macroField, regionOf, normalizeProfile, sqlScope, scoreProgram, matchProfile };
