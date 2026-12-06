@@ -146,8 +146,25 @@ function loadPosts() {
   return cache.posts;
 }
 
+// ── SEO length limits (search results cut titles at ~60 characters and descriptions at ~155).
+function cut(str, max) {
+  str = String(str || '').replace(/\s+/g, ' ').trim();
+  if (str.length <= max) return str;
+  const s = str.slice(0, max - 1), sp = s.lastIndexOf(' ');
+  return (sp > max * 0.6 ? s.slice(0, sp) : s).replace(/[\s,;:.\-–—|(&]+$/, '') + '…';
+}
+// Drops the " | PANELEDU" / " — PANELEDU" suffix when the title would be too long, then shortens.
+function seoTitle(t, max = 62) {
+  t = String(t || '').replace(/\s+/g, ' ').trim();
+  if (t.length <= max) return t;
+  const bare = t.replace(/\s+[|—–-]\s+PANELEDU$/i, '');
+  return bare.length <= max + 3 ? bare : cut(bare, max);
+}
+const seoDesc = (d, max = 155) => cut(d, max);
+
 // ── Templates
 function head({ title, description, url, type = 'website', extra = '' }) {
+  title = seoTitle(title); description = seoDesc(description);
   return `<!DOCTYPE html>
 <html lang="tr"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -264,4 +281,4 @@ function renderFeed(extra = []) {
   return `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>PANELEDU Blog</title><link>${SITE}/blog</link><description>Yurt dışında eğitim rehberleri</description><language>tr</language>${items}</channel></rss>`;
 }
 
-module.exports = { loadPosts, renderIndex, renderPost, renderFeed, parseFrontMatter, renderMarkdown, head, esc, fmtDate, inline, SITE };
+module.exports = { seoTitle, seoDesc, loadPosts, renderIndex, renderPost, renderFeed, parseFrontMatter, renderMarkdown, head, esc, fmtDate, inline, SITE };

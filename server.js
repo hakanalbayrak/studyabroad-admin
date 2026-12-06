@@ -123,11 +123,10 @@ app.get('/university', async (req, res) => {
     if (!u) return res.status(404).sendFile(path.join(__dirname, 'public/404.html'));
 
     if (!universityHtmlCache) universityHtmlCache = fs.readFileSync(path.join(__dirname, 'public/university.html'), 'utf8');
-    const title = `${u.name} — PANELEDU`;
+    const title = blog.seoTitle(`${u.name} — PANELEDU`);
     const loc = [u.city, u.country].filter(Boolean).join(', ');
-    const desc = u.description_en
-      ? u.description_en.slice(0, 155)
-      : `${u.name}${loc ? ' · ' + loc : ''} — programs, admission requirements and tuition fees on PANELEDU.`;
+    const desc = blog.seoDesc(u.description_en
+      || `${u.name}${loc ? ' · ' + loc : ''} — programs, admission requirements and tuition fees on PANELEDU.`);
     const pageUrl = `https://paneledu.com/university?id=${id}`;
     const meta = [
       `<title>${htmlEsc(title)}</title>`,
@@ -1296,6 +1295,7 @@ app.post('/api/admin/agent-token', requireRole('admin'), agentHandoff.createToke
 app.get('/api/admin/agent-results', requireRole('admin'), agentHandoff.listResults);
 app.delete('/api/admin/agent-token', requireRole('admin'), agentHandoff.revokeTokens);
 app.use('/api/admin/fee-gaps', requireRole('admin'), require('./routes/feeGaps'));
+app.use('/api/admin/page-audit', requireRole('admin'), require('./routes/pageAudit'));
 app.use('/api/entities', requireRole('admin'), require('./routes/entities'));
 app.use('/api/locations', requireRole('admin'), require('./routes/locations'));
 app.use('/api/programs', requireRole('admin'), require('./routes/programs'));

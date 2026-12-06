@@ -94,6 +94,9 @@
       <a href="#" class="nav-link" data-sec="afflinks" onclick="showSection('afflinks');return false;">
         <i class="bi bi-link-45deg"></i>Affiliate Links
       </a>
+      <a href="#" class="nav-link" data-sec="pageaudit" onclick="showSection('pageaudit');return false;">
+        <i class="bi bi-clipboard-check"></i>Page Check
+      </a>
       <a href="#" class="nav-link" data-sec="feegaps" onclick="showSection('feegaps');return false;">
         <i class="bi bi-cash-coin"></i>Fee Gaps
       </a>
@@ -874,6 +877,28 @@
       <div id="afflinksTableWrap"><div class="text-center text-muted py-5">Loading…</div></div>
     </div><!-- /afflinksSection -->
 
+    <!-- ── Page Check (school pages) ─────────────────────────────────────────── -->
+    <div id="pageauditSection" class="section-content">
+      <div class="d-flex align-items-center justify-content-between mb-3">
+        <h4 class="fw-bold mb-0"><i class="bi bi-clipboard-check me-2 text-primary"></i>Page Check</h4>
+        <button class="btn btn-outline-secondary btn-sm" onclick="loadPageAudit()"><i class="bi bi-arrow-clockwise"></i></button>
+      </div>
+      <p class="text-muted small mb-3">Every public school page with what it is missing. Open the page, fix the data (Entities / Fee Gaps), then press <b>Checked</b>. If the school's data changes later, the row shows <span class="badge bg-warning text-dark">changed</span> so it can be looked at again.</p>
+      <div id="paSummary" class="d-flex gap-2 flex-wrap mb-3"></div>
+      <div class="d-flex gap-2 mb-3 flex-wrap">
+        <input id="paSearch" class="form-control form-control-sm" style="max-width:240px" placeholder="Search school" oninput="renderPageAudit()">
+        <select id="paCountry" class="form-select form-select-sm" style="max-width:200px" onchange="renderPageAudit()"><option value="">All countries</option></select>
+        <select id="paIssue" class="form-select form-select-sm" style="max-width:220px" onchange="renderPageAudit()"><option value="">Any issue</option></select>
+        <select id="paState" class="form-select form-select-sm" style="max-width:200px" onchange="renderPageAudit()">
+          <option value="">All</option><option value="todo">Not checked</option><option value="changed">Changed since check</option><option value="checked">Checked</option>
+        </select>
+        <select id="paSort" class="form-select form-select-sm" style="max-width:180px" onchange="renderPageAudit()">
+          <option value="score">Worst first</option><option value="name">Name</option><option value="programs">Most programs</option><option value="change">Recently changed</option>
+        </select>
+      </div>
+      <div id="pageauditWrap"><div class="text-center text-muted py-5">Loading…</div></div>
+    </div><!-- /pageauditSection -->
+
     <!-- ── Fee Gaps ───────────────────────────────────────────────────────────── -->
     <div id="feegapsSection" class="section-content">
       <div class="d-flex align-items-center justify-content-between mb-3">
@@ -1435,6 +1460,7 @@ function showSection(name) {
   if (name === 'contributions') loadContributions();
   if (name === 'guides') loadGuides();
   if (name === 'feegaps') loadFeeGaps();
+  if (name === 'pageaudit') loadPageAudit();
 }
 
 async function loadStats() {
@@ -3528,6 +3554,68 @@ async function saveAffLink(id) {
 }
 
 // ── Fee Gaps ────────────────────────────────────────────────────────────────
+// ── Page Check ──────────────────────────────────────────────────────────
+const PA_LABEL = { no_programs: 'No programs', no_description: 'No description', no_logo: 'No logo', no_website: 'No website',
+  no_location: 'No city/country', fees_missing: 'Fees < 50%', sources_missing: 'Source links < 50%', english_missing: 'English req < 50%',
+  intake_missing: 'Intakes < 50%', no_highlights: "No 'Neden?' section" };
+let pageAudit = [];
+async function loadPageAudit() {
+  document.getElementById('pageauditWrap').innerHTML = '<div class="text-center text-muted py-5">Loading…</div>';
+  try {
+    const r = await api('GET', '/api/admin/page-audit');
+    const d = await r.json(); if (!r.ok) throw new Error(d.error || 'Load failed');
+    pageAudit = d.rows;
+    const fill = (id, opts, first) => { const el = document.getElementById(id), cur = el.value; el.innerHTML = `<option value="">${first}</option>` + opts.map(([v, l]) => `<option value="${esc2(v)}"${v === cur ? ' selected' : ''}>${esc2(l)}</option>`).join(''); };
+    fill('paCountry', [...new Set(pageAudit.map(x => x.country).filter(Boolean))].sort().map(c => [c, c]), 'All countries');
+    fill('paIssue', Object.keys(PA_LABEL).map(k => [k, PA_LABEL[k] + ' (' + pageAudit.filter(x => x.issues.includes(k)).length + ')']), 'Any issue');
+    const n = pageAudit.length, ok = pageAudit.filter(x => !x.issues.length).length, chk = pageAudit.filter(x => x.checked_at && !x.changed_since_check).length, chg = pageAudit.filter(x => x.changed_since_check).length;
+    document.getElementById('paSummary').innerHTML = [[n, 'pages', 'secondary'], [ok, 'no issues', 'success'], [n - ok, 'with issues', 'danger'], [chk, 'checked', 'primary'], [chg, 'changed since check', 'warning']]
+      .map(([v, l, c]) => `<span class="badge bg-${c}-subtle text-${c}-emphasis border" style="font-size:.85rem;font-weight:600">${v} ${l}</span>`).join('');
+    renderPageAudit();
+  } catch (e) { document.getElementById('pageauditWrap').innerHTML = `<div class="text-danger small">${esc2(e.message)}</div>`; }
+}
+function renderPageAudit() {
+  const q = (document.getElementById('paSearch').value || '').toLowerCase(), c = document.getElementById('paCountry').value;
+  const iss = document.getElementById('paIssue').value, st = document.getElementById('paState').value, so = document.getElementById('paSort').value;
+  let rows = pageAudit.filter(x => (!c || x.country === c) && (!q || x.name.toLowerCase().includes(q)) && (!iss || x.issues.includes(iss))
+    && (!st || (st === 'todo' && !x.checked_at) || (st === 'changed' && x.changed_since_check) || (st === 'checked' && x.checked_at && !x.changed_since_check)));
+  const by = { score: (a, b) => a.score - b.score || b.programs - a.programs, name: (a, b) => a.name.localeCompare(b.name), programs: (a, b) => b.programs - a.programs,
+    change: (a, b) => String(b.last_change || '').localeCompare(String(a.last_change || '')) }[so];
+  rows = rows.sort(by);
+  const wrap = document.getElementById('pageauditWrap');
+  if (!rows.length) { wrap.innerHTML = '<div class="text-muted small text-center py-5">Nothing here.</div>'; return; }
+  const day = d => d ? new Date(d).toLocaleDateString('tr-TR') : '';
+  const bar = (v) => `<span class="${v >= 80 ? 'text-success' : v >= 50 ? 'text-warning' : 'text-danger'} fw-semibold">${v}%</span>`;
+  const shown = rows.slice(0, 300);
+  wrap.innerHTML = `<div class="small text-muted mb-2">${rows.length} pages${rows.length > shown.length ? ' (first 300 shown — narrow the filters)' : ''}</div>
+  <div class="table-responsive"><table class="table table-hover align-middle" style="font-size:.84rem">
+    <thead><tr style="color:#94a3b8;font-size:.76rem;text-transform:uppercase"><th>School</th><th>Score</th><th>Programs</th><th>Fee</th><th>Source</th><th>English</th><th>Issues</th><th>Last change</th><th>Check</th></tr></thead>
+    <tbody>${shown.map(x => `<tr>
+      <td><div class="fw-semibold">${esc2(x.name)}</div><div class="text-muted" style="font-size:.76rem">${esc2([x.city, x.country].filter(Boolean).join(', '))}</div>
+        <div style="font-size:.76rem"><a href="/university?id=${x.id}" target="_blank" rel="noopener">page</a> · <a href="#" onclick="showSection('entities');openEntityForm(${x.id});return false;">edit</a>${x.website_url ? ` · <a href="${esc2(x.website_url)}" target="_blank" rel="noopener">website</a>` : ''}</div></td>
+      <td><span class="badge ${x.score >= 85 ? 'bg-success' : x.score >= 60 ? 'bg-warning text-dark' : 'bg-danger'}">${x.score}</span></td>
+      <td>${x.programs}<div class="text-muted" style="font-size:.74rem">${x.bachelor} BA · ${x.master} MA</div></td>
+      <td>${x.programs ? bar(x.fee_pct) : '–'}</td><td>${x.programs ? bar(x.source_pct) : '–'}</td><td>${x.programs ? bar(x.english_pct) : '–'}</td>
+      <td style="max-width:240px">${x.issues.map(k => `<span class="badge bg-light text-dark border me-1 mb-1" style="font-weight:500">${esc2(PA_LABEL[k] || k)}</span>`).join('') || '<span class="text-success">—</span>'}</td>
+      <td class="text-muted" style="white-space:nowrap">${day(x.last_change)}</td>
+      <td style="white-space:nowrap">${x.checked_at ? `<div style="font-size:.76rem">${x.changed_since_check ? '<span class="badge bg-warning text-dark">changed</span> ' : '<i class="bi bi-check-circle-fill text-success"></i> '}${day(x.checked_at)}</div>` : ''}
+        <button class="btn btn-${x.checked_at && !x.changed_since_check ? 'outline-secondary' : 'primary'} btn-sm py-0" onclick="markPageChecked(${x.id})">${x.checked_at && !x.changed_since_check ? 'Uncheck' : 'Checked'}</button>
+        ${x.note ? `<div class="text-muted" style="font-size:.74rem;max-width:180px">${esc2(x.note)}</div>` : ''}</td></tr>`).join('')}</tbody></table></div>`;
+}
+async function markPageChecked(id) {
+  const x = pageAudit.find(r => r.id === id); if (!x) return;
+  const unmark = x.checked_at && !x.changed_since_check;
+  let body = { clear: true };
+  if (!unmark) { const note = prompt('Note (optional):', x.note || ''); if (note === null) return; body = { note }; }
+  try {
+    const r = await api('PUT', '/api/admin/page-audit/' + id, body);
+    if (!r.ok) throw new Error((await r.json()).error || 'Save failed');
+    if (unmark) { x.checked_at = null; x.note = null; } else { x.checked_at = new Date().toISOString(); x.note = body.note || null; }
+    x.changed_since_check = false;
+    renderPageAudit();
+  } catch (e) { alert(e.message); }
+}
+
 let feeGaps = [];
 async function loadFeeGaps() {
   document.getElementById('feegapsWrap').innerHTML = '<div class="text-center text-muted py-5">Loading…</div>';

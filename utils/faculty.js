@@ -26,7 +26,7 @@ async function sync() {
     for (const [f, ids] of Object.entries(byFac)) {
       for (let i = 0; i < ids.length; i += 1000) {
         const part = ids.slice(i, i + 1000);
-        await db.query(`UPDATE programs SET faculty = ? WHERE id IN (${part.map(() => '?').join(',')})`, [f, ...part]);
+        await db.query(`UPDATE programs SET faculty = ?, updated_at = updated_at WHERE id IN (${part.map(() => '?').join(',')})`, [f, ...part]);
         n += part.length;
       }
     }
