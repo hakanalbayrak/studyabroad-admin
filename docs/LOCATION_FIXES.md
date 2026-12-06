@@ -1,5 +1,7 @@
 # Okul konumu hataları (2026-12-06)
 
+**Durum: 21 konum düzeltildi, Northampton International College pasife alındı (2026-12-06).** Wilfrid Laurier International College'ın koordinatları ve 3D görünümü Waterloo kampüsüne taşındı. Diğerlerinde kayıtlı koordinat yoktu, yalnızca şehir/ülke düzeltildi.
+
 Açıklama araştırması sırasında katalogdaki şehir veya ülkenin yanlış olduğu görülen okullar. Okul sayfasında ve ülke/şehir filtrelerinde bu yanlış değerler görünüyor. Düzeltme: Admin > Entities > okul > konum (3D kampüs koordinatları da şehre göre değişir).
 
 | id | Okul | Katalogda | Doğrusu |
