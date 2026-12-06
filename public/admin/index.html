@@ -3599,7 +3599,7 @@ function renderPageAudit() {
       <td style="max-width:240px">${x.issues.map(k => `<span class="badge bg-light text-dark border me-1 mb-1" style="font-weight:500">${esc2(PA_LABEL[k] || k)}</span>`).join('') || '<span class="text-success">—</span>'}</td>
       <td class="text-muted" style="white-space:nowrap">${day(x.last_change)}</td>
       <td style="white-space:nowrap">${x.checked_at ? `<div style="font-size:.76rem">${x.changed_since_check ? '<span class="badge bg-warning text-dark">changed</span> ' : '<i class="bi bi-check-circle-fill text-success"></i> '}${day(x.checked_at)}</div>` : ''}
-        <button class="btn btn-${x.checked_at && !x.changed_since_check ? 'outline-secondary' : 'primary'} btn-sm py-0" onclick="markPageChecked(${x.id})">${x.checked_at && !x.changed_since_check ? 'Uncheck' : 'Checked'}</button>
+        <button class="btn btn-${x.checked_at && !x.changed_since_check ? 'outline-secondary' : 'primary'} btn-sm py-0" onclick="markPageChecked(${x.id})">${x.checked_at && !x.changed_since_check ? 'Uncheck' : 'Mark checked'}</button>
         ${x.note ? `<div class="text-muted" style="font-size:.74rem;max-width:180px">${esc2(x.note)}</div>` : ''}</td></tr>`).join('')}</tbody></table></div>`;
 }
 async function markPageChecked(id) {

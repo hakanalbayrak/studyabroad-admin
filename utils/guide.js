@@ -458,7 +458,7 @@ async function buildGuide(entityId, { preview = false } = {}) {
     entity_id: e.id, slug, status: profile.status, url: `${SITE}/blog/${slug}`, university_url: `${SITE}/university?id=${e.id}`,
     name: e.name, short_name: shortName, city: e.city, country: e.country, country_tr: COUNTRY_TR[e.country] || e.country,
     title: intro ? intro.question : `${N.N_abl} kabul alabilir miyim?`,
-    meta_title: `${N.N_abl} Kabul Alabilir miyim? Şartlar, Ücret, Burs`,
+    meta_title: `${N.N_abl} Kabul: Şartlar, Ücret, Burs`,
     meta_description: facts.meta_description || `${shortName} kabul şartları, yıllık ücret, burs, yurt, başvuru belgeleri ve vize bilgisi. ${t.tuition_range ? 'Ücret: ' + t.tuition_range + '. ' : ''}Türk ve AB dışı öğrenciler için rehber.`.slice(0, 300),
     updated: updated.getTime() ? updated.toISOString() : null, verified_at: facts.verified_at || null, sources: Array.isArray(facts.sources) ? facts.sources : [],
     groups: GROUPS, sections, data: { tokens: t, programs: progs.length, unresolved: [...unresolved] },
