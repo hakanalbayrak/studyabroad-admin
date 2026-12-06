@@ -195,6 +195,29 @@ router.post('/', async (req, res) => {
   } catch (e) { res.status(500).json({ error: e.message }); }
 });
 
+// Program columns written by the entity form (PUT /full/:id), in the order of programValues().
+const PROGRAM_COLS = ['program_type_id', 'name', 'language_of_instruction', 'duration', 'tuition_fee', 'tuition_currency',
+  'intake_months', 'english_req_type', 'english_req_score', 'gpa_requirement', 'requirements_json', 'field',
+  'scholarship_available', 'description_en', 'source_url', 'status', 'placement_year', 'internship_available',
+  'international_eligible', 'internship_paid', 'employer_partnerships', 'live_industry_projects',
+  'professional_accreditation', 'graduate_outcome_source', 'graduate_outcome_date', 'scholarship_amount',
+  'scholarship_conditions', 'application_deadline', 'deposit_deadline', 'scholarship_deadline'];
+function programValues(p) {
+  return [p.program_type_id, p.name, p.language_of_instruction || 'English',
+    p.duration || null, p.tuition_fee || null, p.tuition_currency || 'EUR',
+    p.intake_months || null, p.english_req_type || 'None', p.english_req_score || null,
+    p.gpa_requirement || null,
+    p.requirements_json ? (typeof p.requirements_json === 'string' ? p.requirements_json : JSON.stringify(p.requirements_json)) : null,
+    p.field || null, p.scholarship_available ? 1 : 0,
+    p.description_en || null, p.source_url || null, p.status || 'active',
+    p.placement_year ? 1 : 0, p.internship_available ? 1 : 0,
+    p.international_eligible !== false && p.international_eligible !== 0 ? 1 : 0,
+    p.internship_paid || null, p.employer_partnerships || null, p.live_industry_projects ? 1 : 0,
+    p.professional_accreditation || null, p.graduate_outcome_source || null, p.graduate_outcome_date || null,
+    p.scholarship_amount || null, p.scholarship_conditions || null,
+    p.application_deadline || null, p.deposit_deadline || null, p.scholarship_deadline || null];
+}
+
 // Transactional update: entity + location + orbit_config + programs
 router.put('/full/:id', async (req, res) => {
   const conn = await db.getConnection();
@@ -270,44 +293,24 @@ router.put('/full/:id', async (req, res) => {
       );
     }
 
-    await conn.query('DELETE FROM programs WHERE entity_location_id = ?', [locationId]);
+    // Programs: update existing rows in place (ids, faculty and other columns the form does not
+    // send stay intact), insert new rows, and delete only rows the form no longer contains.
+    const [existingProgs] = await conn.query('SELECT id FROM programs WHERE entity_location_id = ?', [locationId]);
+    const existingIds = new Set(existingProgs.map(r => r.id));
+    const keep = new Set();
     for (const p of (programs || [])) {
       if (!p.program_type_id || !p.name) continue;
-      await conn.query(
-        `INSERT INTO programs (entity_location_id, program_type_id, name, language_of_instruction,
-         duration, tuition_fee, tuition_currency, intake_months, english_req_type, english_req_score,
-         gpa_requirement, requirements_json, field, scholarship_available, description_en, source_url, status,
-         placement_year, internship_available, international_eligible, internship_paid,
-         employer_partnerships, live_industry_projects, professional_accreditation,
-         graduate_outcome_source, graduate_outcome_date,
-         scholarship_amount, scholarship_conditions,
-         application_deadline, deposit_deadline, scholarship_deadline)
-         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?,
-                 ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
-        [locationId, p.program_type_id, p.name, p.language_of_instruction || 'English',
-         p.duration || null, p.tuition_fee || null, p.tuition_currency || 'EUR',
-         p.intake_months || null, p.english_req_type || 'None', p.english_req_score || null,
-         p.gpa_requirement || null,
-         p.requirements_json ? (typeof p.requirements_json === 'string' ? p.requirements_json : JSON.stringify(p.requirements_json)) : null,
-         p.field || null,
-         p.scholarship_available ? 1 : 0,
-         p.description_en || null, p.source_url || null, p.status || 'active',
-         p.placement_year ? 1 : 0,
-         p.internship_available ? 1 : 0,
-         p.international_eligible !== false ? 1 : 0,
-         p.internship_paid || null,
-         p.employer_partnerships || null,
-         p.live_industry_projects ? 1 : 0,
-         p.professional_accreditation || null,
-         p.graduate_outcome_source || null,
-         p.graduate_outcome_date || null,
-         p.scholarship_amount || null,
-         p.scholarship_conditions || null,
-         p.application_deadline || null,
-         p.deposit_deadline || null,
-         p.scholarship_deadline || null]
-      );
+      const vals = programValues(p);
+      const pid = parseInt(p.id, 10);
+      if (pid && existingIds.has(pid)) {
+        await conn.query(`UPDATE programs SET ${PROGRAM_COLS.map(c => c + '=?').join(', ')} WHERE id = ? AND entity_location_id = ?`, [...vals, pid, locationId]);
+        keep.add(pid);
+      } else {
+        await conn.query(`INSERT INTO programs (entity_location_id, ${PROGRAM_COLS.join(', ')}) VALUES (?, ${PROGRAM_COLS.map(() => '?').join(', ')})`, [locationId, ...vals]);
+      }
     }
+    const gone = [...existingIds].filter(id => !keep.has(id));
+    if (gone.length) await conn.query(`DELETE FROM programs WHERE entity_location_id = ? AND id IN (${gone.map(() => '?').join(',')})`, [locationId, ...gone]);
 
     await conn.commit();
     indexnow.ping(['/university?id=' + parseInt(req.params.id, 10)]);
