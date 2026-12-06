@@ -91,6 +91,24 @@ app.get('/admin', (req, res) => {
 // Injects dynamic SEO meta tags server-side so crawlers see them without JS
 const htmlEsc = s => String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 let universityHtmlCache = null;
+const TYPE_TR = { 'Bachelor Programs': 'Lisans', 'Master Programs': 'Yüksek Lisans', 'Foundation Programs': 'Foundation', 'Pathway Programs': 'Pathway',
+  'Pre-Master Programs': 'Pre-Master', 'Diploma Programs': 'Diploma', 'Certificate Programs': 'Sertifika', 'Other Credentials': 'Diğer' };
+async function renderProgramListSSR(id, uniName) {
+  const [rows] = await db.query(
+    `SELECT p.name, p.duration, p.tuition_fee, p.tuition_currency, p.language_of_instruction, pt.name AS type_name
+     FROM programs p JOIN entity_locations el ON el.id = p.entity_location_id LEFT JOIN program_types pt ON pt.id = p.program_type_id
+     WHERE el.entity_id = ? AND p.status = 'active' ORDER BY pt.name, p.name LIMIT 400`, [id]);
+  if (!rows.length) return '';
+  const byType = {};
+  rows.forEach(r => (byType[r.type_name || 'Other Credentials'] = byType[r.type_name || 'Other Credentials'] || []).push(r));
+  const summary = Object.entries(byType).map(([t, a]) => `${a.length} ${TYPE_TR[t] || t}`).join(', ');
+  const fee = r => r.tuition_fee > 0 ? `${r.tuition_currency || ''} ${Number(r.tuition_fee).toLocaleString('en-US', { maximumFractionDigits: 0 })}/yıl` : '';
+  const lists = Object.entries(byType).map(([t, a]) =>
+    `<h3 style="font-size:1rem;margin:18px 0 6px">${htmlEsc(TYPE_TR[t] || t)} (${a.length})</h3><ul style="padding-left:18px;margin:0">` +
+    a.map(r => `<li>${htmlEsc(r.name)}${[r.duration, r.language_of_instruction, fee(r)].filter(Boolean).length ? ' — ' + htmlEsc([r.duration, r.language_of_instruction, fee(r)].filter(Boolean).join(' · ')) : ''}</li>`).join('') +
+    '</ul>').join('');
+  return `<div class="ssr-progs"><h2 style="font-size:1.2rem">${htmlEsc(uniName)} programları</h2><p>${rows.length} program: ${htmlEsc(summary)}.</p>${lists}</div>`;
+}
 app.get('/university', async (req, res) => {
   const id = parseInt(req.query.id);
   if (!id) return res.sendFile(path.join(__dirname, 'public/university.html'));
@@ -125,6 +143,14 @@ app.get('/university', async (req, res) => {
       `<meta name="twitter:description" content="${htmlEsc(desc)}">`,
     ].filter(Boolean).join('\n  ');
     let html = universityHtmlCache.replace('<title>University — PANELEDU</title>', meta);
+    // Server-render the name, location, description and program list so crawlers that don't run
+    // JavaScript (GPTBot, ClaudeBot, PerplexityBot …) see the content. The page script replaces it.
+    try {
+      html = html.replace('<h1 class="uni-name" id="uName"></h1>', `<h1 class="uni-name" id="uName">${htmlEsc(u.name)}</h1>`)
+        .replace('<span id="uLoc"></span>', `<span id="uLoc">${htmlEsc(loc)}</span>`);
+      if (u.description_en) html = html.replace('<p class="desc d-none" id="uDesc"></p>', `<p class="desc" id="uDesc">${htmlEsc(u.description_en)}</p>`);
+      html = html.replace('<div id="progList"></div>', `<div id="progList">${await renderProgramListSSR(id, u.name)}</div>`);
+    } catch (e) { console.error('university ssr:', e.message); }
     try {
       const hl = await highlights.get(id);
       const sec = hl ? highlights.renderSection(u.name, hl) : '';
