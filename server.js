@@ -11,6 +11,7 @@ app.use(cors());
 app.use(express.json({ limit: '5mb' }));
 const { chromeMiddleware, injectChrome } = require('./utils/chrome');
 const blog = require('./utils/blog');
+const STARTED_AT = new Date().toISOString();
 app.use(chromeMiddleware);
 // Blog is rendered from content/blog/*.md; it must precede express.static (public/blog/ exists).
 const guide = require('./utils/guide');
@@ -41,6 +42,16 @@ app.get('/blog/:slug', async (req, res) => {
   res.status(404).sendFile(path.join(__dirname, 'public/404.html'));
 });
 
+// Deployed commit (used to confirm a deploy has gone live).
+app.get('/api/version', (req, res) => {
+  try {
+    const head = fs.readFileSync(path.join(__dirname, '.git/HEAD'), 'utf8').trim();
+    const ref = head.startsWith('ref: ') ? head.slice(5) : null;
+    let sha = ref ? (fs.existsSync(path.join(__dirname, '.git', ref)) ? fs.readFileSync(path.join(__dirname, '.git', ref), 'utf8').trim() : null) : head;
+    if (!sha && ref) { const pk = fs.readFileSync(path.join(__dirname, '.git/packed-refs'), 'utf8').split('\n').find(l => l.endsWith(' ' + ref)); sha = pk ? pk.split(' ')[0] : null; }
+    res.set('Cache-Control', 'no-store').json({ commit: sha ? sha.slice(0, 7) : null, started: STARTED_AT });
+  } catch (e) { res.json({ commit: null, started: STARTED_AT }); }
+});
 // Dynamic sitemap: static pages, blog posts and every active university page.
 async function sitemapEntries() {
   const urls = [['/', 'daily', '1.0'], ['/match', 'weekly', '0.9'], ['/programs', 'daily', '0.9'], ['/test', 'monthly', '0.7'], ['/blog', 'weekly', '0.8'], ['/about', 'yearly', '0.4'], ['/apply', 'monthly', '0.6']];
