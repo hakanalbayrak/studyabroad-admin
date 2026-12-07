@@ -3,7 +3,7 @@
 Updated 2026-12-04 (evening). Work order follows **Roadmap v2** at the top of ROADMAP.md. `[ ]` open, `[x]` done. "Owner" = needs the owner; "Claude" = can be done in a Claude session without input. Details and history are in ROADMAP.md; reminders are in REMINDERS.md.
 
 ## 1. Owner (needs a decision or a manual action)
-- [ ] **Hosting:** allow GPTBot, ClaudeBot and PerplexityBot in the cPanel WAF (they get 403 today).
+- [x] **Hosting:** AI bots get through via Cloudflare (done 2026-12-05, see docs/CLOUDFLARE_AI_BOTS.md).
 - [ ] **Trust pack inputs:** legal company name, address, phone, WhatsApp number, advisor photos; KVKK notice text for forms.
 - [ ] **Money path test**: submit one real application end to end (shortcut and funnel mode, on a phone), upload a transcript from the phone, check it in admin Applications and Doc Review, send one real email of each template, open/edit one entity in admin. This is the only path that earns money.
 - [ ] **Payments**: choose the provider for application / pre-acceptance fees (nothing can be built before this).
