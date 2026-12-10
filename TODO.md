@@ -8,7 +8,7 @@ Updated 2026-12-04 (evening). Work order follows **Roadmap v2** at the top of RO
 - [ ] **Money path test**: submit one real application end to end (shortcut and funnel mode, on a phone), upload a transcript from the phone, check it in admin Applications and Doc Review, send one real email of each template, open/edit one entity in admin. This is the only path that earns money.
 - [ ] **Payments**: choose the provider for application / pre-acceptance fees (nothing can be built before this).
 - [ ] **AI data agent (Epic 8 part 2)**: give the partner-school list; the review queue already exists.
-- [ ] **Constructor University**: updated tuition, scholarship and loan info from the school; then update program fees and the guide.
+- [x] **Constructor University**: Fall 2027 partner fact sheet applied 2026-12-10 (fees, scholarships, housing, visa, English, deadlines, Turkish YKS placement rule, programme list).
 - [ ] **Maastricht AP Calculus**: AB or BC? (text currently says the university does not state it).
 - [ ] **STEM Data Gaps artifact**: fill the notes; then tell Claude "notları oku" to apply them.
 - [ ] **Pathway category merge**: decide when to merge Pathway / Foundation / Preparation / Pre-Master into one "Hazırlık / Pathway" filter (after manual checks).
