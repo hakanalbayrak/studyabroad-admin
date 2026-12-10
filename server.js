@@ -176,7 +176,7 @@ app.get('/university', async (req, res) => {
           WHERE el.entity_id = ? AND p.status = 'active'`, [id]);
         kf = keyFacts.renderAuto(kr, u.name);
       }
-      if (kf) html = html.replace('<div class="u-tools">', kf + '<div class="u-tools">').replace('</head>', '<link href="/css/keyfacts.css?v=20261210" rel="stylesheet"></head>');
+      if (kf) html = html.replace('<div class="u-tools">', kf + '<div class="u-tools">').replace('</head>', '<link href="/css/keyfacts.css?v=20261210b" rel="stylesheet"></head>');
     } catch (e) { console.error('key facts on university page:', e.message); }
     try {
       const g = await guide.buildGuide(id);
