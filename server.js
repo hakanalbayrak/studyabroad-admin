@@ -11,6 +11,7 @@ app.use(cors());
 app.use(express.json({ limit: '5mb' }));
 const { chromeMiddleware, injectChrome } = require('./utils/chrome');
 const blog = require('./utils/blog');
+const keyFacts = require('./utils/keyFacts');
 const STARTED_AT = new Date().toISOString();
 app.use(chromeMiddleware);
 // Blog is rendered from content/blog/*.md; it must precede express.static (public/blog/ exists).
@@ -166,6 +167,10 @@ app.get('/university', async (req, res) => {
       const sec = hl ? highlights.renderSection(u.name, hl) : '';
       if (sec) html = html.replace('</main>', sec + '</main>').replace('</head>', '<link href="/css/highlights.css?v=20261204b" rel="stylesheet"></head>');
     } catch (e) { console.error('highlights on university page:', e.message); }
+    try {
+      const kf = keyFacts.render(await guide.getProfile('entity', id), u.name);
+      if (kf) html = html.replace('<div class="u-tools">', kf + '<div class="u-tools">').replace('</head>', '<link href="/css/keyfacts.css?v=20261210" rel="stylesheet"></head>');
+    } catch (e) { console.error('key facts on university page:', e.message); }
     try {
       const g = await guide.buildGuide(id);
       if (g) html = html.replace('</main>', guide.renderUniversitySection(g) + '</main>').replace('</head>', '<link href="/css/guide.css?v=20261016" rel="stylesheet"></head>');
