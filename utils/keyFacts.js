@@ -6,11 +6,11 @@ const has = v => typeof v === 'string' ? v.trim() !== '' : !!v;
 const CARDS = [
   ['tuition_note', 'Ücret', 'bi-cash-coin'],
   ['scholarship_note', 'Burs', 'bi-award'],
-  ['exam_note', 'Türk öğrenciler için kabul', 'bi-person-check'],
+  ['exam_note', 'Türk öğrenciler için kabul', 'bi-mortarboard'],
   ['english_note', 'İngilizce şartı', 'bi-translate'],
-  ['prep_note', 'Hazırlık programları', 'bi-signpost-split'],
-  ['housing_note', 'Yurt', 'bi-house-door'],
-  ['living_note', 'Vize ve yaşam', 'bi-passport'],
+  ['prep_note', 'Hazırlık programları', 'bi-info-circle'],
+  ['housing_note', 'Yurt', 'bi-building'],
+  ['living_note', 'Vize ve yaşam', 'bi-airplane'],
   ['deadline_note', 'Son başvuru tarihleri', 'bi-calendar-event'],
 ];
 function feeTable(rows) {
@@ -29,7 +29,7 @@ function render(profile, name) {
   const foot = [has(f.source_note) ? esc(f.source_note) : '', fmtDate(f.verified_at) ? 'Son kontrol: ' + fmtDate(f.verified_at) : ''].filter(Boolean).join(' · ');
   return `<section class="pe-section-tight kf-sec" id="onemli-bilgiler" aria-labelledby="kf-h"><div class="pe-wrap">
   <h2 id="kf-h" class="kf-h">${esc(name)}: önemli bilgiler</h2>
-  <div class="kf-grid">${cards.map(([k, t, ic]) => `<div class="kf-card${k === 'scholarship_note' && has(f.fee_table) ? ' kf-wide' : ''}"><h3><i class="bi ${ic}" aria-hidden="true"></i> ${t}</h3>${
+  <div class="kf-grid">${cards.map(([k, t, ic]) => `<div class="kf-card"><h3><i class="bi ${ic}" aria-hidden="true"></i> ${t}</h3>${
     k === 'scholarship_note' ? feeTable(f.fee_table) : ''}${has(f[k]) ? `<p>${esc(f[k])}</p>` : ''}</div>`).join('')}</div>
   ${foot ? `<p class="kf-foot">${foot}</p>` : ''}
 </div></section>`;
