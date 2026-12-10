@@ -168,7 +168,14 @@ app.get('/university', async (req, res) => {
       if (sec) html = html.replace('</main>', sec + '</main>').replace('</head>', '<link href="/css/highlights.css?v=20261204b" rel="stylesheet"></head>');
     } catch (e) { console.error('highlights on university page:', e.message); }
     try {
-      const kf = keyFacts.render(await guide.getProfile('entity', id), u.name);
+      let kf = keyFacts.render(await guide.getProfile('entity', id), u.name);
+      if (!kf) {
+        const [kr] = await db.query(`SELECT p.name, p.tuition_fee, p.tuition_currency, p.english_req_type, p.english_req_score, p.intake_months,
+            p.application_deadline, p.scholarship_available, p.scholarship_amount, pt.name AS type_name
+          FROM programs p JOIN entity_locations el ON el.id = p.entity_location_id LEFT JOIN program_types pt ON pt.id = p.program_type_id
+          WHERE el.entity_id = ? AND p.status = 'active'`, [id]);
+        kf = keyFacts.renderAuto(kr, u.name);
+      }
       if (kf) html = html.replace('<div class="u-tools">', kf + '<div class="u-tools">').replace('</head>', '<link href="/css/keyfacts.css?v=20261210" rel="stylesheet"></head>');
     } catch (e) { console.error('key facts on university page:', e.message); }
     try {
