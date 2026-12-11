@@ -11,7 +11,7 @@
   "explicit": [],
   "source_url": "https://www.kuleuven.be/english/",
   "basis_note": "",
-  "unassigned_reason": "kuleuven.be could not be reached from this environment (HTTP 502 / connection reset for every page, browser and curl); no official fee confirmed for these joint, Erasmus Mundus and LUCA arts programmes.",
+  "unassigned_reason": "Checked in Chrome 11 Dec 2026: KU Leuven's official tuition-fee tool (icts.kuleuven.be/apps/tuitionfees, 2027-28, Turkey, Master) lists only the regular KU Leuven programmes and has no entry for the LUCA arts masters (MA Music, MA Visual Arts, MA Audiovisual Arts), the Erasmus Mundus / joint programmes (RE:ANIMA, DocNomadsPlus, FilmMemory, Response-Able Futures, REPLAY, Sustainable Food Systems) or the joint bachelors (UNA Europa Sustainability, Pathfinder Film), whose fees are set by the consortium or by arts-programme rules. No official per-programme fee could be confirmed, so none is assigned.",
   "confidence": "low"
  }
 ]

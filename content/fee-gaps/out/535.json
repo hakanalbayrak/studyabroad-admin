@@ -13,11 +13,126 @@
     "program_id": 49193,
     "fee": 24800,
     "basis": "https://www.aston.ac.uk/study/courses/forensic-linguistics-ma (International students 24,800 annually, start September 2027)"
+   },
+   {
+    "program_id": 49196,
+    "fee": 24800,
+    "basis": "aston.ac.uk course page for MSc Artificial Intelligence for Health: 'International students' annual fee, September 2027 start (2027/28)"
+   },
+   {
+    "program_id": 49197,
+    "fee": 24800,
+    "basis": "aston.ac.uk course page for MSc Artificial Intelligence with Business Strategy: 'International students' annual fee, September 2027 start (2027/28)"
+   },
+   {
+    "program_id": 49200,
+    "fee": 25500,
+    "basis": "aston.ac.uk course page for MSc Cybersecurity Management: 'International students' annual fee, September 2027 start (2027/28)"
+   },
+   {
+    "program_id": 49202,
+    "fee": 25500,
+    "basis": "aston.ac.uk course page for MSc Digital Marketing and Analytics: 'International students' annual fee, September 2027 start (2027/28)"
+   },
+   {
+    "program_id": 49203,
+    "fee": 24800,
+    "basis": "aston.ac.uk course page for MSc Drug Delivery: 'International students' annual fee, September 2027 start (2027/28)"
+   },
+   {
+    "program_id": 49204,
+    "fee": 24800,
+    "basis": "aston.ac.uk course page for MSc Engineering Management: 'International students' annual fee, September 2027 start (2027/28)"
+   },
+   {
+    "program_id": 49207,
+    "fee": 25500,
+    "basis": "aston.ac.uk course page for MSc Financial Management: 'International students' annual fee, September 2027 start (2027/28)"
+   },
+   {
+    "program_id": 49208,
+    "fee": 25500,
+    "basis": "aston.ac.uk course page for MSc Financial Technology: 'International students' annual fee, September 2027 start (2027/28)"
+   },
+   {
+    "program_id": 49210,
+    "fee": 24800,
+    "basis": "aston.ac.uk course page for MSc Health Psychology: 'International students' annual fee, September 2027 start (2027/28)"
+   },
+   {
+    "program_id": 49212,
+    "fee": 25500,
+    "basis": "aston.ac.uk course page for MSc Human Resource Management: 'International students' annual fee, September 2027 start (2027/28)"
+   },
+   {
+    "program_id": 49213,
+    "fee": 25500,
+    "basis": "aston.ac.uk course page for MSc Information Systems and Business Analysis: 'International students' annual fee, September 2027 start (2027/28)"
+   },
+   {
+    "program_id": 49216,
+    "fee": 25500,
+    "basis": "aston.ac.uk course page for MSc Investment Analysis & Risk: 'International students' annual fee, September 2027 start (2027/28)"
+   },
+   {
+    "program_id": 49217,
+    "fee": 24800,
+    "basis": "aston.ac.uk course page for MSc Mechanical Engineering: 'International students' annual fee, September 2027 start (2027/28)"
+   },
+   {
+    "program_id": 49218,
+    "fee": 24800,
+    "basis": "aston.ac.uk course page for MSc Neuroscience for Drug Discovery: 'International students' annual fee, September 2027 start (2027/28)"
+   },
+   {
+    "program_id": 49219,
+    "fee": 24800,
+    "basis": "aston.ac.uk course page for MSc Pharmaceutical Sciences: 'International students' annual fee, September 2027 start (2027/28)"
+   },
+   {
+    "program_id": 49221,
+    "fee": 25500,
+    "basis": "aston.ac.uk course page for MSc Project Management: 'International students' annual fee, September 2027 start (2027/28)"
+   },
+   {
+    "program_id": 49222,
+    "fee": 24800,
+    "basis": "aston.ac.uk course page for MSc Psychology (Conversion): 'International students' annual fee, September 2027 start (2027/28)"
+   },
+   {
+    "program_id": 49223,
+    "fee": 24800,
+    "basis": "aston.ac.uk course page for MSc Stem Cells and Regenerative Medicine: 'International students' annual fee, September 2027 start (2027/28)"
+   },
+   {
+    "program_id": 49224,
+    "fee": 25500,
+    "basis": "aston.ac.uk course page for MSc Strategic Marketing Management: 'International students' annual fee, September 2027 start (2027/28)"
+   },
+   {
+    "program_id": 49225,
+    "fee": 24800,
+    "basis": "aston.ac.uk course page for MSc Supply Chain Management: 'International students' annual fee, September 2027 start (2027/28)"
+   },
+   {
+    "program_id": 49226,
+    "fee": 24800,
+    "basis": "aston.ac.uk course page for MSc Sustainable Chemical Engineering: 'International students' annual fee, September 2027 start (2027/28)"
+   },
+   {
+    "program_id": 49228,
+    "fee": 24800,
+    "basis": "aston.ac.uk course page for Master in Public Health: 'International students' annual fee, September 2027 start (2027/28)"
+   },
+   {
+    "program_id": 49229,
+    "fee": 31500,
+    "basis": "aston.ac.uk course page for Master of Business Administration (Full Time): 'International students' annual fee, September 2027 start (2027/28)"
    }
   ],
   "source_url": "https://www.aston.ac.uk/study/courses/forensic-linguistics-ma",
   "basis_note": "International annual tuition fee from course page, September 2027 start",
-  "unassigned_reason": "aston.ac.uk serves a Cloudflare challenge ('Just a moment...', HTTP 403) to the browser for almost all course pages; only MA Forensic Linguistics loaded (MA International Relations URL 404). Fees are set per course, so the rest cannot be mapped.",
-  "confidence": "medium"
+  "unassigned_reason": "No clearly matching course page for: MA International Relations (site only lists an MSc with a different name), MSc Entrepreneurship & Innovation, MSc Human Resource Development, MSc Sustainable Engineering, Masters in Management.",
+  "confidence": "high"
  }
 ]

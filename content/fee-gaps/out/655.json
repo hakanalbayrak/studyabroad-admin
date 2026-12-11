@@ -8,10 +8,36 @@
    "master": null
   },
   "rules": [],
-  "explicit": [],
-  "source_url": "https://www.zuyd.nl/sites/default/files/2026-01/Tuition%20fees%20and%20examination%20fees%202026-2027%20EN%203.0.pdf",
-  "basis_note": "",
-  "unassigned_reason": "zuyd.nl returns HTTP 403 (nginx) to the browser for every page incl. the fee PDF; rate group of these programmes could not be confirmed.",
-  "confidence": "low"
+  "explicit": [
+   {
+    "program_id": 58749,
+    "fee": 12280,
+    "basis": "zuyd-collegegeld.nl (Zuyd's official tuition fee checker, 2026-2027): non-EU/EEA, no DUO funding, no residence permit, full-time, 'Applied Data Science & Artificial Intelligence' = EUR 12,280 per year (institutional rate)"
+   },
+   {
+    "program_id": 58742,
+    "fee": 10210,
+    "basis": "zuyd-collegegeld.nl (Zuyd's official tuition fee checker, 2026-2027): non-EU/EEA, no DUO funding, no residence permit, full-time, 'International Business' = EUR 10,210 per year (institutional rate)"
+   },
+   {
+    "program_id": 58743,
+    "fee": 12280,
+    "basis": "zuyd-collegegeld.nl (Zuyd's official tuition fee checker, 2026-2027): non-EU/EEA, no DUO funding, no residence permit, full-time, 'Muziek (bachelor)' = EUR 12,280 per year (institutional rate)"
+   },
+   {
+    "program_id": 58745,
+    "fee": 12280,
+    "basis": "zuyd-collegegeld.nl (Zuyd's official tuition fee checker, 2026-2027): non-EU/EEA, no DUO funding, no residence permit, full-time, 'Theater (master)' = EUR 12,280 per year (institutional rate)"
+   },
+   {
+    "program_id": 58740,
+    "fee": 12280,
+    "basis": "zuyd-collegegeld.nl (Zuyd's official tuition fee checker, 2026-2027): non-EU/EEA, no DUO funding, no residence permit, full-time, 'Muziek (master)' = EUR 12,280 per year (institutional rate)"
+   }
+  ],
+  "source_url": "https://zuyd-collegegeld.nl/nl",
+  "basis_note": "Institutional tuition fee for non-EU/EEA students per year (2026-2027), read from Zuyd's own tuition fee checker for each programme.",
+  "unassigned_reason": "Bachelor Circular Cities & Communities is not listed in the Zuyd fee checker (no official rate group found).",
+  "confidence": "high"
  }
 ]
