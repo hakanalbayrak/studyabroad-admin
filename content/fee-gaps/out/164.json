@@ -1,0 +1,153 @@
+[
+ {
+  "id": 164,
+  "year": "2026/27",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 49593,
+    "fee": 17400,
+    "basis": "lsbu.ac.uk/study/course-finder/ba-hons-architecture (Architecture BA (Hons); international tuition fee, entry 2026/27, full-time per year)"
+   },
+   {
+    "program_id": 49595,
+    "fee": 17400,
+    "basis": "lsbu.ac.uk/study/course-finder/ba-hons-urban-environmental-planning (Urban and Environmental Planning BA (Hons); international tuition fee, entry 2026/27, full-time per year)"
+   },
+   {
+    "program_id": 49597,
+    "fee": 17400,
+    "basis": "lsbu.ac.uk/study/course-finder/beng-hons-building-services-engineering (Building Services Engineering BEng (Hons); international tuition fee, entry 2026/27, full-time per year)"
+   },
+   {
+    "program_id": 49598,
+    "fee": 17400,
+    "basis": "lsbu.ac.uk/study/course-finder/beng-hons-civil-engineering (Civil Engineering BEng (Hons); international tuition fee, entry 2026/27, full-time per year)"
+   },
+   {
+    "program_id": 49596,
+    "fee": 17400,
+    "basis": "lsbu.ac.uk/study/course-finder/beng-hons-electrical-electronic-engineering (Electrical and Electronic Engineering BEng (Hons); international tuition fee, entry 2026/27, full-time per year)"
+   },
+   {
+    "program_id": 49599,
+    "fee": 17400,
+    "basis": "lsbu.ac.uk/study/course-finder/electronic-and-computer-systems-engineering (Electronic and Computer Systems Engineering BEng (Hons); international tuition fee, entry 2026/27, full-time per year)"
+   },
+   {
+    "program_id": 49601,
+    "fee": 17400,
+    "basis": "lsbu.ac.uk/study/course-finder/Beng-Meng-hons-Mechanical-Engineering (BEng (Hons) / MEng Mechanical Engineering; international tuition fee, entry 2026/27, full-time per year)"
+   },
+   {
+    "program_id": 49600,
+    "fee": 17880,
+    "basis": "lsbu.ac.uk/study/course-finder/accounting-and-finance (Accounting and Finance BSc (Hons) (Main pathway); international tuition fee, entry 2026/27, full-time per year)"
+   },
+   {
+    "program_id": 49602,
+    "fee": 17400,
+    "basis": "lsbu.ac.uk/study/course-finder/architectural-technology (Architectural Technology BSc (Hons); international tuition fee, entry 2026/27, full-time per year)"
+   },
+   {
+    "program_id": 49603,
+    "fee": 17400,
+    "basis": "lsbu.ac.uk/study/course-finder/bsc-hons-building-surveying (Building Surveying BSc (Hons) ; international tuition fee, entry 2026/27, full-time per year)"
+   },
+   {
+    "program_id": 49608,
+    "fee": 17880,
+    "basis": "lsbu.ac.uk/study/course-finder/computer-science (Computer Science BSc (Hons); international tuition fee, entry 2026/27, full-time per year)"
+   },
+   {
+    "program_id": 49610,
+    "fee": 17880,
+    "basis": "lsbu.ac.uk/study/course-finder/computer-science-with-artificial-intelligence-bsc-hons (Computer Science (Artificial Intelligence) BSc (Hons); international tuition fee, entry 2026/27, full-time per year)"
+   },
+   {
+    "program_id": 49611,
+    "fee": 17880,
+    "basis": "lsbu.ac.uk/study/course-finder/bsc-hons-computer-science-cyber-security (Computer Science (Cyber Security) BSc (Hons); international tuition fee, entry 2026/27, full-time per year)"
+   },
+   {
+    "program_id": 49613,
+    "fee": 17880,
+    "basis": "lsbu.ac.uk/study/course-finder/bsc-hons-computer-science-data-engineering (Computer Science (Data Engineering) BSc (Hons); international tuition fee, entry 2026/27, full-time per year)"
+   },
+   {
+    "program_id": 49614,
+    "fee": 17400,
+    "basis": "lsbu.ac.uk/study/course-finder/bsc-hons-criminology (Criminology BSc (Hons); international tuition fee, entry 2026/27, full-time per year)"
+   },
+   {
+    "program_id": 49615,
+    "fee": 17400,
+    "basis": "lsbu.ac.uk/study/course-finder/bsc-hons-criminology-psychology (Criminology with Psychology BSc (Hons); international tuition fee, entry 2026/27, full-time per year)"
+   },
+   {
+    "program_id": 49616,
+    "fee": 17880,
+    "basis": "lsbu.ac.uk/study/course-finder/bsc-hons-marketing-with-digital-september-start (Digital Marketing BSc (Hons); international tuition fee, entry 2026/27, full-time per year)"
+   },
+   {
+    "program_id": 49620,
+    "fee": 17400,
+    "basis": "lsbu.ac.uk/study/course-finder/bsc-hons-forensic-sciences (Forensic Sciences BSc (Hons); international tuition fee, entry 2026/27, full-time per year)"
+   },
+   {
+    "program_id": 49622,
+    "fee": 17880,
+    "basis": "lsbu.ac.uk/study/course-finder/bsc-information-technology (Information Technology BSc (Hons); international tuition fee, entry 2026/27, full-time per year)"
+   },
+   {
+    "program_id": 49621,
+    "fee": 17880,
+    "basis": "lsbu.ac.uk/study/course-finder/marketing-with-advertising-and-digital-communications (Marketing with Advertising BSc (Hons); international tuition fee, entry 2026/27, full-time per year)"
+   },
+   {
+    "program_id": 49623,
+    "fee": 17400,
+    "basis": "lsbu.ac.uk/study/course-finder/bsc-mdes-product-design-technology (Product Design and Technology BSc (Hons) / MDes; international tuition fee, entry 2026/27, full-time per year)"
+   },
+   {
+    "program_id": 49624,
+    "fee": 17400,
+    "basis": "lsbu.ac.uk/study/course-finder/psychology (Psychology BSc (Hons) (Main pathway); international tuition fee, entry 2026/27, full-time per year)"
+   },
+   {
+    "program_id": 49625,
+    "fee": 17400,
+    "basis": "lsbu.ac.uk/study/course-finder/bsc-hons-psychology-child-development (Psychology (Child Development) BSc Hons; international tuition fee, entry 2026/27, full-time per year)"
+   },
+   {
+    "program_id": 49627,
+    "fee": 17400,
+    "basis": "lsbu.ac.uk/study/course-finder/psychology-clinical (Psychology BSc (Hons) (Clinical); international tuition fee, entry 2026/27, full-time per year)"
+   },
+   {
+    "program_id": 49626,
+    "fee": 17400,
+    "basis": "lsbu.ac.uk/study/course-finder/bsc-hons-psychology-forensic (Psychology (Forensic Pyschology) BSc (Hons); international tuition fee, entry 2026/27, full-time per year)"
+   },
+   {
+    "program_id": 49628,
+    "fee": 17400,
+    "basis": "lsbu.ac.uk/study/course-finder/bsc-hons-quantity-surveying (Quantity Surveying BSc (Hons); international tuition fee, entry 2026/27, full-time per year)"
+   },
+   {
+    "program_id": 49629,
+    "fee": 17400,
+    "basis": "lsbu.ac.uk/study/course-finder/law-llb-hons (Law LLB (Hons); international tuition fee, entry 2026/27, full-time per year)"
+   }
+  ],
+  "source_url": "https://www.lsbu.ac.uk/international/fees-and-funding",
+  "basis_note": "International tuition fee per year for 2026/27 entry (full-time, Southwark, September start), from each lsbu.ac.uk course-finder page (latest year shown). GBP 17,400 for most courses; GBP 17,880 for computing, accounting/finance and marketing courses.",
+  "unassigned_reason": "BEng Chemical Engineering: page header says GBP 17,400 but its 2026/27 fee table says GBP 15,900 (with an outdated home fee), so not assigned.",
+  "confidence": "high"
+ }
+]

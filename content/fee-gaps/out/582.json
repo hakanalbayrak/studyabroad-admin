@@ -1,0 +1,298 @@
+[
+ {
+  "id": 582,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 55604,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/art-and-design-with-creative-technologies-ba-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55605,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/business-management-ba-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55609,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/digital-animation-ba-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55610,
+    "fee": 19630,
+    "basis": "bcu.ac.uk/courses/digital-marketing-ba-hons-2027-28 (international, full-time 2 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55612,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/education-studies-ba-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55613,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/events-management-ba-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55614,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/fashion-business-promotion-ba-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55615,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/fashion-communication-ba-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55616,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/fashion-design-ba-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55617,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/film-and-screenwriting-ba-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55618,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/filmmaking-ba-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55619,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/fine-art-ba-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55620,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/graphic-design-ba-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55621,
+    "fee": 19630,
+    "basis": "bcu.ac.uk/courses/horology-ba-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55622,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/human-resource-management-ba-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55623,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/illustration-ba-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55624,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/interior-architecture-design-ba-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55625,
+    "fee": 19630,
+    "basis": "bcu.ac.uk/courses/jewellery-and-objects-ba-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55626,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/journalism-ba-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55627,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/landscape-architecture-ba-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55628,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/marketing-ba-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55631,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/media-and-communication-ba-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55632,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/music-business-ba-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55633,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/photography-ba-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55634,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/product-design-ba-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55637,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/sports-business-management-ba-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55639,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/textile-design-ba-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55640,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/civil-engineering-beng-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55641,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/electrical-and-electronic-engineering-beng-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55642,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/mechanical-engineering-beng-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55643,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/accounting-and-finance-bsc-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55644,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/architectural-technology-bsc-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55645,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/biomedical-science-bsc-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55646,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/business-finance-bsc-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55647,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/business-information-technology-bsc-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55648,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/computer-networks-and-security-bsc-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55649,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/computer-science-bsc-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55650,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/computer-science-with-artificial-intelligence-bsc-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55651,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/computing-information-technology-bsc-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55652,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/construction-management-bsc-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55653,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/cyber-security-bsc-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55654,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/digital-film-production-bsc-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55655,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/economics-bsc-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55656,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/finance-and-investment-bsc-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55657,
+    "fee": 19630,
+    "basis": "bcu.ac.uk/courses/gemmology-and-jewellery-studies-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55659,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/adult-nursing-bsc-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55660,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/mental-health-nursing-bsc-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55661,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/professional-policing-bsc-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55662,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/psychology-bsc-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55663,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/psychology-with-criminology-bsc-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55664,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/quantity-surveying-bsc-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55665,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/real-estate-bsc-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55666,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/software-engineering-bsc-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55667,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/sound-engineering-bsc-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55668,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/sport-and-exercise-science-bsc-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   },
+   {
+    "program_id": 55669,
+    "fee": 19220,
+    "basis": "bcu.ac.uk/courses/law-llb-hons-2027-28 (international, full-time 3 years, 2027/28, annual fee for first year)"
+   }
+  ],
+  "source_url": "https://www.bcu.ac.uk/international/fees-costs-and-scholarships/international-fees",
+  "basis_note": "International annual tuition fee for September 2027 entry (2027/28), full-time, from each bcu.ac.uk course page (-2027-28 pages). Most courses GBP 19,220; some (e.g. Horology, Jewellery, Gemmology, accelerated 2-year Digital Marketing) GBP 19,630.",
+  "unassigned_reason": "Early Childhood Studies: page states the course is not available to international students. No 2027/28 BCU course page under these names/degree types (BCU lists e.g. Criminology, Sociology as BSc, Architecture as BArch, Sports Media and Journalism): BA Architecture; BA Business with Marketing; BA Criminology; BA Criminology, Policing and Investigation; BA Marketing with Advertising and Public Relations; BA Media Production; BA Sociology; BA Sociology and Criminology; BA Sports Journalism; BSc Human Biosciences. Not guessed.",
+  "confidence": "high"
+ }
+]

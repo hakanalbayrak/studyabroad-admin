@@ -1,0 +1,178 @@
+[
+ {
+  "id": 568,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 51645,
+    "fee": 18740,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/30132-architecture-ba-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51646,
+    "fee": 18230,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/30293-criminal-justice-ba-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51647,
+    "fee": 18230,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/31520-criminology-ba-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51648,
+    "fee": 18230,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/36993-criminology-and-international-relations-ba-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51650,
+    "fee": 18230,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/31529-criminology-and-sociology-ba-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51651,
+    "fee": 18230,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/32491-early-childhood-studies-ba-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51654,
+    "fee": 18230,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/32564-events-management-ba-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51655,
+    "fee": 18230,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/33010-film-studies-ba-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51656,
+    "fee": 18230,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/30495-history-ba-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51657,
+    "fee": 18230,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/35786-history-of-art-and-museum-studies-ba-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51659,
+    "fee": 18740,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/36258-interior-architecture-ba-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51661,
+    "fee": 18230,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/35750-international-tourism-management-ba-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51664,
+    "fee": 18230,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/31781-marketing-ba-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51669,
+    "fee": 18230,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/30881-sociology-ba-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51677,
+    "fee": 18740,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/36183bgh-mechatronics-and-autonomous-systems-beng-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51678,
+    "fee": 18230,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/30089-accounting-and-finance-bsc-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51679,
+    "fee": 18740,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/31243-animal-behaviour-bsc-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51680,
+    "fee": 18740,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/32811-architectural-technology-bsc-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51682,
+    "fee": 18740,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/31900-biochemistry-bsc-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51685,
+    "fee": 18740,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/36142-biotechnology-bsc-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51686,
+    "fee": 18740,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/30176-building-surveying-bsc-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51701,
+    "fee": 18740,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/36889-cyber-security-bsc-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51705,
+    "fee": 18740,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/32330-forensic-anthropology-bsc-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51708,
+    "fee": 18230,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/36774-forensics-policing-and-investigations-bsc-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51709,
+    "fee": 18740,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/30773-geography-bsc-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51711,
+    "fee": 18740,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/30197-mathematics-bsc-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51712,
+    "fee": 18740,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/35757-mathematics-with-finance-bsc-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51719,
+    "fee": 18740,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/30847-quantity-surveying-bsc-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51720,
+    "fee": 18740,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/35741-real-estate-bsc-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51726,
+    "fee": 18740,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/30970-wildlife-conservation-bsc-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51727,
+    "fee": 18740,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/30990-zoology-bsc-hons (2027 entry; International tab, full-time per year)"
+   },
+   {
+    "program_id": 51728,
+    "fee": 18230,
+    "basis": "ljmu.ac.uk/study/courses/undergraduates/2027/30578-law-llb-hons (2027 entry; International tab, full-time per year)"
+   }
+  ],
+  "source_url": "https://www.ljmu.ac.uk/international/thinking-of-applying/tuition-fees",
+  "basis_note": "International tuition fee, full-time per year, for 2027 entry, from each ljmu.ac.uk course page (International tab). Classroom-based courses GBP 18,230, lab/studio-based GBP 18,740 as shown per page; placement year fee excluded.",
+  "unassigned_reason": "Policing Studies BA: page shows no international fee; Audio and Music Production: 2027 page redirects to course search (no course); Nutrition BSc and Policing and Investigations BSc: no 2027 course under those names/degree (only Sport Nutrition, Policing and Investigations BA); LLM Criminal Law and Criminal Justice: no such LLM (only a BA). Not guessed.",
+  "confidence": "high"
+ }
+]

@@ -1,0 +1,33 @@
+[
+ {
+  "id": 566,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 51465,
+    "fee": 22900,
+    "basis": "kingston.ac.uk/study/undergraduate/architecture-bamarch (Architecture BA/MArch; International, Year 1 2027/28 entry)"
+   },
+   {
+    "program_id": 51466,
+    "fee": 19800,
+    "basis": "kingston.ac.uk/study/undergraduate/media-content-and-communications-ba-hons (Media Content and Communications BA (Hons); International, Year 1 2027/28 entry)"
+   },
+   {
+    "program_id": 51467,
+    "fee": 21000,
+    "basis": "kingston.ac.uk/study/undergraduate/aerospace-engineering-meng/beng-hons (Aerospace Engineering MEng/BEng (Hons); International, Year 1 2027/28 entry)"
+   }
+  ],
+  "source_url": "https://www.kingston.ac.uk/study/fees-and-funding/international-student-finance",
+  "basis_note": "International fee, Year 1 for 2027/28 entry, per year, from the individual kingston.ac.uk course pages (fees are set per course).",
+  "unassigned_reason": "Kingston course pages returned HTTP 403 (Cloudflare challenge) for automated browser access after the first page, even at a slow sequential pace; not bypassed. Only the pages that loaded were used. Remaining programmes need their course pages read (URLs known from the site's sitemap). Not mappable to bands without the course pages.",
+  "confidence": "medium"
+ }
+]
