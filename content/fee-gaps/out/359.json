@@ -11,7 +11,7 @@
   "explicit": [],
   "source_url": "https://www.mmu.ac.uk/study/international/before-you-apply/fees-and-funding/tuition-fees",
   "basis_note": "no fee assigned",
-  "unassigned_reason": "mmu.ac.uk (fee page and all course pages) returned a Cloudflare 'Just a moment' challenge (HTTP 403) on every attempt from the automated browser; not bypassed. Earlier research only found ranges (UG GBP 20,000-21,500; PGT GBP 21,000-22,500), which cannot be mapped per programme.",
+  "unassigned_reason": "Second pass: mmu.ac.uk course pages (/study/undergraduate/course/..., /study/postgraduate/course/...) returned Cloudflare 504 / timed out repeatedly from the user's Chrome (home page loads, course pages and sitemap do not respond within 15-45 s), so the 8 remaining programmes (BA Joint Honours History & International Relations, History & Politics, Politics & Philosophy; BSc Environmental Science, Fashion Business and Management, Fashion Buying and Merchandising, Fashion Marketing; MA Education Leadership) could not be read. No fee guessed; no bypass attempted.",
   "confidence": "low"
  }
 ]

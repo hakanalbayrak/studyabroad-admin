@@ -198,11 +198,126 @@
     "program_id": 50403,
     "fee": 18945,
     "basis": "https://www.hull.ac.uk/study/undergraduate/courses/law-with-politics-llb-hons"
+   },
+   {
+    "program_id": 50404,
+    "fee": 18800,
+    "basis": "hull.ac.uk course page, International tab, Masters Fee per year, 2027 entry (1-year full-time, 2027/28)"
+   },
+   {
+    "program_id": 50405,
+    "fee": 18800,
+    "basis": "hull.ac.uk course page, International tab, Masters Fee per year, 2027 entry (1-year full-time, 2027/28)"
+   },
+   {
+    "program_id": 50406,
+    "fee": 18800,
+    "basis": "hull.ac.uk course page, International tab, Masters Fee per year, 2027 entry (1-year full-time, 2027/28)"
+   },
+   {
+    "program_id": 50407,
+    "fee": 12000,
+    "basis": "hull.ac.uk course page, International tab, Masters Fee per year, 2027 entry (1-year full-time, 2027/28)"
+   },
+   {
+    "program_id": 50408,
+    "fee": 18800,
+    "basis": "hull.ac.uk course page, International tab, Masters Fee per year, 2027 entry (1-year full-time, 2027/28)"
+   },
+   {
+    "program_id": 50409,
+    "fee": 18800,
+    "basis": "hull.ac.uk course page, International tab, Masters Fee per year, 2027 entry (1-year full-time, 2027/28)"
+   },
+   {
+    "program_id": 50410,
+    "fee": 18800,
+    "basis": "hull.ac.uk course page, International tab, Masters Fee per year, 2027 entry (1-year full-time, 2027/28)"
+   },
+   {
+    "program_id": 50411,
+    "fee": 18800,
+    "basis": "hull.ac.uk course page, International tab, Masters Fee per year, 2027 entry (1-year full-time, 2027/28)"
+   },
+   {
+    "program_id": 50412,
+    "fee": 18800,
+    "basis": "hull.ac.uk course page, International tab, Masters Fee per year, 2027 entry (1-year full-time, 2027/28)"
+   },
+   {
+    "program_id": 50413,
+    "fee": 18800,
+    "basis": "hull.ac.uk course page, International tab, Masters Fee per year, 2027 entry (1-year full-time, 2027/28)"
+   },
+   {
+    "program_id": 50414,
+    "fee": 18800,
+    "basis": "hull.ac.uk course page, International tab, Masters Fee per year, 2027 entry (1-year full-time, 2027/28)"
+   },
+   {
+    "program_id": 50415,
+    "fee": 18800,
+    "basis": "hull.ac.uk course page, International tab, Masters Fee per year, 2027 entry (1-year full-time, 2027/28)"
+   },
+   {
+    "program_id": 50416,
+    "fee": 19725,
+    "basis": "hull.ac.uk course page, International tab, Masters Fee per year, 2027 entry (1-year full-time, 2027/28)"
+   },
+   {
+    "program_id": 50417,
+    "fee": 13500,
+    "basis": "hull.ac.uk course page, International tab, Masters Fee per year, 2027 entry (1-year full-time, 2027/28)"
+   },
+   {
+    "program_id": 50418,
+    "fee": 13500,
+    "basis": "hull.ac.uk course page, International tab, Masters Fee per year, 2027 entry (1-year full-time, 2027/28)"
+   },
+   {
+    "program_id": 50419,
+    "fee": 19725,
+    "basis": "hull.ac.uk course page, International tab, Masters Fee per year, 2027 entry (1-year full-time, 2027/28)"
+   },
+   {
+    "program_id": 50420,
+    "fee": 19725,
+    "basis": "hull.ac.uk course page, International tab, Masters Fee per year, 2027 entry (1-year full-time, 2027/28)"
+   },
+   {
+    "program_id": 50421,
+    "fee": 19355,
+    "basis": "hull.ac.uk course page, International tab, Masters Fee per year, 2027 entry (1-year full-time, 2027/28)"
+   },
+   {
+    "program_id": 50422,
+    "fee": 19725,
+    "basis": "hull.ac.uk course page, International tab, Masters Fee per year, 2027 entry (1-year full-time, 2027/28)"
+   },
+   {
+    "program_id": 50423,
+    "fee": 19725,
+    "basis": "hull.ac.uk course page, International tab, Masters Fee per year, 2027 entry (1-year full-time, 2027/28)"
+   },
+   {
+    "program_id": 50424,
+    "fee": 19725,
+    "basis": "hull.ac.uk course page, International tab, Masters Fee per year, 2027 entry (1-year full-time, 2027/28)"
+   },
+   {
+    "program_id": 50425,
+    "fee": 19975,
+    "basis": "hull.ac.uk course page, International tab, Masters Fee per year, 2027 entry (1-year full-time, 2027/28)"
+   },
+   {
+    "program_id": 50426,
+    "fee": 18800,
+    "basis": "hull.ac.uk course page, International tab, Masters Fee per year, 2027 entry (1-year full-time, 2027/28)"
    }
   ],
-  "source_url": "https://www.hull.ac.uk/study/undergraduate/courses",
-  "basis_note": "International standard course fee per year for 2027-28 from each Hull undergraduate course page (International tab text; page notes 2028 fees not yet confirmed). Placement/abroad-year reduced fees not used.",
-  "unassigned_reason": "All 23 masters: Hull PGT pages render the international fee only in a client-side tab that could not be read (only the home fee displays; embedded data ambiguous), so no masters fee assigned. Undergraduate: BSc Electrical and Electronic Engineering (only BEng/MEng exists), BSc Sport and Exercise with Nutrition (no course page), BSc Financial Management (page shows no international fee).",
+  "source_url": "https://www.hull.ac.uk/study/postgraduate-taught/courses",
+  "basis_note": "Undergraduate: International course fee per year 2027-28 from each Hull course page. Masters: Masters Fee per year shown in the International tab of each Hull postgraduate-taught course page (2027 entry, 1-year full-time; page notes 2028 fees not yet confirmed). Social Justice and Community Engagement is listed on the page as Social Justice and Community Development.",
+  "unassigned_reason": "Undergraduate: BSc Electrical and Electronic Engineering (only BEng/MEng exists), BSc Sport and Exercise with Nutrition (no course page), BSc Financial Management (page shows no international fee).",
   "confidence": "medium"
  }
 ]

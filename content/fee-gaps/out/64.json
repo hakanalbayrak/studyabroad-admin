@@ -11,7 +11,7 @@
   "explicit": [],
   "source_url": "https://umanitoba.ca/registrar/tuition-fees/undergraduate",
   "basis_note": "no fee assigned",
-  "unassigned_reason": "2026-27 tuition is charged per credit hour by the teaching unit of each course (international: Arts 689.23, Science 804.00, Engineering 683.43, Management 895.68, Agricultural and Food Sciences 808.09, Environment Earth and Resources 804.00 per credit hour); no official page states a full-time annual credit-hour load, and students take courses across units. The only annual figures (umanitoba.ca/explore/student-experience/tuition-and-financial-supports, international full course load Sept-April: Arts 24,000; Science 28,000; Business 26,700; Engineering 31,400; Agricultural and Food Sciences 27,900; Environment Earth and Resources 27,400; Kinesiology and Recreation Management 30,700) are approximate and bundle program/lab fees, U-Pass, gym, UMSU health & dental and international health insurance, so they are not tuition-only.",
-  "confidence": "low"
+  "unassigned_reason": "Re-checked in Chrome 11 Dec 2026 (umanitoba.ca/registrar/tuition-fees/undergraduate): international tuition is charged per credit hour by the teaching unit (Arts 689.23, Science 804.00, Engineering 683.43, Management 895.68 ...) and no official page states a full-time annual credit load or an annual tuition, so no annual fee is derived for the 79 degree programmes.",
+  "confidence": "medium"
  }
 ]
