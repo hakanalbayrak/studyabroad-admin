@@ -1,0 +1,17 @@
+[
+ {
+  "id": 251,
+  "year": "2026/27",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [],
+  "source_url": "https://www.abdn.ac.uk/media/site/students/documents/PGTaught-tuition-fees-2026-27.pdf",
+  "basis_note": "no fee assigned",
+  "unassigned_reason": "The 2026/27 PGT fee schedule lists LLM International Trade Law (GBP 23,000) and several other 'with Professional Skills' LLMs (GBP 26,250) but no row for International Trade Law and Treaty Negotiation with Professional Skills; not inferred.",
+  "confidence": "low"
+ }
+]

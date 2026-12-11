@@ -1,0 +1,118 @@
+[
+ {
+  "id": 79,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 52971,
+    "fee": 18635,
+    "basis": "https://www.bournemouth.ac.uk/study/courses/ba-hons-criminology (September 2027 start, Int'l fee per year)"
+   },
+   {
+    "program_id": 52969,
+    "fee": 18635,
+    "basis": "https://www.bournemouth.ac.uk/study/courses/ba-hons-criminology-psychology (September 2027 start, Int'l fee per year)"
+   },
+   {
+    "program_id": 52970,
+    "fee": 19685,
+    "basis": "https://www.bournemouth.ac.uk/study/courses/ba-hons-film-tv-production (September 2027 start, Int'l fee per year)"
+   },
+   {
+    "program_id": 52974,
+    "fee": 18635,
+    "basis": "https://www.bournemouth.ac.uk/study/courses/ba-hons-marketing-communications-digital-strategy (September 2027 start, Int'l fee per year)"
+   },
+   {
+    "program_id": 52977,
+    "fee": 18685,
+    "basis": "https://www.bournemouth.ac.uk/study/courses/ba-hons-social-work (September 2027 start, Int'l fee per year)"
+   },
+   {
+    "program_id": 52975,
+    "fee": 18635,
+    "basis": "https://www.bournemouth.ac.uk/study/courses/ba-hons-tourism-management (September 2027 start, Int'l fee per year)"
+   },
+   {
+    "program_id": 52979,
+    "fee": 18685,
+    "basis": "https://www.bournemouth.ac.uk/study/courses/bsc-hons-adult-nursing (September 2027 start, Int'l fee per year)"
+   },
+   {
+    "program_id": 52978,
+    "fee": 18685,
+    "basis": "https://www.bournemouth.ac.uk/study/courses/bsc-hons-biomedical-science (September 2027 start, Int'l fee per year)"
+   },
+   {
+    "program_id": 52980,
+    "fee": 18685,
+    "basis": "https://www.bournemouth.ac.uk/study/courses/bsc-hons-business-computing-analytics (September 2027 start, Int'l fee per year)"
+   },
+   {
+    "program_id": 52982,
+    "fee": 18685,
+    "basis": "https://www.bournemouth.ac.uk/study/courses/bsc-hons-computer-science (September 2027 start, Int'l fee per year)"
+   },
+   {
+    "program_id": 52981,
+    "fee": 18685,
+    "basis": "https://www.bournemouth.ac.uk/study/courses/bsc-hons-cyber-security-digital-forensics (September 2027 start, Int'l fee per year)"
+   },
+   {
+    "program_id": 52983,
+    "fee": 18635,
+    "basis": "https://www.bournemouth.ac.uk/study/courses/bsc-hons-economics (September 2027 start, Int'l fee per year)"
+   },
+   {
+    "program_id": 52985,
+    "fee": 18635,
+    "basis": "https://www.bournemouth.ac.uk/study/courses/bsc-hons-marketing (September 2027 start, Int'l fee per year)"
+   },
+   {
+    "program_id": 52984,
+    "fee": 18685,
+    "basis": "https://www.bournemouth.ac.uk/study/courses/bsc-hons-mental-health-nursing (September 2027 start, Int'l fee per year)"
+   },
+   {
+    "program_id": 52986,
+    "fee": 19685,
+    "basis": "https://www.bournemouth.ac.uk/study/courses/bsc-hons-midwifery (September 2027 start, Int'l fee per year)"
+   },
+   {
+    "program_id": 52987,
+    "fee": 18685,
+    "basis": "https://www.bournemouth.ac.uk/study/courses/bsc-hons-networks-cyber-security (September 2027 start, Int'l fee per year)"
+   },
+   {
+    "program_id": 52989,
+    "fee": 19685,
+    "basis": "https://www.bournemouth.ac.uk/study/courses/bsc-hons-occupational-therapy (September 2027 start, Int'l fee per year)"
+   },
+   {
+    "program_id": 52988,
+    "fee": 18685,
+    "basis": "https://www.bournemouth.ac.uk/study/courses/bsc-hons-paramedic-science (September 2027 start, Int'l fee per year)"
+   },
+   {
+    "program_id": 52990,
+    "fee": 20685,
+    "basis": "https://www.bournemouth.ac.uk/study/courses/bsc-hons-physiotherapy (September 2027 start, Int'l fee per year)"
+   },
+   {
+    "program_id": 52991,
+    "fee": 17685,
+    "basis": "https://www.bournemouth.ac.uk/study/courses/bsc-hons-psychology-education (September 2027 start, Int'l fee per year)"
+   }
+  ],
+  "source_url": "https://www.bournemouth.ac.uk/study/undergraduate/undergraduate-fees-funding",
+  "basis_note": "international (Int'l) tuition fee per year shown in each course page fee box, September 2027 start",
+  "unassigned_reason": "2-year accelerated BA Business and Management page shows only UK fee; BA Business and Management (Human Resource Management) returns 404; BA Communication and Media (accelerated) and BA International Tourism and Hospitality Management pages return an error (no access/not found); BA Marketing Communications for Social Change and BEng Mechatronics and Robotics pages show no international fee for 2027 entry. Site is behind a Cloudflare check that intermittently blocks the fee page and course search.",
+  "confidence": "high"
+ }
+]

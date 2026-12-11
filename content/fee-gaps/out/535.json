@@ -1,0 +1,23 @@
+[
+ {
+  "id": 535,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 49193,
+    "fee": 24800,
+    "basis": "https://www.aston.ac.uk/study/courses/forensic-linguistics-ma (International students 24,800 annually, start September 2027)"
+   }
+  ],
+  "source_url": "https://www.aston.ac.uk/study/courses/forensic-linguistics-ma",
+  "basis_note": "International annual tuition fee from course page, September 2027 start",
+  "unassigned_reason": "aston.ac.uk serves a Cloudflare challenge ('Just a moment...', HTTP 403) to the browser for almost all course pages; only MA Forensic Linguistics loaded (MA International Relations URL 404). Fees are set per course, so the rest cannot be mapped.",
+  "confidence": "medium"
+ }
+]

@@ -1,0 +1,208 @@
+[
+ {
+  "id": 357,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 50364,
+    "fee": 19305,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/business-economics-ba-hons"
+   },
+   {
+    "program_id": 50367,
+    "fee": 19305,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/business-management-ba-hons"
+   },
+   {
+    "program_id": 50368,
+    "fee": 19305,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/business-management-with-accounting-ba-hons"
+   },
+   {
+    "program_id": 50363,
+    "fee": 19305,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/business-management-with-entrepreneurship-ba-hons"
+   },
+   {
+    "program_id": 50366,
+    "fee": 19305,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/business-management-with-financial-management-ba-hons"
+   },
+   {
+    "program_id": 50365,
+    "fee": 19305,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/business-management-with-human-resource-management-ba-hons"
+   },
+   {
+    "program_id": 50369,
+    "fee": 19305,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/business-management-with-logistics-and-supply-chain-ba-hons"
+   },
+   {
+    "program_id": 50371,
+    "fee": 18945,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/early-childhood-studies-early-years-educator-ba-hons"
+   },
+   {
+    "program_id": 50370,
+    "fee": 19305,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/international-business-ba-hons"
+   },
+   {
+    "program_id": 50372,
+    "fee": 19305,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/marketing-ba-hons"
+   },
+   {
+    "program_id": 50374,
+    "fee": 19305,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/marketing-and-management-ba-hons"
+   },
+   {
+    "program_id": 50373,
+    "fee": 21520,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/biomedical-engineering-beng-meng-hons"
+   },
+   {
+    "program_id": 50375,
+    "fee": 21520,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/civil-engineering-beng-meng-hons"
+   },
+   {
+    "program_id": 50378,
+    "fee": 21520,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/electrical-and-electronic-engineering-beng-meng-hons"
+   },
+   {
+    "program_id": 50376,
+    "fee": 19305,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/accounting-bsc-hons"
+   },
+   {
+    "program_id": 50377,
+    "fee": 19305,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/accounting-and-financial-management-bsc-hons"
+   },
+   {
+    "program_id": 50379,
+    "fee": 21520,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/nursing-adult-bsc-hons"
+   },
+   {
+    "program_id": 50380,
+    "fee": 21520,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/biochemistry-bsc-msci-hons"
+   },
+   {
+    "program_id": 50381,
+    "fee": 21520,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/nursing-child-bsc-hons"
+   },
+   {
+    "program_id": 50382,
+    "fee": 19305,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/economics-bsc-hons"
+   },
+   {
+    "program_id": 50384,
+    "fee": 21520,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/nursing-learning-disability-bsc-hons"
+   },
+   {
+    "program_id": 50385,
+    "fee": 21520,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/nursing-mental-health-bsc-hons"
+   },
+   {
+    "program_id": 50386,
+    "fee": 21520,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/artificial-intelligence-bsc-meng-hons"
+   },
+   {
+    "program_id": 50388,
+    "fee": 21520,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/computer-science-bsc-meng-hons"
+   },
+   {
+    "program_id": 50387,
+    "fee": 21520,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/computer-science-bsc-meng-hons"
+   },
+   {
+    "program_id": 50389,
+    "fee": 21520,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/computer-science-and-cyber-security-bsc-meng-hons"
+   },
+   {
+    "program_id": 50390,
+    "fee": 21520,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/computer-science-for-games-programming-bsc-meng-hons"
+   },
+   {
+    "program_id": 50391,
+    "fee": 21520,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/computer-science-for-games-programming-bsc-meng-hons"
+   },
+   {
+    "program_id": 50392,
+    "fee": 21520,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/robotics-and-artificial-intelligence-bsc-meng-hons"
+   },
+   {
+    "program_id": 50395,
+    "fee": 21520,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/robotics-and-artificial-intelligence-bsc-meng-hons"
+   },
+   {
+    "program_id": 50393,
+    "fee": 21520,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/software-engineering-bsc-meng-hons"
+   },
+   {
+    "program_id": 50394,
+    "fee": 21520,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/software-engineering-bsc-meng-hons"
+   },
+   {
+    "program_id": 50396,
+    "fee": 21520,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/physics-bsc-mphys"
+   },
+   {
+    "program_id": 50397,
+    "fee": 21520,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/theoretical-physics-bsc-mphys-hons"
+   },
+   {
+    "program_id": 50399,
+    "fee": 18945,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/mathematics-bsc-hons"
+   },
+   {
+    "program_id": 50401,
+    "fee": 18945,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/law-llb-hons"
+   },
+   {
+    "program_id": 50402,
+    "fee": 18945,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/law-with-criminology-llb-hons"
+   },
+   {
+    "program_id": 50403,
+    "fee": 18945,
+    "basis": "https://www.hull.ac.uk/study/undergraduate/courses/law-with-politics-llb-hons"
+   }
+  ],
+  "source_url": "https://www.hull.ac.uk/study/undergraduate/courses",
+  "basis_note": "International standard course fee per year for 2027-28 from each Hull undergraduate course page (International tab text; page notes 2028 fees not yet confirmed). Placement/abroad-year reduced fees not used.",
+  "unassigned_reason": "All 23 masters: Hull PGT pages render the international fee only in a client-side tab that could not be read (only the home fee displays; embedded data ambiguous), so no masters fee assigned. Undergraduate: BSc Electrical and Electronic Engineering (only BEng/MEng exists), BSc Sport and Exercise with Nutrition (no course page), BSc Financial Management (page shows no international fee).",
+  "confidence": "medium"
+ }
+]
