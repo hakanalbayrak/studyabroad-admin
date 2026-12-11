@@ -1,0 +1,11 @@
+[{"id": 445, "year": "2026/27", "currency": "USD",
+ "level_default": {"bachelor": null, "master": null},
+ "rules": [],
+ "explicit": [
+  {"program_id": 44758, "fee": 44814, "basis": "Isenberg Master of Finance on-campus (full-time 9-12 months), out-of-state/international estimated total tuition and mandatory fees AY 2026-27: 44,814-50,534 (range depends on prerequisite coursework); lower bound = programme without extra prerequisites, whole programme <=12 months, official page bundles mandatory fees"},
+  {"program_id": 44750, "fee": 28675, "basis": "Isenberg on-campus MSBA (1-year full-time programme, offered in Amherst or Newton/Charles River Campus): 925 per credit x 31 credits = 28,675 programme tuition"}
+ ],
+ "source_url": "https://www.isenberg.umass.edu/programs/masters/ms/business-analytics/on-campus/tuition-aid",
+ "basis_note": "Isenberg programme tuition pages (MF: https://www.isenberg.umass.edu/programs/masters/specialized/finance/tuition-aid; MSBA on-campus tuition-aid page) for 2026-27; Isenberg says to disregard general Bursar graduate estimates for these programmes. General Bursar out-of-state/international graduate rate is 19,532.50 tuition per semester at 12+ credits.",
+ "unassigned_reason": "M.S. Statistics at the Charles River Campus (Newton, evening/remote, 30 credits, 'as little as 1.5 years') has no published tuition rate on the department or Newton programme pages and is not confirmed to follow the Amherst Bursar table.",
+ "confidence": "medium"}]

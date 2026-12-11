@@ -218,11 +218,16 @@
     "program_id": 50914,
     "fee": 35000,
     "basis": "https://www.southampton.ac.uk/courses/systems-control-signal-processing-masters-msc"
+   },
+   {
+    "program_id": 50834,
+    "fee": 34700,
+    "basis": "https://www.southampton.ac.uk/courses/audiology-with-clinical-placement-masters-msc (2-year MSc: year 1 fee; year 2 (clinical placement) charged at 20% of the 28/29 fee)"
    }
   ],
   "source_url": "https://www.southampton.ac.uk/courses/postgraduate-taught",
   "basis_note": "EU and international fee for a year's study, per course page, entry Sept 2027 (a few pages still show Sept 2026 entry)",
-  "unassigned_reason": "LLM International Commercial and Corporate Law not found in current course finder; Biodiversity and Conservation, Environmental Consultancy, Environmental Monitoring and Assessment, Environmental Pollution Control, Sustainability and Mobile Communications and Smart Networking now redirect to different courses (discontinued); MSc Audiology with Clinical Placement is 2 years with year 1 GBP 34,700 and year 2 at 20% of the 28/29 fee (no flat annual fee).",
+  "unassigned_reason": "LLM International Commercial and Corporate Law not found in current course finder; Biodiversity and Conservation, Environmental Consultancy, Environmental Monitoring and Assessment, Environmental Pollution Control, Sustainability and Mobile Communications and Smart Networking now redirect to different courses (discontinued).",
   "confidence": "high"
  }
 ]

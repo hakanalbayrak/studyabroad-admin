@@ -1,0 +1,33 @@
+[
+ {
+  "id": 59,
+  "year": "2026/27",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 57974,
+    "fee": 13080,
+    "basis": "https://collegegeldmeter.fontys.nl/en (Fontys tuition fees indicator 2026-2027; New / non-EU-EEA / Fulltime): EUR 13,080 for B Mechatronica (Mechatronics)"
+   },
+   {
+    "program_id": 57982,
+    "fee": 13080,
+    "basis": "https://collegegeldmeter.fontys.nl/en (Fontys tuition fees indicator 2026-2027; New / non-EU-EEA / Fulltime): EUR 13,080 for M System Design"
+   },
+   {
+    "program_id": 57976,
+    "fee": 13080,
+    "basis": "https://collegegeldmeter.fontys.nl/en (Fontys tuition fees indicator 2026-2027; New / non-EU-EEA / Fulltime): EUR 13,080 for Fontys Academy of the Arts bachelors incl. B Muziek (Music) = Conservatory"
+   }
+  ],
+  "source_url": "https://www.fontys.nl/en/Study-at-Fontys/Practical-information/Finance/Tuition-fees-indicator-2026-2027.htm",
+  "basis_note": "Fontys institutional tuition fee 2026-2027 for non-EU/EEA full-time students (standard EUR 10,210 with listed exceptions)",
+  "unassigned_reason": "M Applied Quantum Technology is charged 'according to rate HvA' (amount not given); the joint-degree Master Artificial Intelligence Translator is not listed in the indicator.",
+  "confidence": "high"
+ }
+]

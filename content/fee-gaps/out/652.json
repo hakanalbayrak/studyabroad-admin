@@ -1,0 +1,17 @@
+[
+ {
+  "id": 652,
+  "year": "2026/27",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [],
+  "source_url": "https://www.wur.nl/en/education/master/study-expenses-masters/tuition-fees-and-study-finances",
+  "basis_note": "",
+  "unassigned_reason": "WUR fee page gives only the standard non-EU fee (EUR 21,900 for 2026-27) plus separate rules for Water Technology and GIMA joint degrees; the double-degree programme pages (Earth System Sciences, Food Studies, EUR-Organic, Animal Biodiversity and Genomics) and MADE (joint with TU Delft) state no fee, so it is not confirmed that the standard fee applies.",
+  "confidence": "low"
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "id": 305,
+  "year": "2026/27",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [],
+  "source_url": "https://www.rennes-sb.com/fees-and-scholarships/",
+  "basis_note": "",
+  "unassigned_reason": "Fee page (rechecked) gives Cyber Security and International Music Business only as a two-year M1+M2 total (EUR 28,900; direct M2 entry EUR 18,500), with no annual figure; MSc Immersive Design Management is not listed; 'Programme Grandes Ecoles' (Master in Management) has different fees per year (Pre-Master 16,000 / M1 16,500 / M2 17,500) and is a master-level programme, so no single bachelor fee.",
+  "confidence": "low"
+ }
+]

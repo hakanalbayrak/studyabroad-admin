@@ -1,0 +1,10 @@
+[{"id": 100, "year": "2026/27", "currency": "USD",
+ "level_default": {"bachelor": null, "master": null},
+ "rules": [],
+ "explicit": [
+  {"program_id": 54039, "fee": 22500, "basis": "UConn CISS 2026-27 international cost of attendance, MS Business Analytics and Project Management: tuition 22,500 per year (18 credits per year, Fall/Spring, x 1,250 per credit fee-based rate, same for international students; fees 900 listed separately and excluded)"}
+ ],
+ "source_url": "https://international.global.uconn.edu/coa/",
+ "basis_note": "Per-credit rate 1,250 (2026-27, fee-based, residency-independent) confirmed by Bursar 2026-2027 Graduate Program Rates sheet and https://analytics.business.uconn.edu/cost-financial-aid/ (37-credit programme total 46,250).",
+ "unassigned_reason": null,
+ "confidence": "high"}]

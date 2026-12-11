@@ -1,0 +1,10 @@
+[{"id": 428, "year": "2026/27", "currency": "USD",
+ "level_default": {"bachelor": null, "master": null},
+ "rules": [],
+ "explicit": [
+  {"program_id": 41491, "fee": 36054, "basis": "CSU 2026-27 tuition schedule: nonresident graduate full-time tuition (9 or more credits) 14,949.20 per semester x 2 = 29,898.40, plus MCIS graduate differential tuition 342 per credit x 9 credits (full-time load) x 2 semesters = 6,156; total 36,054 tuition only (mandatory fees excluded)"}
+ ],
+ "source_url": "https://www.budgets.colostate.edu/Forms/Tuition_Fees/TuitionAndFees.pdf",
+ "basis_note": "Figures from the FY27 (2026-27) tuition schedule presented to the Board of Governors, May 2026. For comparison, CSU ISSS lists 'Graduate: College of Business' tuition+required fees at 39,013 per year (9 credits per semester, average differential included).",
+ "unassigned_reason": null,
+ "confidence": "medium"}]

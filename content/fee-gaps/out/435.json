@@ -1,0 +1,7 @@
+[{"id": 435, "year": "2026/27", "currency": "USD",
+ "level_default": {"bachelor": null, "master": null},
+ "rules": [], "explicit": [],
+ "source_url": "https://www.nec.edu/admissions/admissions/graduate-tuition/",
+ "basis_note": "NEC 2026-27 graduate tuition table: MS Computer Information Systems (On Campus) 36 credits at 605 per credit, fees 183 per term, estimated total programme cost 23,427 (Executive online/hybrid MS AI, Data Science, Health Informatics are 510 per credit).",
+ "unassigned_reason": "Only a per-credit rate and a whole-programme total are published; the programme page says the 36-credit MS CIS 'can be completed in one to two years' in seven-week terms, and no official full-time load per term/year is stated, so neither annualising nor using the total (not confirmed to be 12 months or less) is allowed.",
+ "confidence": "low"}]
