@@ -1,0 +1,23 @@
+[
+ {
+  "id": 325,
+  "year": "2026/27",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 58559,
+    "fee": 25306,
+    "basis": "https://www.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf : 'Geographical Information Management and Applications (GIMA)' non-EU EUR 25,306 for 2026-27 (26,100 for 2027-28); GIMA is the joint degree of UU/UT/WUR/TU Delft and partner WUR's fee page refers GIMA tuition to Utrecht University"
+   }
+  ],
+  "source_url": "https://www.utwente.nl/en/education/master/programmes/geo-information-science-earth-observation/tuition-fees/",
+  "basis_note": "Non-EU/EEA institutional tuition fee per year 2026-27 (GIMA joint degree fee set by Utrecht University)",
+  "unassigned_reason": "GEM and WAVES are Erasmus+ double-degree programmes; UT pages give no fee for them (only the standard ITC higher-rate fee EUR 21,700, not confirmed to apply).",
+  "confidence": "medium"
+ }
+]
