@@ -1,0 +1,23 @@
+[
+ {
+  "id": 643,
+  "year": "2026/27",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 58201,
+    "fee": 10335,
+    "basis": "https://www.nhlstenden.com/en/courses/creative-business-3-year/fees-and-admissions : NON-EU institutional tuition fee per year 2026-2027 EUR 10,335 (2027-2028 EUR 10,630)"
+   }
+  ],
+  "source_url": "https://www.nhlstenden.com/en/courses/creative-business-3-year/fees-and-admissions",
+  "basis_note": "NHL Stenden non-EU institutional tuition fee per year",
+  "unassigned_reason": "",
+  "confidence": "high"
+ }
+]

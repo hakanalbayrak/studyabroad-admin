@@ -1,0 +1,17 @@
+[
+ {
+  "id": 557,
+  "year": "2027",
+  "currency": "CHF",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [],
+  "source_url": "https://www.shms.com/en/tuition-and-fees/index.html",
+  "basis_note": "",
+  "unassigned_reason": "SHMS Tuition & Fees 2027 lists no 'International Year One (HTM pathway)'; the only bachelor line is the BA & Professional Bachelor (CHF 130,700 tuition for 4 semesters + 2 internships, a programme total), so no annual fee for this pathway.",
+  "confidence": "low"
+ }
+]

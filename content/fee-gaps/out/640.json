@@ -1,0 +1,23 @@
+[
+ {
+  "id": 640,
+  "year": "2027/28",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 58068,
+    "fee": 22620,
+    "basis": "https://kit.nl/institute/programme/master-of-science-in-public-health-and-health-equity/ : fee academic year 2027-2028, Tracks 1-4 full-time (1 year, 6 Sep 2027 - 25 Aug 2028) EUR 22,620 (course fee); part-time/customisable Track 5 priced separately excl. specialisation courses"
+   }
+  ],
+  "source_url": "https://kit.nl/institute/programme/master-of-science-in-public-health-and-health-equity/",
+  "basis_note": "KIT MPH-HE course fee 2027-28, full-time 1-year tracks (same fee for all nationalities)",
+  "unassigned_reason": "",
+  "confidence": "medium"
+ }
+]
