@@ -112,7 +112,7 @@
   ],
   "source_url": "https://www.bournemouth.ac.uk/study/undergraduate/undergraduate-fees-funding",
   "basis_note": "international (Int'l) tuition fee per year shown in each course page fee box, September 2027 start",
-  "unassigned_reason": "2-year accelerated BA Business and Management page shows only UK fee; BA Business and Management (Human Resource Management) returns 404; BA Communication and Media (accelerated) and BA International Tourism and Hospitality Management pages return an error (no access/not found); BA Marketing Communications for Social Change and BEng Mechatronics and Robotics pages show no international fee for 2027 entry. Site is behind a Cloudflare check that intermittently blocks the fee page and course search.",
+  "unassigned_reason": "2-year accelerated BA Business and Management page shows only UK fee; BA Business and Management (Human Resource Management) returns 404; BA Communication and Media (accelerated) and BA International Tourism and Hospitality Management pages return an error (no access/not found); BA Marketing Communications for Social Change and BEng Mechatronics and Robotics pages show no international fee for 2027 entry. Site is behind a Cloudflare check that intermittently blocks the fee page and course search. Second pass in Chrome: bournemouth.ac.uk answers the remaining course pages with 'Error 403: uh oh, no access' / a load that never finishes (Cloudflare check); not bypassed.",
   "confidence": "high"
  }
 ]
