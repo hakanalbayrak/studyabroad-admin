@@ -1,0 +1,253 @@
+[
+ {
+  "id": 253,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 56187,
+    "fee": 20950,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/social-sciences/politics-philosophy-international-relations/ba-international-relations/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56188,
+    "fee": 20950,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/social-sciences/politics-philosophy-international-relations/ba-international-relations-american-studies/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56189,
+    "fee": 20950,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/social-sciences/education-childhood-studies/ba-education/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56190,
+    "fee": 20950,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/social-sciences/politics-philosophy-international-relations/ba-international-relations-history/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56191,
+    "fee": 20250,
+    "basis": "http://www.swansea.ac.uk/undergraduate/courses/artsandhumanities/media-pr-and-communication/ba-media-p300/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56192,
+    "fee": 21150,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/social-sciences/politics-philosophy-international-relations/ba-politics/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56193,
+    "fee": 21150,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/social-sciences/politics-philosophy-international-relations/ba-politics-social-policy/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56194,
+    "fee": 26400,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/aerospace-civil-electrical-mechanical-engineering/aerospace-engineering/beng-aerospace-engineering/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56195,
+    "fee": 27250,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/engineering-applied-sciences/chemical-engineering/beng-chemical-engineering/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56196,
+    "fee": 26400,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/engineering-applied-sciences/biomedical-engineering/beng-biomedical-engineering/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56197,
+    "fee": 25750,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/aerospace-civil-electrical-mechanical-engineering/civil-engineering/beng-civil-engineering/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56198,
+    "fee": 25750,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/aerospace-civil-electrical-mechanical-engineering/electrical-engineering/beng-electronic-and-electrical-engineering/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56199,
+    "fee": 29800,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/engineering-applied-sciences/materials-engineering/beng-materials-science-engineering/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56200,
+    "fee": 25750,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/aerospace-civil-electrical-mechanical-engineering/mechanical-engineering/beng-mechanical-engineering/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56201,
+    "fee": 21650,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/som/accounting-finance/bsc-accounting-finance/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56202,
+    "fee": 22300,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/maths-comp-sci/mathematics/bsc-actuarial-science/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56204,
+    "fee": 25100,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/medicine/biochemistry-bsc-hons/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56205,
+    "fee": 24250,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/biosciences-geography-physics/biosciences/bsc-biology/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56206,
+    "fee": 25100,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/medicine/biochemistry-and-genetics-bsc-hons/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56207,
+    "fee": 21650,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/som/business-management/bsc-business-management/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56208,
+    "fee": 22650,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/maths-comp-sci/computer-science/bsc-computer-science/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56209,
+    "fee": 21050,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/social-sciences/criminology-sociology-social-policy/bsc-criminology-criminal-justice/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56210,
+    "fee": 21600,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/psychology/criminology-and-psychology-bsc-hons/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56211,
+    "fee": 21050,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/social-sciences/criminology-sociology-social-policy/bsc-criminology-social-policy/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56212,
+    "fee": 21650,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/som/economics/bsc-economics/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56213,
+    "fee": 21650,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/som/economics/bsc-economics-finance/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56214,
+    "fee": 21650,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/som/economics/bsc-economics-business/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56215,
+    "fee": 20950,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/social-sciences/education-childhood-studies/bsc-education-psychology/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56216,
+    "fee": 21650,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/som/accounting-finance/bsc-finance/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56217,
+    "fee": 21050,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/health-social-care/health-and-social-care-bsc-hons/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56218,
+    "fee": 24250,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/biosciences-geography-physics/biosciences/bsc-marine-biology/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56219,
+    "fee": 21650,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/som/marketing/bsc-marketing/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56220,
+    "fee": 22300,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/maths-comp-sci/mathematics/bsc-mathematics/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56221,
+    "fee": 25100,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/medicine/genetics-bsc-hons/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56222,
+    "fee": 25100,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/medicine/medical-biochemistry-bsc-hons/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56223,
+    "fee": 25100,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/medicine/medical-genetics-bsc-hons/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56224,
+    "fee": 22650,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/maths-comp-sci/computer-science/bsc-software-engineering/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56225,
+    "fee": 21600,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/psychology/psychology-bsc-hons/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56226,
+    "fee": 24300,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/engineering-applied-sciences/bsc-sports-exercise-science/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56227,
+    "fee": 24250,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/biosciences-geography-physics/biosciences/bsc-zoology/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56228,
+    "fee": 19150,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/law/llb-law/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56229,
+    "fee": 19150,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/law/llb-law-criminology/ (3 year full-time, Sept 2027 entry)"
+   },
+   {
+    "program_id": 56203,
+    "fee": 22450,
+    "basis": "https://www.swansea.ac.uk/undergraduate/courses/health-social-care/adult-nursing-swansea-bsc-hons/ (international, Sept 2027 or Mar 2028 entry)"
+   },
+   {
+    "program_id": 56232,
+    "fee": 21250,
+    "basis": "https://www.swansea.ac.uk/postgraduate/taught/culture-communication/media-comms-journalism-pr/ma-communication-media-practice-public-relations/ (MA 1 year full-time, Sept 2027)"
+   },
+   {
+    "program_id": 56233,
+    "fee": 21250,
+    "basis": "https://www.swansea.ac.uk/postgraduate/taught/culture-communication/media-comms-journalism-pr/ma-international-journalism/ (MA 1 year full-time, Sept 2027)"
+   },
+   {
+    "program_id": 56236,
+    "fee": 25400,
+    "basis": "https://www.swansea.ac.uk/postgraduate/taught/maths-comp-sci/computer-science/msc-artificial-intelligence-and-data-science/ (MSc 1 year full-time, Sept 2027; single fee for the course incl. its routes)"
+   },
+   {
+    "program_id": 56245,
+    "fee": 23000,
+    "basis": "https://www.swansea.ac.uk/postgraduate/taught/health-social-care/health-care-management-msc/ (MSc 1 year full-time, Sept 2027)"
+   }
+  ],
+  "source_url": "https://www.swansea.ac.uk/undergraduate/fees-and-funding/tuition-fees/",
+  "basis_note": "international first-year tuition fee per course page (key course details / tuition fee table), September 2027 entry; UG international fees rise 3% in later years",
+  "unassigned_reason": "",
+  "confidence": "high"
+ }
+]

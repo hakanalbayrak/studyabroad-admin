@@ -1,0 +1,43 @@
+[
+ {
+  "id": 66,
+  "year": "2026/27",
+  "currency": "CAD",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 55014,
+    "fee": 49980.03,
+    "basis": "Grad calendar non-standard fees + https://www.uvic.ca/whatdoesitcost (graduate estimator, rates effective May 1, 2026): MEng Aerospace Systems Engineering international full tuition installment CAD 16,660.01 per term x 3 terms (fees charged September, January and May per graduate tuition page)"
+   },
+   {
+    "program_id": 55016,
+    "fee": 41402.97,
+    "basis": "Grad calendar + https://www.uvic.ca/whatdoesitcost (graduate estimator, rates effective May 1, 2026): Master in Management (MM) international full tuition installment CAD 11,960.85 + MM program fee CAD 1,840.14 per term (estimator 'Total tuition estimate' CAD 13,801 per term) x 3 terms per year (September, January, May)"
+   },
+   {
+    "program_id": 55018,
+    "fee": 41402.97,
+    "basis": "Grad calendar + https://www.uvic.ca/whatdoesitcost (graduate estimator, rates effective May 1, 2026): Master in Management (MM) international full tuition installment CAD 11,960.85 + MM program fee CAD 1,840.14 per term (estimator 'Total tuition estimate' CAD 13,801 per term) x 3 terms per year (September, January, May)"
+   },
+   {
+    "program_id": 55019,
+    "fee": 41402.97,
+    "basis": "Grad calendar + https://www.uvic.ca/whatdoesitcost (graduate estimator, rates effective May 1, 2026): Master in Management (MM) international full tuition installment CAD 11,960.85 + MM program fee CAD 1,840.14 per term (estimator 'Total tuition estimate' CAD 13,801 per term) x 3 terms per year (September, January, May)"
+   },
+   {
+    "program_id": 55020,
+    "fee": 41402.97,
+    "basis": "Grad calendar + https://www.uvic.ca/whatdoesitcost (graduate estimator, rates effective May 1, 2026): Master in Management (MM) international full tuition installment CAD 11,960.85 + MM program fee CAD 1,840.14 per term (estimator 'Total tuition estimate' CAD 13,801 per term) x 3 terms per year (September, January, May)"
+   }
+  ],
+  "source_url": "https://www.uvic.ca/graduate/finances/tuition-costs/index.php",
+  "basis_note": "international graduate tuition: per-term fee installment x 3 terms (UVic graduate fees are charged each registered term in September, January and May); rates effective May 1, 2026",
+  "unassigned_reason": "MEng Applied Data Science: students admitted from September 2026 pay per unit (CAD 2,575.84) with no stated annual load. MEng Building Envelopes and Structures: estimator (CAD 12,485/term) and calendar (CAD 13,872/term) disagree. MCP Community Planning: per-unit fee only. BSc Data Science and BFA/BSc Music and Computer Science: UG fees depend on faculty of each course; the faculty band (Science vs Engineering & Computer Science) for these combined programmes is not stated.",
+  "confidence": "medium"
+ }
+]

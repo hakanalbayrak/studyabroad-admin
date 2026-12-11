@@ -1,0 +1,1053 @@
+[
+ {
+  "id": 104,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 53530,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/history-courses/ancient-and-medieval-history-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53529,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/classics-ancient-history-and-archaeology-courses/ancient-history-and-archaeology-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53531,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/criminology-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53532,
+    "fee": 27300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/english-language-and-linguistics-courses/digital-media-and-communications-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53533,
+    "fee": 27300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/drama-courses/drama-and-film-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53534,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/education-courses/education-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53535,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/education-courses/education-and-sociology-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53538,
+    "fee": 27300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/english-language-and-linguistics-courses/english-language-and-linguistics-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53536,
+    "fee": 27300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/english-literature-courses/english-literature-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53537,
+    "fee": 27300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/film-creative-writing-courses/english-literature-and-film-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53539,
+    "fee": 27300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/english-literature-courses/english-literature-and-history-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53540,
+    "fee": 27300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/film-creative-writing-courses/film-and-creative-writing-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53542,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/history-courses/history-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53544,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/history-courses/history-and-politics-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53543,
+    "fee": 27300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/history-of-art-courses/history-of-art-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53545,
+    "fee": 24840,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/international-relations-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53546,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/liberal-arts-courses/liberal-arts-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53548,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/music-courses/mathematics-and-music-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53549,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/philosophy-courses/mathematics-and-philosophy-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53547,
+    "fee": 25320,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/modern-languages-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53550,
+    "fee": 25320,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/modern-languages-courses/modern-languages-and-history-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53551,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/philosophy-courses/philosophy-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53552,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/philosophy-courses/philosophy-and-sociology-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53554,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/philosophy-courses/philosophy-politics-and-law-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53553,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/theology-and-religion-courses/philosophy-religion-and-ethics-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53556,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/policy-politics-and-economics-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53555,
+    "fee": 24840,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53557,
+    "fee": 24840,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-and-philosophy-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53558,
+    "fee": 24840,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-and-social-policy-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53560,
+    "fee": 24840,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-and-sociology-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53559,
+    "fee": 24840,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-philosophy-and-economics-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53561,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/anthropology-courses/social-anthropology-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53562,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/social-policy-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53563,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/social-policy-and-criminology-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53564,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/sociology-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53565,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/sociology-and-criminology-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53567,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/social-policy-and-sociology-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53568,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/theology-and-religion-courses/theology-and-religion-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53566,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/social-policy-sociology-and-criminology-courses/ba-social-sciences : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53569,
+    "fee": 31680,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/aerospace-engineering-courses/aerospace-engineering-beng : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53574,
+    "fee": 33300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses/chemical-engineering-beng : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53572,
+    "fee": 33300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/civil-engineering-courses/civil-engineering-beng : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53571,
+    "fee": 33300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/electronic-electrical-engineering-beng : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53573,
+    "fee": 33300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses/energy-engineering-beng : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53575,
+    "fee": 33300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/engineering-courses/engineering-beng : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53576,
+    "fee": 31680,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/materials-science-and-engineering-courses/materials-science-and-engineering-beng : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53578,
+    "fee": 33300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/mechanical-engineering-courses/mechanical-engineering-beng : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53577,
+    "fee": 33300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/mechanical-engineering-courses/mechanical-engineering-automotive-beng : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53579,
+    "fee": 33300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/mechatronic-robotic-engineering-beng : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53582,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/music-courses/music-bmus : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53580,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/nursing-bnurs-adult : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53581,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/accounting-and-finance-courses/accounting-and-finance-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53583,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/accounting-and-finance-courses/accounting-and-finance-with-business-analytics-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53584,
+    "fee": 33300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/artificial-intelligence-ai-computer-science-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53585,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biochemistry-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53587,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biochemistry-with-an-international-year-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53586,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biochemistry-with-study-in-continental-europe-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53588,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biological-sciences-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53590,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biological-sciences-with-an-international-year-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53589,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biological-sciences-with-study-in-continental-europe-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53593,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biotechnology-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53594,
+    "fee": 28680,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/business-management-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53604,
+    "fee": 28680,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/business-management-with-year-in-industry-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53605,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53608,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-business-management-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53607,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-sustainability-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53610,
+    "fee": 33300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/computer-engineering-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53611,
+    "fee": 33300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53612,
+    "fee": 28680,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/economics-courses/economics-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53613,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/environmental-change-and-sustainability-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53616,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/geography-urban-planning-and-environmental-sciences-courses/environmental-science-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53618,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/geography-urban-planning-and-environmental-sciences-courses/environmental-science-with-international-research-placement-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53620,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/geology-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53621,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/geology-and-physical-geography-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53622,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/psychology-and-neuroscience-courses/human-neuroscience-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53623,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/human-sciences-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53624,
+    "fee": 28680,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/marketing-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53625,
+    "fee": 28680,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/marketing-with-business-analytics-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53626,
+    "fee": 28680,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/marketing-with-business-analytics-and-year-in-industry-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53627,
+    "fee": 28680,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/marketing-with-year-in-industry-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53628,
+    "fee": 28680,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/economics-courses/mathematical-economics-and-statistics-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53629,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematical-sciences-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53630,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53632,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-computer-science-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53634,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-international-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53631,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-business-management-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53633,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-continental-europe-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53635,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-statistics-data-science-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53640,
+    "fee": 28680,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/economics-courses/money-banking-and-finance-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53642,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/natural-sciences-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53643,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53644,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-international-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53645,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-astrophysics-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53646,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-astrophysics-international-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53648,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-medical-physics-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53651,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-particle-physics-cosmology-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53649,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/psychology-and-neuroscience-courses/psychology-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53650,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/education-courses/psychology-in-education-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53652,
+    "fee": 28680,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/sport-sciences-courses/sport-sciences-with-business : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53653,
+    "fee": 28680,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/sport-sciences-courses/sport-exercise-and-health-sciences-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53654,
+    "fee": 28680,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/sport-sciences-courses/sport-pe-and-coaching-science-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53655,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/theoretical-physics-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53656,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/theoretical-physics-applied-mathematics-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53657,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/law-courses/law-llb : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53658,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/law-courses/law-with-business-studies-llb : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53659,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/law-courses/law-with-criminology-llb : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53661,
+    "fee": 31680,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/aerospace-engineering-courses/aerospace-engineering-meng : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53663,
+    "fee": 33300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses/chemical-engineering-meng : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53664,
+    "fee": 33300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses/chemical-engineering-international-meng : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53662,
+    "fee": 33300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/civil-engineering-courses/civil-engineering-meng : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53666,
+    "fee": 33300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/civil-engineering-courses/civil-engineering-international-meng : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53665,
+    "fee": 33300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-software-engineering-meng : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53667,
+    "fee": 33300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/electronic-electrical-engineering-meng : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53670,
+    "fee": 33300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses/energy-engineering-meng : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53668,
+    "fee": 33300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/engineering-courses/engineering-meng : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53669,
+    "fee": 31680,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/materials-science-and-engineering-courses/materials-science-and-engineering-meng : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53671,
+    "fee": 33300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/mechanical-engineering-courses/mechanical-engineering-meng : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53672,
+    "fee": 33300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/mechanical-engineering-courses/mechanical-engineering-automotive-meng : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53673,
+    "fee": 33300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/mechatronic-robotic-engineering-meng : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53674,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/mpharm-pharmacy-4-year : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53676,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biochemistry-with-professional-placement-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53678,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biological-sciences-with-professional-placement-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53680,
+    "fee": 33300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/biomedical-science-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53681,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53684,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-business-management-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53682,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-sustainability-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53687,
+    "fee": 33300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53685,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/environmental-change-and-sustainability-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53690,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/geology-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53691,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/geology-and-physical-geography-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53693,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/geology-and-physical-geography-with-an-international-year-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53694,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/geology-with-an-international-year-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53692,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/human-sciences-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53695,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53696,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-computer-science-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53697,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-business-management-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53702,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53703,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-international-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53705,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-astrophysics-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53706,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-medical-physics-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53707,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-particle-physics-cosmology-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53708,
+    "fee": 31680,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/physiotherapy-courses/physiotherapy-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53709,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/psychology-and-neuroscience-courses/psychology-and-psychological-practice-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53710,
+    "fee": 29070,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/law-courses/commercial-law-llm : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53711,
+    "fee": 29070,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/law-courses/criminal-law-and-criminal-justice-llm : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53714,
+    "fee": 29070,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/english-language-and-linguistics-courses/applied-linguistics-ma : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53715,
+    "fee": 28080,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/teacher-education-courses/education-ma : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53717,
+    "fee": 28080,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/teacher-education-courses/educational-leadership-and-management-ma : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53719,
+    "fee": 29070,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/social-policy-and-social-work-courses/global-criminology-and-criminal-justice-ma : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53721,
+    "fee": 28080,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/history-and-heritage-courses/international-heritage-management-ma : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53724,
+    "fee": 28080,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/theology-and-religion-courses/islamic-studies-ma : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53723,
+    "fee": 29070,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/english-language-and-linguistics-courses/language-culture-and-communication-ma : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53731,
+    "fee": 29070,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/social-policy-and-social-work-courses/social-policy-ma : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53729,
+    "fee": 28080,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/social-policy-and-social-work-courses/social-work-ma : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53728,
+    "fee": 29070,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/social-policy-and-social-work-courses/sociology-ma : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53730,
+    "fee": 28080,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/theology-and-religion-courses/theology-and-religion-ma : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53736,
+    "fee": 32580,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/public-administration-mpa : international full-time fee, September 2027 entry (annual)"
+   },
+   {
+    "program_id": 53738,
+    "fee": 37440,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/accounting-and-finance-courses/accounting-and-finance-msc : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53734,
+    "fee": 32580,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/politics-development-and-international-relations-courses/ai-and-government-msc : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53735,
+    "fee": 32580,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/politics-development-and-international-relations-courses/ai-and-sustainable-development-msc : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53737,
+    "fee": 34830,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/msc-ai-in-management : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53739,
+    "fee": 34830,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/business-analytics-msc : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53740,
+    "fee": 30150,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/politics-development-and-international-relations-courses/conflict-security-and-development-msc : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53742,
+    "fee": 30150,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/politics-development-and-international-relations-courses/development-policy-and-politics-msc : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53743,
+    "fee": 32580,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/economics-msc : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53741,
+    "fee": 34830,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/economics-ai-and-data-science-msc : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53744,
+    "fee": 30150,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/politics-development-and-international-relations-courses/environment-development-and-politics-msc : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53745,
+    "fee": 34830,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/accounting-and-finance-courses/financial-economics-msc : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53746,
+    "fee": 36000,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/accounting-and-finance-courses/financial-management-msc : international full-time fee, September 2027 entry (annual)"
+   },
+   {
+    "program_id": 53749,
+    "fee": 34830,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/accounting-and-finance-courses/financial-technology-msc : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53747,
+    "fee": 28080,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/philosophy-courses/global-ethics-and-justice-msc : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53748,
+    "fee": 29070,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/health-services-management-courses/health-care-policy-and-management-msc : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53750,
+    "fee": 34830,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/human-resource-management-msc : international full-time fee, September 2027 entry (annual)"
+   },
+   {
+    "program_id": 53751,
+    "fee": 30150,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/politics-development-and-international-relations-courses/international-development-msc : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53752,
+    "fee": 37440,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/accounting-and-finance-courses/investments-msc : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53754,
+    "fee": 34830,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/management-msc : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53755,
+    "fee": 34830,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/marketing-courses/marketing-msc : international full-time fee, September 2027 entry (annual)"
+   },
+   {
+    "program_id": 53753,
+    "fee": 34830,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/accounting-and-finance-courses/money-banking-and-finance-msc : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53756,
+    "fee": 28080,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/philosophy-courses/philosophy-mental-health-and-psychology-msc : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53757,
+    "fee": 30150,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/politics-development-and-international-relations-courses/poverty-inequality-and-development-msc : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53758,
+    "fee": 31500,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/public-management-msc : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53759,
+    "fee": 34830,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/marketing-courses/strategic-marketing-and-consulting-msc : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53760,
+    "fee": 34830,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/supply-chain-management-msc : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53762,
+    "fee": 34830,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/accounting-and-finance-courses/msc-sustainable-finance : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53763,
+    "fee": 34830,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/sustainable-innovation-and-entrepreneurship-msc : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53541,
+    "fee": 28680,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/geography-urban-planning-and-environmental-sciences-courses/geography-ba : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53617,
+    "fee": 28680,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/geography-urban-planning-and-environmental-sciences-courses/geography-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53688,
+    "fee": 28680,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/geography-urban-planning-and-environmental-sciences-courses/geography-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53619,
+    "fee": 26220,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/geography-urban-planning-and-environmental-sciences-courses/geography-and-urban-and-regional-planning-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53641,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/palaeontology-and-geology-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53699,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/palaeontology-and-geology-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53701,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/palaeontology-and-geology-with-an-international-year-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53591,
+    "fee": 33300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/biomedical-science-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53679,
+    "fee": 33300,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/biomedical-science-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53638,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/microbiology-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53700,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/microbiology-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53636,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/medical-biochemistry-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53675,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biochemistry-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53677,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biological-sciences-msci : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53615,
+    "fee": 30180,
+    "basis": "course page https://www.birmingham.ac.uk/study/undergraduate/subjects/geology-and-earth-sciences-courses/environmental-and-engineering-geoscience-bsc : international fee per year 2027/28"
+   },
+   {
+    "program_id": 53720,
+    "fee": 28080,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/history-and-heritage-courses/history-ma : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53726,
+    "fee": 28080,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/philosophy-courses/philosophy-of-religion-and-ethics-ma : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53732,
+    "fee": 32580,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/mpa-public-administration-finance : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53733,
+    "fee": 32580,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/human-resources-mpa : international full-time fee, 2027 entry (annual tuition fee)"
+   },
+   {
+    "program_id": 53727,
+    "fee": 29070,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/politics-development-and-international-relations-courses/politics-ma : MA international full-time fee, 2027 entry (annual), 1 year"
+   },
+   {
+    "program_id": 53725,
+    "fee": 29070,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/politics-development-and-international-relations-courses/international-political-economy-ma : MA international full-time fee, 2027 entry (annual), 1 year"
+   },
+   {
+    "program_id": 53722,
+    "fee": 29070,
+    "basis": "course page https://www.birmingham.ac.uk/study/postgraduate/subjects/politics-development-and-international-relations-courses/international-security-msc : MA international full-time fee, 2027 entry (annual), 1 year"
+   }
+  ],
+  "source_url": "https://www.birmingham.ac.uk/study/international/fees",
+  "basis_note": "international annual tuition fee from each official course page (UG: 'per year for international students for 2027/28'; PGT: full-time international fee for 2027 entry, the university charges an annual fee)",
+  "unassigned_reason": "No UK-campus course page found for some names (Business Management with X variants exist only at Dubai; several 'with International Year/Continental Europe' variants); BDS and MBChB have different fees for pre-clinical and clinical years; Chemistry with a Modern Language pages show no fee; MSc TESOL and BSc Economics and Politics exist only as MA/BA.",
+  "confidence": "high"
+ }
+]

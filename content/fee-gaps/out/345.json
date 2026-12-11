@@ -1,0 +1,43 @@
+[
+ {
+  "id": 345,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 49932,
+    "fee": 28300,
+    "basis": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/geography-ba/ (overseas fee, 2027 entry, per year)"
+   },
+   {
+    "program_id": 53323,
+    "fee": 28300,
+    "basis": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/geography-ba/ (overseas fee, 2027 entry, per year)"
+   },
+   {
+    "program_id": 49970,
+    "fee": 28300,
+    "basis": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/geography-bsc/ (overseas fee, 2027 entry, per year)"
+   },
+   {
+    "program_id": 53346,
+    "fee": 28300,
+    "basis": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/geography-bsc/ (overseas fee, 2027 entry, per year)"
+   },
+   {
+    "program_id": 53359,
+    "fee": 28950,
+    "basis": "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/creative-industries-and-arts-organisation-ma/ (September 2027, 1 year, overseas full-time)"
+   }
+  ],
+  "source_url": "https://www.qmul.ac.uk/postgraduate/taught/tuitionfees/",
+  "basis_note": "overseas tuition fee from each course page, 2027 entry (UG per year; MA 1-year full-time)",
+  "unassigned_reason": "Human Geography BA/BSc, MSc Investment and Finance, MSc Investment Banking, MSc Management and Organisational Innovation and MSc Water and Environmental Management have no current course page (not in QMUL's sitemap/course finder; 2027 URLs 404). A 'Finance and Investment MSc' exists but was not assumed to be the same programme.",
+  "confidence": "high"
+ }
+]

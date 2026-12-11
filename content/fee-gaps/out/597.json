@@ -1,0 +1,43 @@
+[
+ {
+  "id": 597,
+  "year": "2027/28",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 57140,
+    "fee": 8000,
+    "basis": "https://www.rug.nl/masters/international-humanitarian-action/ : NOHA participation fee EUR 4,000 per semester (EUR 16,000 for the two-year programme), paid to the NOHA consortium -> EUR 8,000 per year"
+   },
+   {
+    "program_id": 57205,
+    "fee": 10000,
+    "basis": "https://www.rug.nl/masters/religious-diversity-in-a-globalised-world-research/ : ReD Global annual participation fee EUR 10,000 for non-EU/EEA nationals"
+   },
+   {
+    "program_id": 57146,
+    "fee": 9000,
+    "basis": "https://www.rug.nl/masters/clinical-linguistics-emcl-research/ : non-EU students EUR 9,000 per year"
+   },
+   {
+    "program_id": 58538,
+    "fee": 22800,
+    "basis": "https://www.rug.nl/masters/ddm-sustainable-water-management/ : non-EU/EEA 2027-2028 EUR 22,800 full-time"
+   },
+   {
+    "program_id": 57173,
+    "fee": 9000,
+    "basis": "https://www.rug.nl/masters/innovative-medicine/ : IMIM participation fee EUR 9,000 per year for non-EEA nationals"
+   }
+  ],
+  "source_url": "https://www.rug.nl/education/application-enrolment-tuition-fees/tuition-fee/master",
+  "basis_note": "University of Groningen programme pages: non-EU/EEA annual tuition or consortium participation fee (2026-27/2027-28 intake)",
+  "unassigned_reason": "Islands and Sustainability (EM) pages show only the EU/EEA fee; MSc Health programme page not found on rug.nl. RELIC (Responsible Leadership) page states admitted students pay no tuition (full waiver), so no positive fee to record.",
+  "confidence": "medium"
+ }
+]

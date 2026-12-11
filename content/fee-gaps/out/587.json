@@ -1,0 +1,58 @@
+[
+ {
+  "id": 587,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 56507,
+    "fee": 19800,
+    "basis": "https://www.plymouth.ac.uk/courses/undergraduate/bsc-mathematics (Mathematics with Education is a pathway; its page says fees are on the BSc Mathematics page; international 2027-28 per year)"
+   },
+   {
+    "program_id": 56508,
+    "fee": 19800,
+    "basis": "https://www.plymouth.ac.uk/courses/undergraduate/bsc-mathematics (Mathematics with Finance is a pathway; its page says fees are on the BSc Mathematics page; international 2027-28 per year)"
+   },
+   {
+    "program_id": 56516,
+    "fee": 19800,
+    "basis": "https://www.plymouth.ac.uk/courses/undergraduate/bsc-nursing-adult-health and bsc-nursing-mental-health (both international 2027-28 GBP 19,800 per year)"
+   },
+   {
+    "program_id": 56517,
+    "fee": 19800,
+    "basis": "https://www.plymouth.ac.uk/courses/undergraduate/bsc-nursing-child-health (international 2027-28 per year)"
+   },
+   {
+    "program_id": 56534,
+    "fee": 19800,
+    "basis": "https://www.plymouth.ac.uk/courses/undergraduate/bsc-diagnostic-radiography (Plymouth's BSc radiography degree; international 2027-28 per year)"
+   },
+   {
+    "program_id": 56550,
+    "fee": 20100,
+    "basis": "https://www.plymouth.ac.uk/courses/postgraduate/mba-master-of-business-administration (international full-time 2027-28 per year)"
+   },
+   {
+    "program_id": 56554,
+    "fee": 20800,
+    "basis": "https://www.plymouth.ac.uk/courses/postgraduate/msc-advanced-professional-practice-in-occupational-therapy (international 2027-2028, full-time per annum, 1 year)"
+   },
+   {
+    "program_id": 56572,
+    "fee": 20100,
+    "basis": "https://www.plymouth.ac.uk/courses/postgraduate/msc-international-shipping (international 2027-2028 per year)"
+   }
+  ],
+  "source_url": "https://www.plymouth.ac.uk/study/fees",
+  "basis_note": "international full-time tuition per year from each course page, 2027-28 entry",
+  "unassigned_reason": "BSc Optometry no longer offered (replaced by MOptom, a different degree); MSc Low Carbon Architectural Engineering has no course page in the course search.",
+  "confidence": "high"
+ }
+]

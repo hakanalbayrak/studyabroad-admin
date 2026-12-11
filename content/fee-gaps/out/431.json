@@ -1,0 +1,7 @@
+[{"id": 431, "year": "2026/27", "currency": "USD",
+ "level_default": {"bachelor": null, "master": null},
+ "rules": [], "explicit": [],
+ "source_url": "https://www.fisher.edu/admissions-aid/financial-aid/gps-online-tutition-and-fees",
+ "basis_note": "Fisher College graduate (MBA/STEM MBA, 44 credits, 10-24 months) tuition is published only on the graduate/GPS tuition page.",
+ "unassigned_reason": "The graduate tuition page, the international cost page and the MBA page return a Cloudflare challenge (403) to the browser; the STEM MBA page that loads states 44 credits and 10-24 months but gives no price. Not bypassed.",
+ "confidence": "low"}]
