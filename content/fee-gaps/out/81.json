@@ -1,7 +1,638 @@
-[{"id": 81, "year": "2026/27", "currency": "GBP",
- "level_default": {"bachelor": null, "master": null},
- "rules": [], "explicit": [],
- "source_url": "https://www.essex.ac.uk/undergraduate/fees-and-funding/eu-and-international-fees",
- "basis_note": "no fee recorded: official site unreachable from this environment",
- "unassigned_reason": "www.essex.ac.uk could not be reached from this session (every request failed at the TLS/proxy level: 'upstream request failed' in the browser, certificate chain 'Let's Encrypt YR2' not trusted via the egress proxy). Course pages and fee pages could not be read; remaining programmes are joint/ambiguous-department bachelor degrees and per-course master's fees, which need the course pages.",
- "confidence": "low"}]
+[
+ {
+  "id": 81,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 54049,
+    "fee": 22575,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54053,
+    "fee": 22575,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54054,
+    "fee": 22575,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54068,
+    "fee": 22575,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54071,
+    "fee": 22575,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54073,
+    "fee": 22575,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54074,
+    "fee": 22575,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54085,
+    "fee": 22575,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54086,
+    "fee": 22575,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54087,
+    "fee": 22575,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54090,
+    "fee": 22575,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54100,
+    "fee": 22575,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54101,
+    "fee": 22575,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54146,
+    "fee": 25600,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54153,
+    "fee": 25600,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54154,
+    "fee": 23750,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54155,
+    "fee": 23750,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54180,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54181,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54182,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54183,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54185,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54186,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54187,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54188,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54189,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54190,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54191,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54192,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54193,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54194,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54195,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54196,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54197,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54198,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54199,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54200,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54201,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54202,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54203,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54204,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54205,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54206,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54207,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54208,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54209,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54210,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54211,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54212,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54213,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54215,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54216,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54217,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54218,
+    "fee": 23875,
+    "basis": "essex.ac.uk course page: International fee, January 2027 entry = 2026/27 fee"
+   },
+   {
+    "program_id": 54219,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54220,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54221,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54222,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54223,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54224,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54225,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54226,
+    "fee": 28000,
+    "basis": "essex.ac.uk course page PG00472/1 (full-time Essex MBA, 12 months): International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54227,
+    "fee": 24675,
+    "basis": "essex.ac.uk course page: International fee, January 2027 entry = 2026/27 fee"
+   },
+   {
+    "program_id": 54228,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54229,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54230,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54231,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54232,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54233,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54234,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54235,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54236,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54237,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54238,
+    "fee": 23875,
+    "basis": "essex.ac.uk course page: International fee, January 2027 entry = 2026/27 fee"
+   },
+   {
+    "program_id": 54239,
+    "fee": 24675,
+    "basis": "essex.ac.uk course page: International fee, January 2027 entry = 2026/27 fee"
+   },
+   {
+    "program_id": 54241,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54242,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54243,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54244,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54245,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54246,
+    "fee": 23875,
+    "basis": "essex.ac.uk course page: International fee, January 2027 entry = 2026/27 fee"
+   },
+   {
+    "program_id": 54247,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54248,
+    "fee": 23875,
+    "basis": "essex.ac.uk course page: International fee, January 2027 entry = 2026/27 fee"
+   },
+   {
+    "program_id": 54249,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54250,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54251,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54252,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54253,
+    "fee": 24675,
+    "basis": "essex.ac.uk course page: International fee, January 2027 entry = 2026/27 fee"
+   },
+   {
+    "program_id": 54254,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54255,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54256,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54257,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54258,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54259,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54260,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54261,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54262,
+    "fee": 24675,
+    "basis": "essex.ac.uk course page: International fee, January 2027 entry = 2026/27 fee"
+   },
+   {
+    "program_id": 54263,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page PG01447/1 (full-time): International fee, October 2027 entry = 2027/28 fee; part-time version is priced separately"
+   },
+   {
+    "program_id": 54264,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54265,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54267,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54268,
+    "fee": 21700,
+    "basis": "essex.ac.uk course page: International fee, January 2027 entry = 2026/27 fee"
+   },
+   {
+    "program_id": 54269,
+    "fee": 24675,
+    "basis": "essex.ac.uk course page: International fee, January 2027 entry = 2026/27 fee"
+   },
+   {
+    "program_id": 54270,
+    "fee": 24675,
+    "basis": "essex.ac.uk course page: International fee, January 2027 entry = 2026/27 fee"
+   },
+   {
+    "program_id": 54271,
+    "fee": 24675,
+    "basis": "essex.ac.uk course page: International fee, January 2027 entry = 2026/27 fee"
+   },
+   {
+    "program_id": 54272,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54273,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54274,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54275,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54276,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54277,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54278,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54279,
+    "fee": 23875,
+    "basis": "essex.ac.uk course page: International fee, January 2027 entry = 2026/27 fee"
+   },
+   {
+    "program_id": 54280,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54281,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54282,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54283,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54285,
+    "fee": 23875,
+    "basis": "essex.ac.uk course page: International fee, January 2027 entry = 2026/27 fee"
+   },
+   {
+    "program_id": 54286,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54287,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54288,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54289,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54290,
+    "fee": 25075,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   },
+   {
+    "program_id": 54291,
+    "fee": 25925,
+    "basis": "essex.ac.uk course page: International fee, October 2027 entry = 2027/28 fee"
+   }
+  ],
+  "source_url": "https://www.essex.ac.uk/undergraduate/fees-and-funding/eu-and-international-fees",
+  "basis_note": "International fee per programme as shown on each official Essex course page (essex.ac.uk/courses/...), full-time, per year; programmes starting October 2027 are 2027/28 fees, a few January-2027-entry courses show the 2026/27 fee (stated in each basis).",
+  "unassigned_reason": "No matching course page / discontinued or no fee shown: BA Media Studies, LLM Corporate Responsibility, LLM International Trade Law with Professional Placement, MA Organised Crime Terrorism and Security, MSc Cognitive Neuroscience and Neuropsychology (page shows no fee), MSc Human Resource Management, MSc Professional Accounting, Master of Public Policy.",
+  "confidence": "high"
+ }
+]
