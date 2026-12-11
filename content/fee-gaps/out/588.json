@@ -1,0 +1,17 @@
+[
+ {
+  "id": 588,
+  "year": "2026/27",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [],
+  "source_url": "https://www.port.ac.uk/study/international-students/tuition-fees",
+  "basis_note": "no fee recorded: site blocked",
+  "unassigned_reason": "All port.ac.uk pages (fee page and course pages) return a Cloudflare challenge (HTTP 403 'Just a moment...') to the browser; fees are set per course (range 17,900-20,950 per earlier note), so no programme can be mapped without the course pages.",
+  "confidence": "low"
+ }
+]

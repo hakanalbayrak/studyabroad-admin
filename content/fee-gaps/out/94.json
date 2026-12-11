@@ -1,0 +1,12 @@
+[{"id": 94, "year": "2026/27", "currency": "USD",
+ "level_default": {"bachelor": null, "master": null},
+ "rules": [
+  {"level": "master", "regex": "^LL\\.M\\.", "fee": 75180, "basis": "Full-time Law and LLM students $37,590 per term x 2 terms (LLM American Legal Studies is a one-year 24-credit programme per law.hofstra.edu)"},
+  {"level": "master", "regex": "^M\\.B\\.A\\.|^M\\.S\\. (Business Analytics|Business Operations and Healthcare Analytics|Digital Marketing, Research, and Analytics|Finance|Marketing)$", "fee": 33624, "basis": "Zarb School of Business graduate $1,868/credit x 18 (official 2026-27 graduate COA: full time = 9 credits per term, fall + spring)"},
+  {"level": "master", "regex": "^(?!LL\\.M|M\\.B\\.A).*", "fee": 32868, "basis": "All other graduate programmes $1,826/credit x 18 (official 2026-27 graduate COA: full time = 9 credits per term, fall + spring); special programmes (EMBA, Audiology, DPT) not in this list"}
+ ],
+ "explicit": [],
+ "source_url": "https://www.hofstra.edu/campus-life/student-services-here-to-help/student-financial-services/bursar/tuition-fees/",
+ "basis_note": "Hofstra 2026-27 graduate tuition (same for international students) per credit, annualised at the full-time load stated in the official graduate Cost of Attendance samples (https://www.hofstra.edu/financial-aid/graduate.html: 'Full time (9 credits per term)'); LLM flat per-term full-time tuition x 2; university/technology fees excluded",
+ "unassigned_reason": "",
+ "confidence": "medium"}]

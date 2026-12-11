@@ -1,0 +1,7 @@
+[{"id": 81, "year": "2026/27", "currency": "GBP",
+ "level_default": {"bachelor": null, "master": null},
+ "rules": [], "explicit": [],
+ "source_url": "https://www.essex.ac.uk/undergraduate/fees-and-funding/eu-and-international-fees",
+ "basis_note": "no fee recorded: official site unreachable from this environment",
+ "unassigned_reason": "www.essex.ac.uk could not be reached from this session (every request failed at the TLS/proxy level: 'upstream request failed' in the browser, certificate chain 'Let's Encrypt YR2' not trusted via the egress proxy). Course pages and fee pages could not be read; remaining programmes are joint/ambiguous-department bachelor degrees and per-course master's fees, which need the course pages.",
+ "confidence": "low"}]

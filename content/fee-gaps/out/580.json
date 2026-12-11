@@ -1,0 +1,258 @@
+[
+ {
+  "id": 580,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 55132,
+    "fee": 28200,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/ba-business-society/"
+   },
+   {
+    "program_id": 55134,
+    "fee": 27800,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/childhood-studies/"
+   },
+   {
+    "program_id": 55139,
+    "fee": 27800,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/ba-digital-media-culture-and-communication/"
+   },
+   {
+    "program_id": 55141,
+    "fee": 27800,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/ba-education-french-year-abroad/"
+   },
+   {
+    "program_id": 55142,
+    "fee": 27800,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/ba-education-german-year-abroad/"
+   },
+   {
+    "program_id": 55143,
+    "fee": 27800,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/ba-education-italian-year-abroad/"
+   },
+   {
+    "program_id": 55144,
+    "fee": 27800,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/ba-education-spanish-year-abroad/"
+   },
+   {
+    "program_id": 55156,
+    "fee": 27800,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/ba-international-relations-french-year-abroad/"
+   },
+   {
+    "program_id": 55157,
+    "fee": 27800,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/ba-international-relations-german-year-abroad/"
+   },
+   {
+    "program_id": 55158,
+    "fee": 27800,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/ba-international-relations-italian-year-abroad/"
+   },
+   {
+    "program_id": 55159,
+    "fee": 27800,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/ba-international-relations-spanish-year-abroad/"
+   },
+   {
+    "program_id": 55162,
+    "fee": 27800,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/ba-linguistics-french/"
+   },
+   {
+    "program_id": 55163,
+    "fee": 27800,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/ba-linguistics-german/"
+   },
+   {
+    "program_id": 55164,
+    "fee": 27800,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/ba-linguistics-italian/"
+   },
+   {
+    "program_id": 55165,
+    "fee": 27800,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/ba-linguistics-spanish/"
+   },
+   {
+    "program_id": 55167,
+    "fee": 27800,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/ba-music-sound-recording/"
+   },
+   {
+    "program_id": 55182,
+    "fee": 27800,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/ba-theatre-writing-directing-performance/"
+   },
+   {
+    "program_id": 55189,
+    "fee": 33500,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/beng-ee-music-technology-systems/"
+   },
+   {
+    "program_id": 55191,
+    "fee": 28600,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/bsc-accounting-business-finance/"
+   },
+   {
+    "program_id": 55194,
+    "fee": 27800,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/bsc-bioarchaeology/"
+   },
+   {
+    "program_id": 55198,
+    "fee": 33500,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/bsc-biotechnology/"
+   },
+   {
+    "program_id": 55223,
+    "fee": 27800,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/bsc-interactive-media/"
+   },
+   {
+    "program_id": 55224,
+    "fee": 27800,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/bsc-interactive-media-games/"
+   },
+   {
+    "program_id": 55234,
+    "fee": 33500,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/bsc-nursing-child/"
+   },
+   {
+    "program_id": 55235,
+    "fee": 33500,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/bsc-nursing-mental-health/"
+   },
+   {
+    "program_id": 55245,
+    "fee": 28600,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/llb-law-criminology/"
+   },
+   {
+    "program_id": 55246,
+    "fee": 33500,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/mbiochem-biochemistry/"
+   },
+   {
+    "program_id": 55248,
+    "fee": 33500,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/mbiol-biotechnology/"
+   },
+   {
+    "program_id": 55250,
+    "fee": 33500,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/mbiol-genetics/"
+   },
+   {
+    "program_id": 55270,
+    "fee": 33500,
+    "basis": "https://www.york.ac.uk/study/undergraduate/courses/msci-neuroscience/"
+   },
+   {
+    "program_id": 55272,
+    "fee": 28200,
+    "basis": "https://www.york.ac.uk/study/postgraduate-taught/courses/llm-international-corporate-commercial-law/ (full-time 1 year)"
+   },
+   {
+    "program_id": 55275,
+    "fee": 27800,
+    "basis": "https://www.york.ac.uk/study/postgraduate-taught/courses/llm-law-juris-doctor/ (full-time 3 years)"
+   },
+   {
+    "program_id": 55279,
+    "fee": 27840,
+    "basis": "https://www.york.ac.uk/study/postgraduate-taught/courses/ma-applied-linguistics (full-time 1 year)"
+   },
+   {
+    "program_id": 55294,
+    "fee": 27840,
+    "basis": "https://www.york.ac.uk/study/postgraduate-taught/courses/ma-international-relations-global-ethics/ (full-time 1 year)"
+   },
+   {
+    "program_id": 55296,
+    "fee": 28200,
+    "basis": "https://www.york.ac.uk/study/postgraduate-taught/courses/ma-interpreting-translation-applied-tech/ (full-time 1 year)"
+   },
+   {
+    "program_id": 55297,
+    "fee": 27840,
+    "basis": "https://www.york.ac.uk/study/postgraduate-taught/courses/ma-literature-creative-cultural-industries/ (full-time 1 year)"
+   },
+   {
+    "program_id": 55304,
+    "fee": 28200,
+    "basis": "https://www.york.ac.uk/study/postgraduate-taught/courses/ma-music-performance-instrumental-studies/ (full-time 1 year)"
+   },
+   {
+    "program_id": 55306,
+    "fee": 28200,
+    "basis": "https://www.york.ac.uk/study/postgraduate-taught/courses/ma-music-piano-studies/ (full-time 1 year)"
+   },
+   {
+    "program_id": 55307,
+    "fee": 28200,
+    "basis": "https://www.york.ac.uk/study/postgraduate-taught/courses/ma-music-solo-voice-ensemble-singing/ (full-time 1 year)"
+   },
+   {
+    "program_id": 55308,
+    "fee": 28200,
+    "basis": "https://www.york.ac.uk/study/postgraduate-taught/courses/ma-music-vocal-studies/ (full-time 1 year)"
+   },
+   {
+    "program_id": 55309,
+    "fee": 32900,
+    "basis": "https://www.york.ac.uk/study/postgraduate-taught/courses/ma-music-production/ (full-time 1 year)"
+   },
+   {
+    "program_id": 55310,
+    "fee": 28200,
+    "basis": "https://www.york.ac.uk/study/postgraduate-taught/courses/ma-music-composition/ (full-time 1 year)"
+   },
+   {
+    "program_id": 55314,
+    "fee": 27840,
+    "basis": "https://www.york.ac.uk/study/postgraduate-taught/courses/ma-peace-and-conflict-studies/ (full-time 1 year)"
+   },
+   {
+    "program_id": 55324,
+    "fee": 27840,
+    "basis": "https://www.york.ac.uk/study/postgraduate-taught/courses/ma-translation-applied-tech/ (full-time 1 year)"
+   },
+   {
+    "program_id": 55333,
+    "fee": 33900,
+    "basis": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-bioinformatics-with-bioenterprise/ (full-time 1 year)"
+   },
+   {
+    "program_id": 55337,
+    "fee": 33900,
+    "basis": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-biotechnology-bioenterprise/ (full-time 1 year)"
+   },
+   {
+    "program_id": 55350,
+    "fee": 34500,
+    "basis": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-finance-investments/ (full-time 1 year)"
+   },
+   {
+    "program_id": 55354,
+    "fee": 28200,
+    "basis": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-global-climate-challenges/ (full-time 1 year)"
+   }
+  ],
+  "source_url": "https://www.york.ac.uk/study/undergraduate/courses/all/",
+  "basis_note": "international and EU annual tuition fee per course page, 2027/28 entry (full-time; PGT fee for year one)",
+  "unassigned_reason": "BSc Immunology and Infectious Disease shows fee 'TBC'; MBiol Ecology not found in the 2027/28 course list.",
+  "confidence": "high"
+ }
+]

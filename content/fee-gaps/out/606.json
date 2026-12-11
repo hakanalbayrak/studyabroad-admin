@@ -1,0 +1,17 @@
+[
+ {
+  "id": 606,
+  "year": "2026/27",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [],
+  "source_url": "https://www.kuleuven.be/english/",
+  "basis_note": "",
+  "unassigned_reason": "kuleuven.be could not be reached from this environment (HTTP 502 / connection reset for every page, browser and curl); no official fee confirmed for these joint, Erasmus Mundus and LUCA arts programmes.",
+  "confidence": "low"
+ }
+]

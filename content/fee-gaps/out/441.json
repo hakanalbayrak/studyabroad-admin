@@ -1,0 +1,11 @@
+[{"id": 441, "year": "2026/27", "currency": "USD",
+ "level_default": {"bachelor": null, "master": null},
+ "rules": [
+  {"level": "master", "regex": "^(?!.*Round Rock)(M\\.Acy\\.|M\\.B\\.A\\.|M\\.S\\. (Accounting and Information Technology|Data Analytics and Information Systems|Marketing Research and Analysis|Quantitative Finance and Economics))", "fee": 19433, "basis": "McCoy College of Business graduate programmes: nonresident graduate tuition and required fees at 9 credit hours per semester (8,366.49) x 2 semesters = 16,733 plus McCoy Graduate Program Fee 150/credit hour x 18 = 2,700 (Fall 2026/Spring 2027 graduate rates; 9 hours per semester is the load used by the official graduate cost of attendance)"},
+  {"level": "master", "regex": "^(?!.*Round Rock)", "fee": 16733, "basis": "Nonresident graduate tuition and required fees, Fall 2026/Spring 2027: 9 credit hours per semester = 8,366.49 x 2 semesters (official graduate cost of attendance is based on 9 hours per semester; 2026-27 COA tuition and fees 16,720)"}
+ ],
+ "explicit": [],
+ "source_url": "https://www.sbs.txst.edu/sbs-policies/tuition-breakdown/graduate-rates.html",
+ "basis_note": "Texas State nonresident (international) graduate tuition and required fees 2026/27, per year at 9 credit hours per fall and spring semester (load stated by finaid.txst.edu/cost/graduate-coa.html); McCoy business programmes add the 150/credit-hour McCoy Graduate Program Fee (sbs-policies/tuition-and-fee-definitions).",
+ "unassigned_reason": "Round Rock campus programmes left out: off-campus locations carry an extra 30/credit-hour off-campus fee and a different mandatory-fee set, with no official annual figure.",
+ "confidence": "medium"}]

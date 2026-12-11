@@ -1,0 +1,453 @@
+[
+ {
+  "id": 571,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 52169,
+    "fee": 29000,
+    "basis": "https://courses.leeds.ac.uk/i475/business-management-ba"
+   },
+   {
+    "program_id": 52170,
+    "fee": 29000,
+    "basis": "https://courses.leeds.ac.uk/k251/business-management-and-human-resources-ba"
+   },
+   {
+    "program_id": 52171,
+    "fee": 29000,
+    "basis": "https://courses.leeds.ac.uk/i476/business-management-with-marketing-ba"
+   },
+   {
+    "program_id": 52172,
+    "fee": 27300,
+    "basis": "https://courses.leeds.ac.uk/115/childhood-studies-ba"
+   },
+   {
+    "program_id": 52173,
+    "fee": 27600,
+    "basis": "https://courses.leeds.ac.uk/e989/criminal-justice-and-criminology-ba"
+   },
+   {
+    "program_id": 52174,
+    "fee": 30400,
+    "basis": "https://courses.leeds.ac.uk/0930/economics-and-geography-ba"
+   },
+   {
+    "program_id": 52175,
+    "fee": 26500,
+    "basis": "https://courses.leeds.ac.uk/g971/education-ba"
+   },
+   {
+    "program_id": 52176,
+    "fee": 30600,
+    "basis": "https://courses.leeds.ac.uk/a467/environment-and-business-ba"
+   },
+   {
+    "program_id": 52177,
+    "fee": 30400,
+    "basis": "https://courses.leeds.ac.uk/g864/geography-with-transport-studies-ba"
+   },
+   {
+    "program_id": 52178,
+    "fee": 27300,
+    "basis": "https://courses.leeds.ac.uk/k039/global-development-ba"
+   },
+   {
+    "program_id": 52180,
+    "fee": 27300,
+    "basis": "https://courses.leeds.ac.uk/a753/international-relations-ba"
+   },
+   {
+    "program_id": 52182,
+    "fee": 27300,
+    "basis": "https://courses.leeds.ac.uk/f552/politics-ba"
+   },
+   {
+    "program_id": 52183,
+    "fee": 27300,
+    "basis": "https://courses.leeds.ac.uk/580/sociology-ba"
+   },
+   {
+    "program_id": 52184,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/a225/aeronautical-and-aerospace-engineering-beng"
+   },
+   {
+    "program_id": 52185,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/a248/architectural-engineering-beng"
+   },
+   {
+    "program_id": 52186,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/4794/automotive-engineering-beng"
+   },
+   {
+    "program_id": 52187,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/4810/chemical-engineering-beng"
+   },
+   {
+    "program_id": 52190,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/4836/civil-and-environmental-engineering-beng"
+   },
+   {
+    "program_id": 52191,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/a252/civil-and-structural-engineering-beng"
+   },
+   {
+    "program_id": 52188,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/i444/civil-engineering-beng"
+   },
+   {
+    "program_id": 52192,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/5000/electronic-and-electrical-engineering-beng"
+   },
+   {
+    "program_id": 52193,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/j749/electronics-and-computer-engineering-beng"
+   },
+   {
+    "program_id": 52194,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/i984/materials-science-and-engineering-beng"
+   },
+   {
+    "program_id": 52195,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/5200/mechanical-engineering-beng"
+   },
+   {
+    "program_id": 52196,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/j914/mechatronics-and-robotics-engineering-beng"
+   },
+   {
+    "program_id": 52197,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/a239/medical-engineering-beng"
+   },
+   {
+    "program_id": 52199,
+    "fee": 33800,
+    "basis": "https://courses.leeds.ac.uk/3130/biochemistry-bsc"
+   },
+   {
+    "program_id": 52200,
+    "fee": 33800,
+    "basis": "https://courses.leeds.ac.uk/e997/biological-sciences-bsc"
+   },
+   {
+    "program_id": 52201,
+    "fee": 33800,
+    "basis": "https://courses.leeds.ac.uk/g377/biological-sciences-biotechnology-with-enterprise-bsc"
+   },
+   {
+    "program_id": 52202,
+    "fee": 33800,
+    "basis": "https://courses.leeds.ac.uk/3165/biology-bsc"
+   },
+   {
+    "program_id": 52203,
+    "fee": 33800,
+    "basis": "https://courses.leeds.ac.uk/j415/biomedical-sciences-bsc"
+   },
+   {
+    "program_id": 52204,
+    "fee": 29000,
+    "basis": "https://courses.leeds.ac.uk/f835/business-economics-bsc"
+   },
+   {
+    "program_id": 52205,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/3220/chemistry-bsc"
+   },
+   {
+    "program_id": 52206,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/4187/chemistry-and-mathematics-bsc"
+   },
+   {
+    "program_id": 52207,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/k048/chemistry-with-artificial-intelligence-bsc"
+   },
+   {
+    "program_id": 52208,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/3260/computer-science-bsc"
+   },
+   {
+    "program_id": 52209,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/k108/computer-science-artificial-intelligence-bsc"
+   },
+   {
+    "program_id": 52210,
+    "fee": 30400,
+    "basis": "https://courses.leeds.ac.uk/j747/data-science-bsc"
+   },
+   {
+    "program_id": 52211,
+    "fee": 33800,
+    "basis": "https://courses.leeds.ac.uk/i077/ecology-and-conservation-biology-bsc"
+   },
+   {
+    "program_id": 52212,
+    "fee": 29000,
+    "basis": "https://courses.leeds.ac.uk/f836/economics-bsc"
+   },
+   {
+    "program_id": 52213,
+    "fee": 29000,
+    "basis": "https://courses.leeds.ac.uk/g048/economics-and-finance-bsc"
+   },
+   {
+    "program_id": 52214,
+    "fee": 30400,
+    "basis": "https://courses.leeds.ac.uk/4393/economics-and-mathematics-bsc"
+   },
+   {
+    "program_id": 52215,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/j931/environmental-geoscience-bsc"
+   },
+   {
+    "program_id": 52216,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/3314/environmental-science-bsc"
+   },
+   {
+    "program_id": 52217,
+    "fee": 30400,
+    "basis": "https://courses.leeds.ac.uk/g139/financial-mathematics-bsc"
+   },
+   {
+    "program_id": 52218,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/3335/food-science-bsc"
+   },
+   {
+    "program_id": 52219,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/g414/food-science-and-nutrition-bsc"
+   },
+   {
+    "program_id": 52220,
+    "fee": 33800,
+    "basis": "https://courses.leeds.ac.uk/3360/genetics-bsc"
+   },
+   {
+    "program_id": 52221,
+    "fee": 30400,
+    "basis": "https://courses.leeds.ac.uk/3380/geography-bsc"
+   },
+   {
+    "program_id": 52222,
+    "fee": 30400,
+    "basis": "https://courses.leeds.ac.uk/i073/geography-with-environmental-mathematics-bsc"
+   },
+   {
+    "program_id": 52223,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/i683/geology-bsc"
+   },
+   {
+    "program_id": 52224,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/j932/geophysical-and-atmospheric-sciences-bsc"
+   },
+   {
+    "program_id": 52225,
+    "fee": 29000,
+    "basis": "https://courses.leeds.ac.uk/f831/international-business-bsc"
+   },
+   {
+    "program_id": 52226,
+    "fee": 29000,
+    "basis": "https://courses.leeds.ac.uk/f833/international-business-and-finance-bsc"
+   },
+   {
+    "program_id": 52227,
+    "fee": 29000,
+    "basis": "https://courses.leeds.ac.uk/g295/international-business-and-marketing-bsc"
+   },
+   {
+    "program_id": 52228,
+    "fee": 29000,
+    "basis": "https://courses.leeds.ac.uk/k047/marketing-bsc"
+   },
+   {
+    "program_id": 52229,
+    "fee": 30400,
+    "basis": "https://courses.leeds.ac.uk/3440/mathematics-bsc"
+   },
+   {
+    "program_id": 52230,
+    "fee": 30400,
+    "basis": "https://courses.leeds.ac.uk/4627/mathematics-and-statistics-bsc"
+   },
+   {
+    "program_id": 52231,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/3497/medicinal-chemistry-bsc"
+   },
+   {
+    "program_id": 52232,
+    "fee": 33800,
+    "basis": "https://courses.leeds.ac.uk/3500/microbiology-bsc"
+   },
+   {
+    "program_id": 52233,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/f068/natural-sciences-bsc"
+   },
+   {
+    "program_id": 52234,
+    "fee": 33800,
+    "basis": "https://courses.leeds.ac.uk/3539/neuroscience-bsc"
+   },
+   {
+    "program_id": 52235,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/f666/nutrition-bsc"
+   },
+   {
+    "program_id": 52236,
+    "fee": 33800,
+    "basis": "https://courses.leeds.ac.uk/3560/pharmacology-bsc"
+   },
+   {
+    "program_id": 52237,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/3580/physics-bsc"
+   },
+   {
+    "program_id": 52238,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/k050/physics-with-artificial-intelligence-bsc"
+   },
+   {
+    "program_id": 52239,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/3600/physics-with-astrophysics-bsc"
+   },
+   {
+    "program_id": 52240,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/a602/product-design-bsc"
+   },
+   {
+    "program_id": 52241,
+    "fee": 33800,
+    "basis": "https://courses.leeds.ac.uk/3670/psychology-bsc"
+   },
+   {
+    "program_id": 52242,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/i427/psychology-with-education-bsc"
+   },
+   {
+    "program_id": 52244,
+    "fee": 27300,
+    "basis": "https://courses.leeds.ac.uk/j441/social-and-political-sciences-bsc"
+   },
+   {
+    "program_id": 52243,
+    "fee": 27300,
+    "basis": "https://courses.leeds.ac.uk/j476/social-policy-sociology-crime-bsc"
+   },
+   {
+    "program_id": 52245,
+    "fee": 33800,
+    "basis": "https://courses.leeds.ac.uk/f003/sport-and-exercise-sciences-bsc"
+   },
+   {
+    "program_id": 52246,
+    "fee": 30600,
+    "basis": "https://courses.leeds.ac.uk/g004/sustainability-and-environmental-management-bsc"
+   },
+   {
+    "program_id": 52247,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/3686/theoretical-physics-bsc"
+   },
+   {
+    "program_id": 52248,
+    "fee": 33800,
+    "basis": "https://courses.leeds.ac.uk/3690/zoology-bsc"
+   },
+   {
+    "program_id": 52249,
+    "fee": 27600,
+    "basis": "https://courses.leeds.ac.uk/3010/law-llb"
+   },
+   {
+    "program_id": 52250,
+    "fee": 33500,
+    "basis": "https://courses.leeds.ac.uk/g921/corporate-communications-marketing-and-public-relations-ma"
+   },
+   {
+    "program_id": 52255,
+    "fee": 33500,
+    "basis": "https://courses.leeds.ac.uk/g963/consumer-analytics-and-marketing-strategy-msc"
+   },
+   {
+    "program_id": 52257,
+    "fee": 32600,
+    "basis": "https://courses.leeds.ac.uk/g183/enterprise-and-entrepreneurship-msc"
+   },
+   {
+    "program_id": 52260,
+    "fee": 32600,
+    "basis": "https://courses.leeds.ac.uk/i285/global-strategy-and-innovation-management-msc"
+   },
+   {
+    "program_id": 52261,
+    "fee": 33500,
+    "basis": "https://courses.leeds.ac.uk/g505/global-supply-chain-management-msc"
+   },
+   {
+    "program_id": 52262,
+    "fee": 33500,
+    "basis": "https://courses.leeds.ac.uk/7652/international-marketing-management-msc"
+   },
+   {
+    "program_id": 52263,
+    "fee": 33700,
+    "basis": "https://courses.leeds.ac.uk/a078/management-msc"
+   },
+   {
+    "program_id": 52265,
+    "fee": 32600,
+    "basis": "https://courses.leeds.ac.uk/j796/management-of-information-systems-and-digital-innovation-msc"
+   },
+   {
+    "program_id": 52266,
+    "fee": 33500,
+    "basis": "https://courses.leeds.ac.uk/j795/marketing-management-with-advertising-msc"
+   },
+   {
+    "program_id": 52267,
+    "fee": 33200,
+    "basis": "https://courses.leeds.ac.uk/j630/organizational-psychology-and-business-msc"
+   }
+  ],
+  "source_url": "https://courses.leeds.ac.uk/",
+  "basis_note": "international fee per year from each course page on courses.leeds.ac.uk, 2027/28 entry (undergraduate per year; 12-month masters total fee)",
+  "unassigned_reason": "No matching course page found for: BA Global Development / International Relations with Quantitative Research Methods, BEng Civil Engineering with Transport, MA Human Resource Management (only an MSc exists), MSc Banking and International Finance, MSc Data Analytics and Human Resources, MSc Management Consulting (not offered under these names for 2027).",
+  "confidence": "high"
+ }
+]
