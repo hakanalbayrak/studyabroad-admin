@@ -1,0 +1,48 @@
+[
+ {
+  "id": 584,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 56131,
+    "fee": 17770,
+    "basis": "https://www.rgu.ac.uk/study/courses/llm-law (Academic Year 2027-2028, International Students, full time on campus, 1 year)"
+   },
+   {
+    "program_id": 56170,
+    "fee": 19510,
+    "basis": "https://www.rgu.ac.uk/study/courses/master-of-architecture-part-2-riba-arb (Academic Year 2027-2028, International Students, full time on campus, same fee per year on bsc-master-of-architecture)"
+   },
+   {
+    "program_id": 56171,
+    "fee": 18100,
+    "basis": "https://www.rgu.ac.uk/study/courses/mdrad-diagnostic-radiography (Academic Year 2027-2028, International Students, full time, per year)"
+   },
+   {
+    "program_id": 56172,
+    "fee": 21300,
+    "basis": "https://www.rgu.ac.uk/study/courses/mdiet-nutrition-and-dietetics (Academic Year 2027-2028, International Students, full time, per year)"
+   },
+   {
+    "program_id": 56173,
+    "fee": 18100,
+    "basis": "https://www.rgu.ac.uk/study/courses/moccth-occupational-therapy (Academic Year 2027-2028, International Students, full time, per year)"
+   },
+   {
+    "program_id": 56174,
+    "fee": 18100,
+    "basis": "https://www.rgu.ac.uk/study/courses/mphys-physiotherapy (Academic Year 2027-2028, International Students, full time, per year)"
+   }
+  ],
+  "source_url": "https://www.rgu.ac.uk/study/courses/llm-law",
+  "basis_note": "international full-time tuition per year from each course page, academic year 2027-2028",
+  "unassigned_reason": "",
+  "confidence": "high"
+ }
+]
