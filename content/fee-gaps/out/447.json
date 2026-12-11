@@ -1,0 +1,17 @@
+[
+ {
+  "id": 447,
+  "year": "2026/27",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [],
+  "source_url": "https://www.stir.ac.uk/courses/fees/",
+  "basis_note": "no fee assigned",
+  "unassigned_reason": "BSc Applied Mathematics course page is marked 'Withdrawn'; BA Finance and Investment has no course page (404) and is not in the undergraduate course list (only BA Finance and BAcc Accountancy and Finance exist). Not mapped to other programmes.",
+  "confidence": "low"
+ }
+]

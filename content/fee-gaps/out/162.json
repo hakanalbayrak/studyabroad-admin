@@ -1,0 +1,743 @@
+[
+ {
+  "id": 162,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 53108,
+    "fee": 19150,
+    "basis": "ntu.ac.uk/course/art-and-design/ug/ba-hons-animation (school: art-and-design; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53114,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/education/ug/childhood-and-psychology (school: education; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53117,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/education/ug/childhood-health-and-wellbeing (school: education; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53118,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/arts-and-humanities/ug/ba-hons-communication-and-society-and-film-and-television (school: arts-and-humanities; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53119,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/arts-and-humanities/ug/ba-hons-communication-and-society-and-linguistics (school: arts-and-humanities; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53120,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/arts-and-humanities/ug/ba-hons-communication-and-society-and-philosophy (school: arts-and-humanities; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53121,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/arts-and-humanities/ug/ba-hons-communication-and-society-and-english (school: arts-and-humanities; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53122,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/arts-and-humanities/ug/ba-hons-communication-and-society-and-history (school: arts-and-humanities; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53123,
+    "fee": 19150,
+    "basis": "ntu.ac.uk/course/art-and-design/ug/ba-hons-content-creation (school: art-and-design; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53124,
+    "fee": 19150,
+    "basis": "ntu.ac.uk/course/art-and-design/ug/creative-direction-and-curation-for-fashion (school: art-and-design; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53130,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/social-sciences/ug/ba-hons-criminology (school: social-sciences; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53126,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/social-sciences/ug/ba-hons-criminology-and-policing (school: social-sciences; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53129,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/education/ug/ba-hons-early-childhood-studies (school: education; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53131,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/education/ug/education-studies (school: education; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53132,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/arts-and-humanities/ug/ba-hons-english (school: arts-and-humanities; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53135,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/arts-and-humanities/ug/ba-hons-english-and-film-and-tv (school: arts-and-humanities; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53136,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/arts-and-humanities/ug/ba-hons-english-and-history (school: arts-and-humanities; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53137,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/arts-and-humanities/ug/ba-hons-english-and-media (school: arts-and-humanities; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53139,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/arts-and-humanities/ug/ba-hons-english-and-philosophy (school: arts-and-humanities; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53134,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/arts-and-humanities/ug/english-language-and-linguistics (school: arts-and-humanities; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53140,
+    "fee": 19150,
+    "basis": "ntu.ac.uk/course/art-and-design/ug/ba-hons-event-management (school: art-and-design; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53138,
+    "fee": 19150,
+    "basis": "ntu.ac.uk/course/art-and-design/ug/ba-hons-fashion-communication-and-promotion (school: art-and-design; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53142,
+    "fee": 19150,
+    "basis": "ntu.ac.uk/course/art-and-design/ug/ba-hons-fashion-management (school: art-and-design; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53144,
+    "fee": 19150,
+    "basis": "ntu.ac.uk/course/art-and-design/ug/ba-hons-fashion-marketing-and-branding (school: art-and-design; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53145,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/arts-and-humanities/ug/ba-hons-film-and-tv-and-history (school: arts-and-humanities; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53146,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/arts-and-humanities/ug/ba-hons-film-and-tv-and-philosophy (school: arts-and-humanities; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53147,
+    "fee": 19150,
+    "basis": "ntu.ac.uk/course/art-and-design/ug/ba-hons-filmmaking (school: art-and-design; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53148,
+    "fee": 19150,
+    "basis": "ntu.ac.uk/course/art-and-design/ug/ba-hons-fine-art (school: art-and-design; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53151,
+    "fee": 19150,
+    "basis": "ntu.ac.uk/course/art-and-design/ug/ba-hons-games-art (school: art-and-design; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53152,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/social-sciences/ug/ba-hons-health-and-social-care (school: social-sciences; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53153,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/arts-and-humanities/ug/ba-hons-history (school: arts-and-humanities; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53154,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/arts-and-humanities/ug/ba-hons-history-and-linguistics (school: arts-and-humanities; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53155,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/arts-and-humanities/ug/ba-hons-history-and-philosophy (school: arts-and-humanities; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53156,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/arts-and-humanities/ug/history-with-international-relations (school: arts-and-humanities; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53157,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/arts-and-humanities/ug/history-with-politics (school: arts-and-humanities; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53158,
+    "fee": 19150,
+    "basis": "ntu.ac.uk/course/art-and-design/ug/ba-hons-illustration (school: art-and-design; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53159,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/social-sciences/ug/ba-hons-international-relations (school: social-sciences; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53162,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/arts-and-humanities/ug/ba-hons-linguistics-and-media (school: arts-and-humanities; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53163,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/arts-and-humanities/ug/ba-hons-linguistics-and-philosophy (school: arts-and-humanities; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53164,
+    "fee": 19150,
+    "basis": "ntu.ac.uk/course/nottingham-business-school/ug/ba-hons-marketing (school: nottingham-business-school; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53167,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/arts-and-humanities/ug/ba-hons-media-and-film-and-tv (school: arts-and-humanities; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53168,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/arts-and-humanities/ug/ba-hons-media-and-philosophy (school: arts-and-humanities; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53166,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/arts-and-humanities/ug/media-communications (school: arts-and-humanities; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53165,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/arts-and-humanities/ug/ba-hons-media-production (school: arts-and-humanities; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53170,
+    "fee": 19150,
+    "basis": "ntu.ac.uk/course/art-and-design/ug/ba-hons-music-production (school: art-and-design; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53171,
+    "fee": 19150,
+    "basis": "ntu.ac.uk/course/art-and-design/ug/ba-hons-photography (school: art-and-design; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53173,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/social-sciences/ug/ba-hons-politics (school: social-sciences; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53172,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/social-sciences/ug/ba-hons-politics-and-international-relations (school: social-sciences; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53174,
+    "fee": 19150,
+    "basis": "ntu.ac.uk/course/art-and-design/ug/ba-hons-popular-music (school: art-and-design; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53176,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/social-sciences/ug/ba-hons-sociology (school: social-sciences; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53177,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/education/ug/special-educational-needs-disability-and-inclusion (school: education; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53178,
+    "fee": 19150,
+    "basis": "ntu.ac.uk/course/art-and-design/ug/ba-hons-visual-effects-art (school: art-and-design; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53180,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/architecture-design-and-the-built-environment/ug/barch-hons-architecture (school: architecture-design-and-the-built-environment; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53181,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/science-and-technology/ug/beng-hons-aerospace-engineering (school: science-and-technology; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53182,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/science-and-technology/ug/beng-hons-biomedical-engineering (school: science-and-technology; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53184,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/architecture-design-and-the-built-environment/ug/beng-hons-civil-engineering (school: architecture-design-and-the-built-environment; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53183,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/science-and-technology/ug/beng-hons-electronic-electrical-engineering (school: science-and-technology; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53185,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/science-and-technology/ug/beng-hons-mechanical-engineering (school: science-and-technology; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53186,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/science-and-technology/ug/beng-hons-sport-engineering (school: science-and-technology; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53187,
+    "fee": 19150,
+    "basis": "ntu.ac.uk/course/nottingham-business-school/ug/bsc-hons-accounting-and-finance (school: nottingham-business-school; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53190,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/animal-rural-and-environmental-sciences/ug/bsc-hons-agriculture (school: animal-rural-and-environmental-sciences; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53188,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/animal-rural-and-environmental-sciences/ug/bsc-hons-animal-biology (school: animal-rural-and-environmental-sciences; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53191,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/animal-rural-and-environmental-sciences/ug/bsc-artisan-food-production (school: animal-rural-and-environmental-sciences; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53192,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/science-and-technology/ug/bsc-hons-biochemistry (school: science-and-technology; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53195,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/architecture-design-and-the-built-environment/ug/bsc-hons-building-surveying (school: architecture-design-and-the-built-environment; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53196,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/science-and-technology/ug/bsc-hons-chemistry (school: science-and-technology; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53197,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/architecture-design-and-the-built-environment/ug/bsc-hons-civil-engineering (school: architecture-design-and-the-built-environment; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53203,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/science-and-technology/ug/bsc-hons-computing (school: science-and-technology; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53202,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/architecture-design-and-the-built-environment/ug/bsc-hons-construction-management (school: architecture-design-and-the-built-environment; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53204,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/science-and-technology/ug/bsc-hons-cyber-security (school: science-and-technology; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53207,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/animal-rural-and-environmental-sciences/ug/bsc-hons-ecology-and-conservation (school: animal-rural-and-environmental-sciences; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53206,
+    "fee": 19150,
+    "basis": "ntu.ac.uk/course/nottingham-business-school/ug/bsc-hons-economics (school: nottingham-business-school; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53209,
+    "fee": 19150,
+    "basis": "ntu.ac.uk/course/nottingham-business-school/ug/bsc-hons-economics-with-international-finance-and-banking (school: nottingham-business-school; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53213,
+    "fee": 19150,
+    "basis": "ntu.ac.uk/course/art-and-design/ug/bsc-hons-esports-production (school: art-and-design; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53212,
+    "fee": 19150,
+    "basis": "ntu.ac.uk/course/art-and-design/ug/bsc-hons-event-production (school: art-and-design; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53215,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/science-and-technology/ug/bsc-hons-financial-mathematics (school: science-and-technology; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53218,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/animal-rural-and-environmental-sciences/ug/bsc-hons-geography (school: animal-rural-and-environmental-sciences; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53219,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/science-and-technology/ug/bsc-hons-mathematics (school: science-and-technology; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53220,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/science-and-technology/ug/bsc-hons-microbiology (school: science-and-technology; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53221,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/social-sciences/ug/bsc-hons-nursing-adult (school: social-sciences; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53222,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/social-sciences/ug/bsc-hons-nursing-learning-disability (school: social-sciences; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53223,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/social-sciences/ug/bsc-hons-nursing-mental-health (school: social-sciences; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53224,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/science-and-technology/ug/bsc-hons-pharmacology (school: science-and-technology; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53227,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/architecture-design-and-the-built-environment/ug/bsc-hons-property-development-and-planning (school: architecture-design-and-the-built-environment; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53226,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/architecture-design-and-the-built-environment/ug/bsc-hons-property-finance-and-investment (school: architecture-design-and-the-built-environment; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53228,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/social-sciences/ug/bsc-hons-psychology (school: social-sciences; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53229,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/social-sciences/ug/bsc-hons-psychology-with-criminology (school: social-sciences; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53230,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/social-sciences/ug/bsc-hons-psychology-with-sociology (school: social-sciences; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53231,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/architecture-design-and-the-built-environment/ug/bsc-hons-quantity-surveying-and-commercial-management (school: architecture-design-and-the-built-environment; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53233,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/architecture-design-and-the-built-environment/ug/bsc-hons-real-estate (school: architecture-design-and-the-built-environment; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53232,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/science-and-technology/ug/bsc-hons-software-engineering (school: science-and-technology; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53234,
+    "fee": 19150,
+    "basis": "ntu.ac.uk/course/art-and-design/ug/bsc-hons-sound-engineering-and-audio-production (school: art-and-design; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53239,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/animal-rural-and-environmental-sciences/ug/bsc-hons-wildlife-conservation (school: animal-rural-and-environmental-sciences; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53240,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/animal-rural-and-environmental-sciences/ug/bsc-hons-zoo-biology (school: animal-rural-and-environmental-sciences; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53241,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/animal-rural-and-environmental-sciences/ug/bsc-zoology (school: animal-rural-and-environmental-sciences; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53243,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/nottingham-law-school/ug/llb-hons-international-law (school: nottingham-law-school; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53244,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/nottingham-law-school/ug/llb-law-full-time (school: nottingham-law-school; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53246,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/nottingham-law-school/ug/llb-hons-law-with-criminology (school: nottingham-law-school; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53247,
+    "fee": 18400,
+    "basis": "ntu.ac.uk/course/nottingham-law-school/ug/llb-hons-law-with-psychology (school: nottingham-law-school; Nottingham campus); UG 2027/28 band"
+   },
+   {
+    "program_id": 53249,
+    "fee": 18750,
+    "basis": "tuition-fees page, Masters list 2027/28: LLM Corporate Law"
+   },
+   {
+    "program_id": 53250,
+    "fee": 18750,
+    "basis": "tuition-fees page, Masters list 2027/28: LLM Health Law"
+   },
+   {
+    "program_id": 53251,
+    "fee": 18750,
+    "basis": "tuition-fees page, Masters list 2027/28: LLM Human Rights"
+   },
+   {
+    "program_id": 53252,
+    "fee": 18750,
+    "basis": "tuition-fees page, Masters list 2027/28: LLM International Commercial Law"
+   },
+   {
+    "program_id": 53253,
+    "fee": 18750,
+    "basis": "tuition-fees page, Masters list 2027/28: LLM International Energy Law"
+   },
+   {
+    "program_id": 53254,
+    "fee": 18750,
+    "basis": "tuition-fees page, Masters list 2027/28: LLM International Environmental Law"
+   },
+   {
+    "program_id": 53255,
+    "fee": 18750,
+    "basis": "tuition-fees page, Masters list 2027/28: LLM Master of Laws (General)"
+   },
+   {
+    "program_id": 53256,
+    "fee": 18750,
+    "basis": "tuition-fees page, Masters list 2027/28: LLM Sports Law"
+   },
+   {
+    "program_id": 53257,
+    "fee": 18750,
+    "basis": "tuition-fees page, Masters list 2027/28: LLM Technology Law"
+   },
+   {
+    "program_id": 53258,
+    "fee": 18750,
+    "basis": "tuition-fees page, Masters list 2027/28: MA Creative Writing"
+   },
+   {
+    "program_id": 53259,
+    "fee": 18750,
+    "basis": "tuition-fees page, Masters list 2027/28: MA Fashion Marketing"
+   },
+   {
+    "program_id": 53260,
+    "fee": 18750,
+    "basis": "tuition-fees page, Masters list 2027/28: MA Fashion Media and Communications"
+   },
+   {
+    "program_id": 53261,
+    "fee": 18750,
+    "basis": "tuition-fees page, Masters list 2027/28: MA Global Fashion Management"
+   },
+   {
+    "program_id": 53262,
+    "fee": 18750,
+    "basis": "tuition-fees page, Masters list 2027/28: MA Global Media and Communications"
+   },
+   {
+    "program_id": 53263,
+    "fee": 18750,
+    "basis": "tuition-fees page, Masters list 2027/28: MA Journalism"
+   },
+   {
+    "program_id": 53264,
+    "fee": 18750,
+    "basis": "tuition-fees page, Masters list 2027/28: MA Luxury Fashion Brand Management"
+   },
+   {
+    "program_id": 53265,
+    "fee": 18750,
+    "basis": "tuition-fees page, Masters list 2027/28: MA Museum and Heritage Development"
+   },
+   {
+    "program_id": 53266,
+    "fee": 17630,
+    "basis": "tuition-fees page, Masters list 2027/28: MA Public Health"
+   },
+   {
+    "program_id": 53267,
+    "fee": 18750,
+    "basis": "tuition-fees page, Masters list 2027/28: MA Sociology"
+   },
+   {
+    "program_id": 53268,
+    "fee": 21150,
+    "basis": "tuition-fees page, Masters list 2027/28: MSc Advertising and Marketing Communications"
+   },
+   {
+    "program_id": 53269,
+    "fee": 20400,
+    "basis": "tuition-fees page, Masters list 2027/28: MSc Artificial Intelligence"
+   },
+   {
+    "program_id": 53270,
+    "fee": 18750,
+    "basis": "tuition-fees page, Masters list 2027/28: MSc Building Surveying"
+   },
+   {
+    "program_id": 53272,
+    "fee": 20400,
+    "basis": "tuition-fees page, Masters list 2027/28: MSc Cloud and Enterprise Computing"
+   },
+   {
+    "program_id": 53271,
+    "fee": 20400,
+    "basis": "tuition-fees page, Masters list 2027/28: MSc Computer Science"
+   },
+   {
+    "program_id": 53273,
+    "fee": 20400,
+    "basis": "tuition-fees page, Masters list 2027/28: MSc Cyber Security"
+   },
+   {
+    "program_id": 53276,
+    "fee": 21150,
+    "basis": "tuition-fees page, Masters list 2027/28: MSc Economics"
+   },
+   {
+    "program_id": 53278,
+    "fee": 21150,
+    "basis": "tuition-fees page, Masters list 2027/28: MSc Economics, Banking and Finance"
+   },
+   {
+    "program_id": 53277,
+    "fee": 21150,
+    "basis": "tuition-fees page, Masters list 2027/28: MSc Finance"
+   },
+   {
+    "program_id": 53279,
+    "fee": 21150,
+    "basis": "tuition-fees page, Masters list 2027/28: MSc Finance and Accounting"
+   },
+   {
+    "program_id": 53280,
+    "fee": 21150,
+    "basis": "tuition-fees page, Masters list 2027/28: MSc Finance and Investment Banking"
+   },
+   {
+    "program_id": 53282,
+    "fee": 18750,
+    "basis": "tuition-fees page, Masters list 2027/28: MSc Forensic Mental Health"
+   },
+   {
+    "program_id": 53285,
+    "fee": 21600,
+    "basis": "tuition-fees page, Masters list 2027/28: MSc Management"
+   },
+   {
+    "program_id": 53286,
+    "fee": 21600,
+    "basis": "tuition-fees page, Masters list 2027/28: MSc Management and Business Analytics"
+   },
+   {
+    "program_id": 53287,
+    "fee": 21600,
+    "basis": "tuition-fees page, Masters list 2027/28: MSc Management and Global Supply Chain Management"
+   },
+   {
+    "program_id": 53288,
+    "fee": 21600,
+    "basis": "tuition-fees page, Masters list 2027/28: MSc Management and International Business"
+   },
+   {
+    "program_id": 53289,
+    "fee": 21600,
+    "basis": "tuition-fees page, Masters list 2027/28: MSc Management (Sustainable Leadership)"
+   },
+   {
+    "program_id": 53290,
+    "fee": 21150,
+    "basis": "tuition-fees page, Masters list 2027/28: MSc Marketing"
+   },
+   {
+    "program_id": 53292,
+    "fee": 21150,
+    "basis": "tuition-fees page, Masters list 2027/28: MSc Marketing and Brand Management"
+   },
+   {
+    "program_id": 53291,
+    "fee": 21600,
+    "basis": "tuition-fees page, Masters list 2027/28: MSc Project Management (Business, Management and Marketing list)"
+   },
+   {
+    "program_id": 53293,
+    "fee": 18750,
+    "basis": "tuition-fees page, Masters list 2027/28: MSc Property Development and Planning"
+   },
+   {
+    "program_id": 53294,
+    "fee": 18750,
+    "basis": "tuition-fees page, Masters list 2027/28: MSc Psychological Well-being and Mental Health"
+   },
+   {
+    "program_id": 53295,
+    "fee": 18750,
+    "basis": "tuition-fees page, Masters list 2027/28: MSc Psychology"
+   },
+   {
+    "program_id": 53296,
+    "fee": 18750,
+    "basis": "tuition-fees page, Masters list 2027/28: MSc Quantity Surveying"
+   },
+   {
+    "program_id": 53298,
+    "fee": 18750,
+    "basis": "tuition-fees page, Masters list 2027/28: MSc Real Estate"
+   },
+   {
+    "program_id": 53297,
+    "fee": 20400,
+    "basis": "tuition-fees page, Masters list 2027/28: MSc Software Engineering"
+   },
+   {
+    "program_id": 53299,
+    "fee": 21150,
+    "basis": "tuition-fees page, Masters list 2027/28: MSc Sustainable Finance"
+   }
+  ],
+  "source_url": "https://www.ntu.ac.uk/international/tuition-fees",
+  "basis_note": "International fees 2027/28 entry, per year. UG: GBP 19,150 for Nottingham School of Art & Design, Nottingham Business School (and School of Science and Technology London only); GBP 18,400 all other subjects; school taken from each course page URL (Nottingham campus versions). Masters: per-course list on the same page (one year of study).",
+  "unassigned_reason": "Not found under these names on NTU's course search or Masters fee list (possibly renamed/discontinued): BA Childhood and Society; BA Education Studies and Psychology; MSc Digital Finance and Data Analytics; MSc Digital Marketing; MSc Fintech and Financial Markets; MSc Human Resource Management; MSc International Business. Not guessed.",
+  "confidence": "high"
+ }
+]

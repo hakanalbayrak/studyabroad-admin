@@ -1,0 +1,11 @@
+[{"id": 317, "year": "2026/27", "currency": "USD",
+ "level_default": {"bachelor": null, "master": null},
+ "rules": [],
+ "explicit": [
+  {"program_id": 58771, "fee": 36114, "basis": "alliant.edu/nursing/msn: MSN Direct Entry requires 78 credits over six semesters or two years = 39 credits per year x 926 per unit (2026-27 on-campus graduate tuition, alliant.edu/admissions/tuition-and-fees)"},
+  {"program_id": 58769, "fee": 43890, "basis": "alliant.edu/marital-and-family-therapy/ma: 60-credit programme taking a minimum of two years = 30 credits per year x 1,463 per unit (Marital and Family Therapy MA, excluding online, 2026-27)"}
+ ],
+ "source_url": "https://www.alliant.edu/admissions/tuition-and-fees",
+ "basis_note": "Alliant 2026-27 tuition is per unit (BSN 610; MBA, MS Data Analytics, MS IST 864; MSN Direct Entry 926; MFT MA 1,463); annualised only where the programme page states the credits and the fixed duration.",
+ "unassigned_reason": "BSN (610 per unit; programme page gives trimesters but no credit total), MBA (36 credits in about 16 months / 12-16 months), MS Data Analytics (33 units, duration not stated) and MS Information Systems Technology (33 units, minimum 18 months): per-unit prices with no stated annual load.",
+ "confidence": "low"}]

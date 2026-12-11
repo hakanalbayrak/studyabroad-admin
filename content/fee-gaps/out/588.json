@@ -1,0 +1,248 @@
+[
+ {
+  "id": 588,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 56581,
+    "fee": 19500,
+    "basis": "port.ac.uk course page for BA / BSc Creative Computing: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year (single page for BA (Hons) and BSc (Hons) Creative Computing)"
+   },
+   {
+    "program_id": 56582,
+    "fee": 17750,
+    "basis": "port.ac.uk course page for BA Accountancy and Financial Management (top-up): International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56586,
+    "fee": 17750,
+    "basis": "port.ac.uk course page for BA Business and Management (Top-Up): International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56606,
+    "fee": 17750,
+    "basis": "port.ac.uk course page for BA International Business Communication (top-up): International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56624,
+    "fee": 18800,
+    "basis": "port.ac.uk course page for BN Nursing (Adult): International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56625,
+    "fee": 18800,
+    "basis": "port.ac.uk course page for BSc (Econ) Economics: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56626,
+    "fee": 18800,
+    "basis": "port.ac.uk course page for BSc Accounting with Finance: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56630,
+    "fee": 20950,
+    "basis": "port.ac.uk course page for BSc Building Surveying: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56631,
+    "fee": 18800,
+    "basis": "port.ac.uk course page for BSc Business and Supply Chain Management: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56632,
+    "fee": 18800,
+    "basis": "port.ac.uk course page for BSc Computer Animation and Visual Effects: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56635,
+    "fee": 20950,
+    "basis": "port.ac.uk course page for BSc Computer Networks and Security: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56638,
+    "fee": 18800,
+    "basis": "port.ac.uk course page for BSc Creative Media Technologies: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56639,
+    "fee": 18800,
+    "basis": "port.ac.uk course page for BSc Criminology: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56640,
+    "fee": 18800,
+    "basis": "port.ac.uk course page for BSc Criminology and Cybercrime: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56641,
+    "fee": 18800,
+    "basis": "port.ac.uk course page for BSc Criminology and Forensic Investigation: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56642,
+    "fee": 18800,
+    "basis": "port.ac.uk course page for BSc Criminology and Psychology: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56643,
+    "fee": 20950,
+    "basis": "port.ac.uk course page for BSc Cyber Security and Forensic Computing: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56644,
+    "fee": 20950,
+    "basis": "port.ac.uk course page for BSc Data Science and Artificial Intelligence: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56645,
+    "fee": 20950,
+    "basis": "port.ac.uk course page for BSc Dental Hygiene: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56646,
+    "fee": 26700,
+    "basis": "port.ac.uk course page for BSc Dental Hygiene and Dental Therapy: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56648,
+    "fee": 18800,
+    "basis": "port.ac.uk course page for BSc Economics, Finance and Banking: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56649,
+    "fee": 20950,
+    "basis": "port.ac.uk course page for BSc Engineering Geology: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56651,
+    "fee": 20950,
+    "basis": "port.ac.uk course page for BSc Environmental Science: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56654,
+    "fee": 20950,
+    "basis": "port.ac.uk course page for BSc Marine Biology: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56655,
+    "fee": 20950,
+    "basis": "port.ac.uk course page for BSc Marine Environmental Science: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56657,
+    "fee": 18800,
+    "basis": "port.ac.uk course page for BSc Mathematics for Finance and Management: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56658,
+    "fee": 18800,
+    "basis": "port.ac.uk course page for BSc Mathematics with Statistics: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56659,
+    "fee": 20950,
+    "basis": "port.ac.uk course page for BSc Palaeontology: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56662,
+    "fee": 20950,
+    "basis": "port.ac.uk course page for BSc Physics, Astrophysics and Cosmology: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year (combined BSc/MPhys course page)"
+   },
+   {
+    "program_id": 56663,
+    "fee": 20950,
+    "basis": "port.ac.uk course page for BSc Product Design and Innovation: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56664,
+    "fee": 18800,
+    "basis": "port.ac.uk course page for BSc Professional Policing: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56670,
+    "fee": 18800,
+    "basis": "port.ac.uk course page for BSc Sociology and Criminology: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56671,
+    "fee": 18800,
+    "basis": "port.ac.uk course page for BSc Sociology with Psychology: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56684,
+    "fee": 17900,
+    "basis": "port.ac.uk course page for MA Visual Communication: International (non-EU) tuition fee, January/May 2027 start = 2026/27 fee, full-time, per year"
+   },
+   {
+    "program_id": 56685,
+    "fee": 18800,
+    "basis": "port.ac.uk course page for MBA Global: International (non-EU) tuition fee, January/May 2027 start = 2026/27 fee, full-time, per year"
+   },
+   {
+    "program_id": 56686,
+    "fee": 20950,
+    "basis": "port.ac.uk course page for MPharm Pharmacy: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56687,
+    "fee": 20950,
+    "basis": "port.ac.uk course page for MPhys Physics: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year (combined BSc/MPhys course page)"
+   },
+   {
+    "program_id": 56690,
+    "fee": 20950,
+    "basis": "port.ac.uk course page for MSc Applied Aquatic Biology: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56691,
+    "fee": 19200,
+    "basis": "port.ac.uk course page for MSc Artificial Intelligence and Machine Learning: International (non-EU) tuition fee, January/May 2027 start = 2026/27 fee, full-time, per year"
+   },
+   {
+    "program_id": 56692,
+    "fee": 19200,
+    "basis": "port.ac.uk course page for MSc Biomedical Engineering: International (non-EU) tuition fee, January/May 2027 start = 2026/27 fee, full-time, per year"
+   },
+   {
+    "program_id": 56696,
+    "fee": 18800,
+    "basis": "port.ac.uk course page for MSc Criminal Psychology: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56699,
+    "fee": 18800,
+    "basis": "port.ac.uk course page for MSc Cybercrime, Terrorism and Security: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56703,
+    "fee": 19200,
+    "basis": "port.ac.uk course page for MSc Electronic and Electrical Engineering: International (non-EU) tuition fee, January/May 2027 start = 2026/27 fee, full-time, per year"
+   },
+   {
+    "program_id": 56706,
+    "fee": 20250,
+    "basis": "port.ac.uk course page for MSc Finance and Banking: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56707,
+    "fee": 18800,
+    "basis": "port.ac.uk course page for MSc Forensic Investigation: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   },
+   {
+    "program_id": 56714,
+    "fee": 18800,
+    "basis": "port.ac.uk course page for MSc International Criminal Justice and Intelligence: International (non-EU) tuition fee, September 2027 start = 2027/28 fee, full-time, per year"
+   }
+  ],
+  "source_url": "https://www.port.ac.uk/study/international-students/tuition-fees",
+  "basis_note": "International (non-EU) full-time tuition fee per year as stated on each official port.ac.uk course page (fees set per course, 17,750-26,700); September 2027 starts are 2027/28, January/May 2027 starts are the 2026/27 fee (stated in basis).",
+  "unassigned_reason": "No exact course page found for BSc Earth Science, BSc Environmental Geology, BSc Property Development.",
+  "confidence": "high"
+ }
+]

@@ -1,0 +1,16 @@
+[{"id": 438, "year": "2026/27", "currency": "USD",
+ "level_default": {"bachelor": null, "master": null},
+ "rules": [],
+ "explicit": [
+  {"program_id": 43474, "fee": 43800, "basis": "catalog.slu.edu business-administration-one-year-mba: total programme tuition 43,800; 48 credits completed in 11 months (summer, fall, spring)"},
+  {"program_id": 43454, "fee": 42000, "basis": "catalog.slu.edu applied-economics-ms: total programme cost 42,000; 30-credit programme completed full time in one year (fall, spring, summer)"},
+  {"program_id": 43467, "fee": 42000, "basis": "catalog.slu.edu health-informatics-ms: on-ground total programme cost 42,000; roadmap = 30 credits in one year (fall 12, spring 12, summer 6)"},
+  {"program_id": 43459, "fee": 17400, "basis": "catalog.slu.edu chemical-sciences-ms: graduate tuition 1,450 per credit x 6 credits per term x 2 terms (SLU cost of attendance: general graduate rate based on 6 credit hours per term = 17,400; full-time = 6+ credits per term)"},
+  {"program_id": 43475, "fee": 17400, "basis": "catalog.slu.edu philosophy-ministry-ma: graduate tuition 1,450 per credit x 6 credits per term x 2 terms (SLU cost of attendance basis, full-time = 6+ credits per term)"},
+  {"program_id": 43452, "fee": 16680, "basis": "catalog.slu.edu accounting-macc: School of Business master's tuition 1,390 per credit x 6 credits per term x 2 terms (full-time load of 6 credits per term as used in SLU cost of attendance)"},
+  {"program_id": 43458, "fee": 16680, "basis": "catalog.slu.edu business-administration-professional: School of Business master's tuition 1,390 per credit x 6 credits per term x 2 terms (full-time load of 6 credits per term as used in SLU cost of attendance)"}
+ ],
+ "source_url": "https://www.slu.edu/financial-aid/tuition-and-costs/cost-of-attendance.php",
+ "basis_note": "SLU graduate tuition 2026/27 from each programme's catalog page (catalog.slu.edu, Tuition tab): one-year flat-price programmes use the programme total; per-credit programmes annualised at 6 credits per term x 2 terms (SLU full-time graduate load and cost-of-attendance basis). Tuition only, fees excluded.",
+ "unassigned_reason": "Most STEM/business MS programmes (AI, CS, engineering, health data science, AI in medicine, cybersecurity, ISET, project management, technology leadership, applied AI, supply chain, bioinformatics) and the MPH are priced as a total programme cost (42,000 / 55,000) for programmes whose roadmaps run into a second year, with no annual figure; MS Finance length not stated; Bioinformatics, ISET and Project Management pages show no tuition.",
+ "confidence": "medium"}]

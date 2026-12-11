@@ -1,0 +1,73 @@
+[
+ {
+  "id": 150,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 55704,
+    "fee": 17920,
+    "basis": "https://www.brunel.ac.uk/study/courses/creative-writing-ba (2027/28 international full-time, per year)"
+   },
+   {
+    "program_id": 55705,
+    "fee": 17920,
+    "basis": "https://www.brunel.ac.uk/study/courses/film-and-television-studies-ba (2027/28 international full-time, per year)"
+   },
+   {
+    "program_id": 55707,
+    "fee": 17920,
+    "basis": "https://www.brunel.ac.uk/study/courses/film-production-ba (2027/28 international full-time, per year)"
+   },
+   {
+    "program_id": 55708,
+    "fee": 17920,
+    "basis": "https://www.brunel.ac.uk/study/courses/games-design-ba (2027/28 international full-time, per year)"
+   },
+   {
+    "program_id": 55709,
+    "fee": 17920,
+    "basis": "https://www.brunel.ac.uk/study/courses/games-design-and-creative-writing-ba (2027/28 international full-time, per year)"
+   },
+   {
+    "program_id": 55711,
+    "fee": 17920,
+    "basis": "https://www.brunel.ac.uk/study/courses/journalism-communication-ba (2027/28 international full-time, per year)"
+   },
+   {
+    "program_id": 55712,
+    "fee": 17920,
+    "basis": "https://www.brunel.ac.uk/study/courses/journalism-politics-ba (2027/28 international full-time, per year)"
+   },
+   {
+    "program_id": 55722,
+    "fee": 17920,
+    "basis": "https://www.brunel.ac.uk/study/courses/anthropology-bsc (2027/28 international full-time, per year)"
+   },
+   {
+    "program_id": 55724,
+    "fee": 17920,
+    "basis": "https://www.brunel.ac.uk/study/courses/anthropology-and-sociology-bsc (2027/28 international full-time, per year)"
+   },
+   {
+    "program_id": 55744,
+    "fee": 17920,
+    "basis": "https://www.brunel.ac.uk/study/courses/media-and-communications-bsc (2027/28 international full-time, per year)"
+   },
+   {
+    "program_id": 55754,
+    "fee": 17920,
+    "basis": "https://www.brunel.ac.uk/study/courses/sociology-bsc (2027/28 international full-time, per year)"
+   }
+  ],
+  "source_url": "https://www.brunel.ac.uk/study/courses/sociology-bsc",
+  "basis_note": "international full-time undergraduate fee per year from each course page, 2027/28 entry",
+  "unassigned_reason": "",
+  "confidence": "high"
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "id": 169,
+  "year": "2026/27",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [],
+  "source_url": "https://www.istitutomarangoni.com/en/schools/london-school-of-fashion-and-design",
+  "basis_note": "no fee assigned",
+  "unassigned_reason": "Neither BA Fashion Styling & Visual Merchandising nor Master Responsible Fashion appears in the current London course lists (London fashion-styling BA is Fashion Communication & Image; London postgraduate list has no Responsible Fashion master). Not mapped to other courses.",
+  "confidence": "low"
+ }
+]

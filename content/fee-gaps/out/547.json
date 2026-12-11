@@ -1,0 +1,23 @@
+[
+ {
+  "id": 547,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 49789,
+    "fee": 27000,
+    "basis": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/international-relations/ (international, full-time per annum, 2027-28 / September 2027 start, 1 year; London campus)"
+   }
+  ],
+  "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/a-z/",
+  "basis_note": "international full-time tuition per annum from course page, 2027-28",
+  "unassigned_reason": "MSc Economics is not in Loughborough's current master's A-Z (course page 404).",
+  "confidence": "high"
+ }
+]

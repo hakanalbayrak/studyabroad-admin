@@ -1,0 +1,48 @@
+[
+ {
+  "id": 583,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 55896,
+    "fee": 18900,
+    "basis": "https://www.keele.ac.uk/study/undergraduate/undergraduatecourses/adultnursing/ (International: Band 1, 2027/28 academic year, per year)"
+   },
+   {
+    "program_id": 55897,
+    "fee": 18900,
+    "basis": "https://www.keele.ac.uk/study/undergraduate/undergraduatecourses/childrensnursing/ (International: Band 1, 2027/28 academic year, per year)"
+   },
+   {
+    "program_id": 55942,
+    "fee": 18900,
+    "basis": "https://www.keele.ac.uk/study/undergraduate/undergraduatecourses/astrophysicswithintegratedmasters/ (International: Band 1, 2027/28 academic year, per year)"
+   },
+   {
+    "program_id": 55947,
+    "fee": 18900,
+    "basis": "https://www.keele.ac.uk/study/undergraduate/undergraduatecourses/paramedicsciencewithintegratedmasters/ (International: Band 1, 2027/28 academic year, per year)"
+   },
+   {
+    "program_id": 55948,
+    "fee": 26600,
+    "basis": "https://www.keele.ac.uk/study/undergraduate/undergraduatecourses/physiotherapy/ (International: Band 5, 2027/28 academic year, per year)"
+   },
+   {
+    "program_id": 55949,
+    "fee": 18900,
+    "basis": "https://www.keele.ac.uk/study/undergraduate/undergraduatecourses/speech-language-therapy-prereg/ (International: Band 1, 2027/28 academic year, per year)"
+   }
+  ],
+  "source_url": "https://www.keele.ac.uk/study/undergraduate/undergraduatecourses/",
+  "basis_note": "international tuition fee per year (fee band) from each 2027/28 undergraduate course page",
+  "unassigned_reason": "",
+  "confidence": "high"
+ }
+]

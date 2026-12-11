@@ -1,0 +1,273 @@
+[
+ {
+  "id": 586,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 56323,
+    "fee": 19025,
+    "basis": "herts.ac.uk/courses/undergraduate/beng-aerospace-engineering (BEng (Hons) Aerospace Engineering; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56324,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/beng-hons-aerospace-engineering-with-pilot-studies (BEng (Hons) Aerospace Engineering with Pilot Studies; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56325,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/aerospace-engineering-with-space-technology2 (BEng (Hons) Aerospace Engineering with Space Technology; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56326,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/automotive-engineering3 (BEng (Hons) Automotive Engineering; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56327,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/beng-hons-civil-engineering (BEng (Hons) Civil Engineering; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56328,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/beng-hons-electrical-and-electronic-engineering (BEng (Hons) Electrical and Electronic Engineering; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56329,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/mechanical-engineering3 (BEng (Hons) Mechanical Engineering; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56330,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/motorsport-engineering (BEng (Hons) Motorsport Engineering; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56332,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/astrophysics (BSc (Hons) Astrophysics; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56333,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/bsc-hons-audio-engineering (BSc (Hons) Audio Engineering; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56334,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/biomedical-science (BSc (Hons) Biomedical Science; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56335,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/bsc-hons-business-analytics-and-artificial-intelligence (BSc (Hons) Business Analytics and Artificial Intelligence; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56337,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/bsc-hons-business-and-finance (BSc (Hons) Business and Finance; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56336,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/bsc-hons-business-and-fintech (BSc (Hons) Business and FinTech; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56338,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/computer-science (BSc (Hons) Computer Science; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56339,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/bsc-hons-computer-science-artificial-intelligence (BSc (Hons) Computer Science (Artificial Intelligence); international full-time 2027/28)"
+   },
+   {
+    "program_id": 56340,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/bsc-hons-computer-science-cyber-security-and-networks (BSc (Hons) Computer Science (Cyber Security and Networks); international full-time 2027/28)"
+   },
+   {
+    "program_id": 56341,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/computer-science-software-engineering (BSc (Hons) Computer Science (Software Engineering); international full-time 2027/28)"
+   },
+   {
+    "program_id": 56342,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/bsc-hons-data-science (BSc (Hons) Data Science; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56343,
+    "fee": 21475,
+    "basis": "herts.ac.uk/courses/undergraduate/bsc-hons-diagnostic-radiography-and-imaging (BSc (Hons) Diagnostic Radiography and Imaging; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56344,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/bsc-hons-digital-technologies-for-animation-games-and-immersion (BSc (Hons) Digital Technologies for Animation, Games & Immersion; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56345,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/bsc-hons-economics (BSc (Hons) Economics; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56347,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/bsc-hons-economics-and-finance (BSc (Hons) Economics and Finance; international full-time 2027/28); Economics and Economics and Finance pages both show this fee"
+   },
+   {
+    "program_id": 56348,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/bsc-hons-economics-and-finance (BSc (Hons) Economics and Finance; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56349,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/information-technology (BSc (Hons) Information Technology; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56350,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/bsc-hons-live-sound-lighting-and-performance-technology (BSc (Hons) Live Sound, Lighting and Performance Technology; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56351,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/mathematics (BSc (Hons) Mathematics; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56352,
+    "fee": 20030,
+    "basis": "herts.ac.uk/courses/undergraduate/bsc-hons-midwifery-pre-registration (BSc (Hons) Midwifery (Pre-registration); international full-time 2027/28)"
+   },
+   {
+    "program_id": 56353,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/bsc-hons-music-composition-and-sound-for-film-and-games (BSc (Hons) Music Composition and Sound for Film and Games; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56354,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/bsc-hons-music-production-and-promotion (BSc (Hons) Music Production and Promotion; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56355,
+    "fee": 20030,
+    "basis": "herts.ac.uk/courses/undergraduate/adult-nursing (BSc (Hons) Nursing (Adult); international full-time 2027/28)"
+   },
+   {
+    "program_id": 56356,
+    "fee": 20030,
+    "basis": "herts.ac.uk/courses/undergraduate/childrens-nursing (BSc (Hons) Nursing (Child); international full-time 2027/28)"
+   },
+   {
+    "program_id": 56357,
+    "fee": 20030,
+    "basis": "herts.ac.uk/courses/undergraduate/learning-disability-nursing (BSc (Hons) Nursing (Learning Disabilities); international full-time 2027/28)"
+   },
+   {
+    "program_id": 56358,
+    "fee": 20030,
+    "basis": "herts.ac.uk/courses/undergraduate/bsc-hons-nursing-mental-health (BSc (Hons) Nursing (Mental Health); international full-time 2027/28)"
+   },
+   {
+    "program_id": 56359,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/paramedic-science (BSc (Hons) Paramedic Science; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56360,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/pharmaceutical-science (BSc (Hons) Pharmaceutical Science; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56361,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/pharmacology (BSc (Hons) Pharmacology; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56362,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/physics (BSc (Hons) Physics; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56363,
+    "fee": 20030,
+    "basis": "herts.ac.uk/courses/undergraduate/physiotherapy (BSc (Hons) Physiotherapy; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56364,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/psychology (BSc (Hons) Psychology; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56365,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/bsc-hons-songwriting-and-artist-development (BSc (Hons) Songwriting and Artist Development; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56366,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/sport-and-exercise-science (BSc (Hons) Sport and Exercise Science; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56367,
+    "fee": 21475,
+    "basis": "herts.ac.uk/courses/undergraduate/bsc-hons-therapeutic-radiography (BSc (Hons) Therapeutic Radiography; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56368,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/bachelor-of-laws-llb-hons (Bachelor of Laws LLB (Hons); international full-time 2027/28)"
+   },
+   {
+    "program_id": 56369,
+    "fee": 19025,
+    "basis": "herts.ac.uk/courses/postgraduate-masters/ma-animation (MA Animation; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56370,
+    "fee": 19025,
+    "basis": "herts.ac.uk/courses/postgraduate-masters/ma-concept-art (MA Concept Art; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56371,
+    "fee": 19025,
+    "basis": "herts.ac.uk/courses/postgraduate-masters/digital-media-arts2 (MA Digital Media Arts; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56372,
+    "fee": 19025,
+    "basis": "herts.ac.uk/courses/postgraduate-masters/ma-directing (MA Directing; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56374,
+    "fee": 19025,
+    "basis": "herts.ac.uk/courses/postgraduate-masters/ma-games-art-and-design (MA Games Art and Design; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56375,
+    "fee": 19025,
+    "basis": "herts.ac.uk/courses/postgraduate-masters/ma-graphic-design-and-branding (MA Graphic Design and Branding; international full-time 2027/28)"
+   },
+   {
+    "program_id": 56376,
+    "fee": 17970,
+    "basis": "herts.ac.uk/courses/undergraduate/march-architecture-and-urbanism (MArch Architecture and Urbanism; international full-time 2027/28)"
+   }
+  ],
+  "source_url": "https://www.herts.ac.uk/international/scholarships-and-fees/fees",
+  "basis_note": "International full-time tuition fee for the 2027/2028 academic year, per year, read from each course page's fees tab (herts.ac.uk). Standard UG fee GBP 17,970; non-standard fees (e.g. nursing/midwifery/physio 20,030, radiography 21,475, BEng Aerospace 19,025) as shown on the pages. GBP 1,000 full-payment discount not applied.",
+  "unassigned_reason": "BA Architecture: URL now shows the integrated MArch Architecture and Urbanism page, no separate BA fee; 'BSc Economics / BSc Business Economics': no Business Economics page found; MA Film Production: no course under that name (only MA Film Producing); MSc Music and Sound for Film and Games: only an MA under a similar name exists. Not guessed.",
+  "confidence": "high"
+ }
+]

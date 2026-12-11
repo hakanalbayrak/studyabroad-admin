@@ -1,0 +1,17 @@
+[
+ {
+  "id": 58,
+  "year": "2026/27",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [],
+  "source_url": "https://www.wittenborg.eu/wittenborg-tuition-fees.htm",
+  "basis_note": "",
+  "unassigned_reason": "Official pages give only total programme fees (MBA EUR 23,300, MBM/MSc EUR 21,300) and the MBA/MBM pages state a duration of 18-24 months, so per the >12-month rule no annual figure can be derived.",
+  "confidence": "low"
+ }
+]

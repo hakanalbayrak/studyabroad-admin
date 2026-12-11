@@ -1,0 +1,16 @@
+[{"id": 96, "year": "2026/27", "currency": "USD",
+ "level_default": {"bachelor": null, "master": null},
+ "rules": [
+  {"level": "master", "regex": "^M\\.P\\.H\\.|^M\\.H\\.A\\.", "fee": 39072, "basis": "College of Public Health, all CPH programs except listed online ones: out-of-state tuition 39,072 per year full-time (online MPH/MHA have separate rates; international students take the on-campus programme)"}
+ ],
+ "explicit": [
+  {"program_id": 41728, "fee": 42000, "basis": "Antonin Scalia Law School, all programs except JD and the online LLMs: out-of-state 42,000 per year"},
+  {"program_id": 41715, "fee": 33600, "basis": "Costello College of Business, all CCB programs except online MBA: out-of-state 33,600 per year"},
+  {"program_id": 41714, "fee": 33600, "basis": "Costello College of Business, all CCB programs except online accounting degrees: out-of-state 33,600 per year"},
+  {"program_id": 41717, "fee": 37704, "basis": "Carter School for Peace and Conflict Resolution, all programs except online MS Conflict Analysis and Resolution: out-of-state 37,704 per year"},
+  {"program_id": 41718, "fee": 37704, "basis": "College of Engineering and Computing, all CEC programs except online MS Data Analytics Engineering: out-of-state 37,704 per year"}
+ ],
+ "source_url": "https://studentaccounts.gmu.edu/wp-content/uploads/AY26-27_Tuition_and_Fee_Rates_Annual.pdf",
+ "basis_note": "George Mason University 2026-27 annual out-of-state graduate tuition (assumes full-time enrolment), on-campus rate for each college/programme; mandatory student fee (4,056) excluded. Online-only variants carry different rates and are not open to F-1 international students.",
+ "unassigned_reason": "MS Digital Forensics: owning college (Engineering and Computing vs College of Science 'Forensics Programs' 40,104) not confirmed.",
+ "confidence": "medium"}]

@@ -1,0 +1,23 @@
+[{"id": 442, "year": "2026/27", "currency": "USD",
+ "level_default": {"bachelor": null, "master": null},
+ "rules": [
+  {"level": "master", "regex": "^M\\.B\\.A\\.? MBA/", "fee": 27370, "basis": "MBA on campus $1,190/credit x 23 credits (annual load implied by official 2026-27 annual programme cost schedule: $28,221 = 23 x ($1,190 + $37 general fee)); tuition only"},
+  {"level": "master", "regex": "Community & Trauma Counseling", "fee": 52221, "basis": "Community & Trauma Counseling (all concentrations) $1,339/credit x 39 credits (schedule: annual tuition & fees $53,664 = 39 x ($1,339 + $37)); tuition only"},
+  {"level": "master", "regex": "Biotechnology - Advanced MS 1 Year", "fee": 42942, "basis": "Medical Laboratory Sciences & Biotechnology - 1-Year Full-Time Advanced MS, annual tuition (flat) 2026-27"},
+  {"level": "master", "regex": "Biotechnology -One Year", "fee": 45519, "basis": "Medical Laboratory Sciences & Biotechnology - 1-Year MS, annual tuition (flat) 2026-27"},
+  {"level": "master", "regex": "Cytology 2 Year", "fee": 36807, "basis": "Medical Laboratory Sciences & Biotechnology - 2-Year MS, annual tuition (flat) 2026-27"},
+  {"level": "master", "regex": "Fashion Design Technology", "fee": 24191, "basis": "College of Fashion & Textiles $1,423/credit x 17 credits (schedule: annual T&F $24,820 = 17 x $1,460); tuition only"},
+  {"level": "master", "regex": "Textile Design/", "fee": 21345, "basis": "College of Fashion & Textiles $1,423/credit x 15 credits (schedule: Textile Design MS annual T&F $21,900 = 15 x $1,460); tuition only"},
+  {"level": "master", "regex": "User Experience and Interaction Design", "fee": 26326, "basis": "MS UX & Interaction Design $1,423/credit x 18.5 credits (schedule: annual T&F $27,010 = 18.5 x $1,460); tuition only"},
+  {"level": "master", "regex": "Architecture & Design Research", "fee": 25757, "basis": "Official annual programme cost schedule 2026-27: annual tuition & fees (bundled, incl. general fee)"},
+  {"level": "master", "regex": "^M\\.S\\. Sustainable Design East Falls", "fee": 26417, "basis": "Official annual programme cost schedule 2026-27: annual tuition & fees (bundled)"},
+  {"level": "master", "regex": "^MUD Urban Design", "fee": 38424, "basis": "Official annual programme cost schedule 2026-27: Urban Design - Future Cities MUD annual tuition & fees (bundled)"},
+  {"level": "master", "regex": "^M\\.S\\. (Biomedical Sciences|Cell and Developmental Biology|Microbiology and Immunology|Neuroscience|Pharmacology) Center City", "fee": 28220, "basis": "Official annual programme cost schedule 2026-27: College of Life Sciences MS annual tuition & fees (bundled; $1,374/credit plus IT/library fees)"},
+  {"level": "master", "regex": "^M\\.S\\. Clinical Research", "fee": 25398, "basis": "Official annual programme cost schedule 2026-27: Clinical Research MS annual tuition & fees (bundled)"},
+  {"level": "master", "regex": "^M\\.S\\. Pharmaceutical Sciences", "fee": 31195, "basis": "Official annual programme cost schedule 2026-27: Pharmaceutical Sciences MS annual tuition & fees (bundled; $1,275/credit + departmental/IT/library fees)"}
+ ],
+ "explicit": [],
+ "source_url": "https://www.jefferson.edu/content/dam/academic/tuition-financial-aid/fy26/jefferson-annual-program-cost-schedule-2026.pdf",
+ "basis_note": "Thomas Jefferson University 2026-27 (same rate for international students). Annual figures from the official 'Estimated Total Program Costs' schedule (annual tuition & fees, full-time) and the tuition page https://www.jefferson.edu/tuition-and-financial-aid/tuition-information.html; where the annual credit load is exactly derivable from the schedule, tuition only (per-credit rate x credits); otherwise the schedule's bundled annual tuition & fees",
+ "unassigned_reason": "Interior Architecture (two annual figures: with/without advanced standing), and the 1+1 dual degrees Construction Management/Real Estate Development and Sustainable Design/Construction Management (different annual figures per year)",
+ "confidence": "medium"}]

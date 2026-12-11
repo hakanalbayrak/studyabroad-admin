@@ -1,0 +1,23 @@
+[
+ {
+  "id": 551,
+  "year": "2026/27",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 49917,
+    "fee": 9750,
+    "basis": "https://www.omnes-international.com/en/program/msc-expert-in-international-relations-cooperation-heip/ (HEIP MSc Expert in International Relations & Cooperation: annual fee EUR 9,750; page updated 2026-11-12)"
+   }
+  ],
+  "source_url": "https://www.omnes-international.com/en/program/",
+  "basis_note": "Omnes Education official international programme pages (omnes-international.com), annual tuition; excludes EUR 490 international student pack",
+  "unassigned_reason": "INSEEC MSc pages give different annual fees for year 1 and year 2 (e.g. 1st year from EUR 12,440, 2nd year from EUR 13,840; Wine Marketing 12,440/16,090; Supply Chain 10,650/12,550; Intl Financial Analysis 11,140/13,040), so no single annual fee; Sup de Pub MSc Communication & Media Strategy shows 'annual fee' EUR 21,100-21,450 alongside one-year contract EUR 10,800-10,950 (unclear); several names (AI-Driven Marketing, Brand Experience & Event, French Luxury & Global Marketing, Sustainable Tourism, Global Supply Chain, International Management & Business Intelligence) and the generic bachelor names cannot be matched to a specific school programme.",
+  "confidence": "medium"
+ }
+]

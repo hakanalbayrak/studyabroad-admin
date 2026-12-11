@@ -1,0 +1,33 @@
+[
+ {
+  "id": 595,
+  "year": "2026/27",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 57001,
+    "fee": 21800,
+    "basis": "https://www.maastrichtuniversity.nl/education/master/programmes/advanced-master-intellectual-property-law-and-knowledge-management-llm/tuition-fees : IPKM tuition-fees page: full-time tuition fee 2027/28 EUR 21,800 (one-year full-time programme; same for all students)"
+   },
+   {
+    "program_id": 57424,
+    "fee": 21800,
+    "basis": "https://www.maastrichtuniversity.nl/education/master/programmes/advanced-master-intellectual-property-law-and-knowledge-management-msc/tuition-fees : IPKM tuition-fees page: full-time tuition fee 2027/28 EUR 21,800 (one-year full-time programme; same for all students)"
+   },
+   {
+    "program_id": 58178,
+    "fee": 21500,
+    "basis": "UM institutional fee overview 2026-27 PDF: every Arts and Culture master (Arts and Heritage; Contemporary Literature and Arts; Media Studies: Digital Cultures; Modern Political Culture; Cultures of Arts, Science and Technology) is EUR 21,500 full-time"
+   }
+  ],
+  "source_url": "https://www.maastrichtuniversity.nl/file/overzicht-instellingstarieven-bachelors-en-masters-2026-270pdf",
+  "basis_note": "Maastricht University institutional (non-EU/EEA) fee per year 2026-27; IPKM advanced master fee 2027/28 from its programme page",
+  "unassigned_reason": "",
+  "confidence": "high"
+ }
+]

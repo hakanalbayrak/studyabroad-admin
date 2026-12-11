@@ -1,0 +1,638 @@
+[
+ {
+  "id": 427,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 41287,
+    "fee": 20380,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate/communication-pr-advertising"
+   },
+   {
+    "program_id": 41302,
+    "fee": 20390,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate/english"
+   },
+   {
+    "program_id": 41300,
+    "fee": 20390,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate/english-with-creative-writing"
+   },
+   {
+    "program_id": 41301,
+    "fee": 20390,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate/english-with-publishing"
+   },
+   {
+    "program_id": 41307,
+    "fee": 22790,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate/history"
+   },
+   {
+    "program_id": 41306,
+    "fee": 22790,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate/history-and-politics"
+   },
+   {
+    "program_id": 41314,
+    "fee": 23010,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate/journalism"
+   },
+   {
+    "program_id": 41313,
+    "fee": 23010,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate/journalism-politics-and-history"
+   },
+   {
+    "program_id": 41323,
+    "fee": 20380,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate/media-communications"
+   },
+   {
+    "program_id": 41324,
+    "fee": 20380,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate/media-production"
+   },
+   {
+    "program_id": 41275,
+    "fee": 24030,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate/aerospace-engineering"
+   },
+   {
+    "program_id": 41278,
+    "fee": 24030,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate Biomedical and Healthcare Engineering BEng"
+   },
+   {
+    "program_id": 41286,
+    "fee": 24030,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate Civil and Infrastructure Engineering BEng"
+   },
+   {
+    "program_id": 52999,
+    "fee": 24030,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate Electrical and Electronic Engineering BEng"
+   },
+   {
+    "program_id": 41297,
+    "fee": 24030,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate Energy and Sustainability Engineering BEng"
+   },
+   {
+    "program_id": 41322,
+    "fee": 24030,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate Mechanical and Design Engineering BEng"
+   },
+   {
+    "program_id": 49437,
+    "fee": 23440,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate Biomedical Sciences BSc"
+   },
+   {
+    "program_id": 49436,
+    "fee": 23440,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate Clinical Pharmacology BSc"
+   },
+   {
+    "program_id": 49439,
+    "fee": 22790,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate Diagnostic Radiography BSc"
+   },
+   {
+    "program_id": 49440,
+    "fee": 21330,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate Occupational Therapy BSc"
+   },
+   {
+    "program_id": 49441,
+    "fee": 21330,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate Physiotherapy BSc"
+   },
+   {
+    "program_id": 41273,
+    "fee": 28840,
+    "basis": "bayes.citystgeorges.ac.uk/study/undergraduate/courses/accounting-and-finance (International fee Sept 2027, per year)"
+   },
+   {
+    "program_id": 52996,
+    "fee": 28840,
+    "basis": "bayes.citystgeorges.ac.uk/study/undergraduate/courses/accounting-and-finance (page covers 3-year and 4-year with placement routes; international fee per year)"
+   },
+   {
+    "program_id": 41274,
+    "fee": 28840,
+    "basis": "bayes.citystgeorges.ac.uk/study/undergraduate/courses/actuarial-science (International fee Sept 2027, per year)"
+   },
+   {
+    "program_id": 52998,
+    "fee": 28840,
+    "basis": "bayes.citystgeorges.ac.uk/study/undergraduate/courses/actuarial-science (page covers 3-year and 4-year with placement routes; international fee per year)"
+   },
+   {
+    "program_id": 41276,
+    "fee": 23360,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate/artificial-intelligence"
+   },
+   {
+    "program_id": 41277,
+    "fee": 28840,
+    "basis": "bayes.citystgeorges.ac.uk/study/undergraduate/courses/banking-and-international-finance (International fee Sept 2027, per year)"
+   },
+   {
+    "program_id": 52997,
+    "fee": 28840,
+    "basis": "bayes.citystgeorges.ac.uk/study/undergraduate/courses/banking-and-international-finance (page covers 3-year and 4-year with placement routes; international fee per year)"
+   },
+   {
+    "program_id": 53001,
+    "fee": 23440,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate Biomedical Sciences BSc"
+   },
+   {
+    "program_id": 41280,
+    "fee": 28840,
+    "basis": "bayes.citystgeorges.ac.uk/study/undergraduate/courses/business-analytics (International fee Sept 2027, per year)"
+   },
+   {
+    "program_id": 41279,
+    "fee": 28840,
+    "basis": "bayes.citystgeorges.ac.uk/study/undergraduate/courses/business-analytics-with-finance (International fee Sept 2027, per year)"
+   },
+   {
+    "program_id": 41283,
+    "fee": 28840,
+    "basis": "bayes.citystgeorges.ac.uk/study/undergraduate/courses/business-management (International fee Sept 2027, per year)"
+   },
+   {
+    "program_id": 53002,
+    "fee": 28840,
+    "basis": "bayes.citystgeorges.ac.uk/study/undergraduate/courses/business-management (page covers 3-year and 4-year with placement routes; international fee per year)"
+   },
+   {
+    "program_id": 41281,
+    "fee": 28840,
+    "basis": "bayes.citystgeorges.ac.uk/study/undergraduate/courses/business-management-with-social-purpose (International fee Sept 2027, per year)"
+   },
+   {
+    "program_id": 53000,
+    "fee": 28840,
+    "basis": "bayes.citystgeorges.ac.uk/study/undergraduate/courses/business-management-with-social-purpose (page covers 3-year and 4-year with placement routes; international fee per year)"
+   },
+   {
+    "program_id": 41282,
+    "fee": 28840,
+    "basis": "bayes.citystgeorges.ac.uk/study/undergraduate/courses/business-management-digital-innovation-entrepreneurship (International fee Sept 2027, per year)"
+   },
+   {
+    "program_id": 53004,
+    "fee": 28840,
+    "basis": "bayes.citystgeorges.ac.uk/study/undergraduate/courses/business-management-digital-innovation-entrepreneurship (page covers 3-year and 4-year with placement routes; international fee per year)"
+   },
+   {
+    "program_id": 41284,
+    "fee": 28840,
+    "basis": "bayes.citystgeorges.ac.uk/study/undergraduate/courses/business-with-finance (International fee Sept 2027, per year)"
+   },
+   {
+    "program_id": 53003,
+    "fee": 28840,
+    "basis": "bayes.citystgeorges.ac.uk/study/undergraduate/courses/business-with-finance (page covers 3-year and 4-year with placement routes; international fee per year)"
+   },
+   {
+    "program_id": 41285,
+    "fee": 28840,
+    "basis": "bayes.citystgeorges.ac.uk/study/undergraduate/courses/business-with-marketing (International fee Sept 2027, per year)"
+   },
+   {
+    "program_id": 53005,
+    "fee": 28840,
+    "basis": "bayes.citystgeorges.ac.uk/study/undergraduate/courses/business-with-marketing (page covers 3-year and 4-year with placement routes; international fee per year)"
+   },
+   {
+    "program_id": 53006,
+    "fee": 23440,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate Clinical Pharmacology BSc"
+   },
+   {
+    "program_id": 41290,
+    "fee": 23360,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate/computer-science"
+   },
+   {
+    "program_id": 41289,
+    "fee": 23360,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate/computer-science-with-games-technology"
+   },
+   {
+    "program_id": 41292,
+    "fee": 21120,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate Criminology BSc"
+   },
+   {
+    "program_id": 53007,
+    "fee": 21120,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate Criminology and Law BSc"
+   },
+   {
+    "program_id": 41291,
+    "fee": 21120,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate Criminology and Sociology BSc"
+   },
+   {
+    "program_id": 41296,
+    "fee": 24100,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate Economics BSc"
+   },
+   {
+    "program_id": 41295,
+    "fee": 24100,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate/economics-with-accounting"
+   },
+   {
+    "program_id": 41304,
+    "fee": 28840,
+    "basis": "bayes.citystgeorges.ac.uk/study/undergraduate/courses/finance (International fee Sept 2027, per year)"
+   },
+   {
+    "program_id": 53009,
+    "fee": 28840,
+    "basis": "bayes.citystgeorges.ac.uk/study/undergraduate/courses/finance-with-actuarial-science (International fee Sept 2027, per year)"
+   },
+   {
+    "program_id": 53010,
+    "fee": 28840,
+    "basis": "bayes.citystgeorges.ac.uk/study/undergraduate/courses/finance-with-actuarial-science (page covers 3-year and 4-year with placement routes; international fee per year)"
+   },
+   {
+    "program_id": 53011,
+    "fee": 28840,
+    "basis": "bayes.citystgeorges.ac.uk/study/undergraduate/courses/finance (page covers 3-year and 4-year with placement routes; international fee per year)"
+   },
+   {
+    "program_id": 41305,
+    "fee": 24100,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate Financial Economics BSc"
+   },
+   {
+    "program_id": 41308,
+    "fee": 28840,
+    "basis": "bayes.citystgeorges.ac.uk/study/undergraduate/courses/international-business (International fee Sept 2027, per year)"
+   },
+   {
+    "program_id": 41309,
+    "fee": 22790,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate International Political Economy BSc"
+   },
+   {
+    "program_id": 41311,
+    "fee": 22790,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate International Politics BSc"
+   },
+   {
+    "program_id": 41310,
+    "fee": 22790,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate International Politics and Sociology BSc"
+   },
+   {
+    "program_id": 41312,
+    "fee": 28840,
+    "basis": "bayes.citystgeorges.ac.uk/study/undergraduate/courses/investment-and-financial-risk-management (International fee Sept 2027, per year)"
+   },
+   {
+    "program_id": 53013,
+    "fee": 28840,
+    "basis": "bayes.citystgeorges.ac.uk/study/undergraduate/courses/investment-and-financial-risk-management (page covers 3-year and 4-year with placement routes; international fee per year)"
+   },
+   {
+    "program_id": 41320,
+    "fee": 23150,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate/mathematics"
+   },
+   {
+    "program_id": 41316,
+    "fee": 23150,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate/mathematics-and-finance"
+   },
+   {
+    "program_id": 41317,
+    "fee": 23150,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate/mathematics-with-business"
+   },
+   {
+    "program_id": 41318,
+    "fee": 23150,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate/mathematics-with-data-science"
+   },
+   {
+    "program_id": 41319,
+    "fee": 23150,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate/mathematics-with-finance-and-economics"
+   },
+   {
+    "program_id": 41325,
+    "fee": 18930,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate/music-sound-and-technology"
+   },
+   {
+    "program_id": 41326,
+    "fee": 22790,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate Politics BSc"
+   },
+   {
+    "program_id": 41328,
+    "fee": 22570,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate Psychology BSc"
+   },
+   {
+    "program_id": 41327,
+    "fee": 21900,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate Psychology with Criminology BSc"
+   },
+   {
+    "program_id": 41330,
+    "fee": 21120,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate Sociology BSc"
+   },
+   {
+    "program_id": 41329,
+    "fee": 21120,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate Sociology with Psychology BSc"
+   },
+   {
+    "program_id": 41315,
+    "fee": 21170,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate Law LLB"
+   },
+   {
+    "program_id": 53017,
+    "fee": 21170,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate Law and Criminology LLB"
+   },
+   {
+    "program_id": 41288,
+    "fee": 23360,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate/computer-science-with-cyber-security"
+   },
+   {
+    "program_id": 41294,
+    "fee": 23150,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate/data-science"
+   },
+   {
+    "program_id": 41321,
+    "fee": 23150,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/undergraduate/mathematics-msci"
+   },
+   {
+    "program_id": 53019,
+    "fee": 23570,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate Business and Social Responsibility LLM (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53020,
+    "fee": 23570,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate Criminal Law and Social Justice LLM (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53021,
+    "fee": 23570,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate Dispute Resolution LLM (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53022,
+    "fee": 23570,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate Intellectual Property Law LLM (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53023,
+    "fee": 23570,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate International Banking and Corporate Law LLM (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53024,
+    "fee": 23570,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate International Commercial Law LLM (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53026,
+    "fee": 23570,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate Master of Laws LLM (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53027,
+    "fee": 23570,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate Public International Law and Human Rights LLM (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53028,
+    "fee": 23570,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate Technology, AI and Legal Services LLM (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53029,
+    "fee": 27210,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate MA Broadcast Journalism (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53030,
+    "fee": 22080,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate MA Creative Writing and Publishing (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53032,
+    "fee": 25080,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate MA Diplomacy and Foreign Policy (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53033,
+    "fee": 23830,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate MA Fashion Marketing and Strategic Communications (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53034,
+    "fee": 27210,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate MA Global Financial Journalism (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53035,
+    "fee": 25080,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate MA Global Political Economy (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53036,
+    "fee": 27210,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate MA International Journalism (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53037,
+    "fee": 25080,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate MA International Politics (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53038,
+    "fee": 25080,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate MA International Politics and Human Rights (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53039,
+    "fee": 27210,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate MA Investigative Journalism (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53040,
+    "fee": 27210,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate MA Magazine Journalism (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53041,
+    "fee": 23830,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate MA Marketing Communications (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53043,
+    "fee": 23830,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate MA Public Relations and Strategic Communications (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53045,
+    "fee": 24920,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate MA Publishing (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 41331,
+    "fee": 26500,
+    "basis": "bayes.citystgeorges.ac.uk/study/masters/courses/actuarial-science-with-business-analytics (12-month full-time MSc, international fee Sept 2027)"
+   },
+   {
+    "program_id": 53044,
+    "fee": 20350,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate MSc Advanced Mechanical Engineering (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53046,
+    "fee": 26210,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate MSc Behavioural Economics (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53047,
+    "fee": 20350,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate MSc Civil Engineering Structures (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53049,
+    "fee": 21090,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate MSc Criminology and Criminal Justice (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53051,
+    "fee": 25080,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate MSc Data, Policy and Society (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53052,
+    "fee": 32500,
+    "basis": "bayes.citystgeorges.ac.uk/study/masters/courses/digital-marketing-with-ai (12-month full-time MSc, international fee Sept 2027)"
+   },
+   {
+    "program_id": 53053,
+    "fee": 25690,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate MSc Economics and Data Analytics (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53055,
+    "fee": 25690,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate MSc Economics and Public Policy (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 41334,
+    "fee": 32500,
+    "basis": "bayes.citystgeorges.ac.uk/study/masters/courses/energy-trade-and-finance (12-month full-time MSc, international fee Sept 2027)"
+   },
+   {
+    "program_id": 41335,
+    "fee": 31000,
+    "basis": "bayes.citystgeorges.ac.uk/study/masters/courses/entrepreneurship (12-month full-time MSc, international fee Sept 2027)"
+   },
+   {
+    "program_id": 41338,
+    "fee": 35750,
+    "basis": "bayes.citystgeorges.ac.uk/study/masters/courses/finance (12-month full-time MSc, international fee Sept 2027)"
+   },
+   {
+    "program_id": 41336,
+    "fee": 35750,
+    "basis": "bayes.citystgeorges.ac.uk/study/masters/courses/finance-corporate-finance (12-month full-time MSc, international fee Sept 2027)"
+   },
+   {
+    "program_id": 41339,
+    "fee": 26500,
+    "basis": "bayes.citystgeorges.ac.uk/study/masters/courses/financial-technology-and-innovation (12-month full-time MSc, international fee Sept 2027)"
+   },
+   {
+    "program_id": 53056,
+    "fee": 20350,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate MSc Financial Technology and Systems (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53057,
+    "fee": 16580,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate MSc Food Policy (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 53060,
+    "fee": 20350,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate MSc Human-Computer Interaction Design (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 41342,
+    "fee": 31000,
+    "basis": "bayes.citystgeorges.ac.uk/study/masters/courses/international-accounting-and-finance (12-month full-time MSc, international fee Sept 2027)"
+   },
+   {
+    "program_id": 53061,
+    "fee": 25690,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate MSc International Business Economics and Strategy (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 41344,
+    "fee": 32500,
+    "basis": "bayes.citystgeorges.ac.uk/study/masters/courses/marketing-strategy-and-consumer-insights (12-month full-time MSc, international fee Sept 2027)"
+   },
+   {
+    "program_id": 53063,
+    "fee": 26220,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate MSc Policy and Global Affairs (full-time per year 2027/28)"
+   },
+   {
+    "program_id": 41345,
+    "fee": 31000,
+    "basis": "bayes.citystgeorges.ac.uk/study/masters/courses/quantitative-finance (12-month full-time MSc, international fee Sept 2027)"
+   },
+   {
+    "program_id": 41347,
+    "fee": 28000,
+    "basis": "bayes.citystgeorges.ac.uk/study/masters/courses/real-estate (12-month full-time MSc, international fee Sept 2027)"
+   },
+   {
+    "program_id": 41346,
+    "fee": 28000,
+    "basis": "bayes.citystgeorges.ac.uk/study/masters/courses/real-estate-investment (12-month full-time MSc, international fee Sept 2027)"
+   },
+   {
+    "program_id": 53065,
+    "fee": 20350,
+    "basis": "citystgeorges.ac.uk/prospective-students/courses/postgraduate MSc Software Engineering with Cloud Computing (full-time per year 2027/28)"
+   }
+  ],
+  "source_url": "https://www.citystgeorges.ac.uk/prospective-students/courses/undergraduate",
+  "basis_note": "International tuition fee per year for 2027/28 entry (Sept 2027), full-time, read from each course page on citystgeorges.ac.uk and bayes.citystgeorges.ac.uk (Bayes Business School). Masters are 12-month full-time fees.",
+  "unassigned_reason": "Not assigned: BEng Engineering Systems; BEng Engineering with Business; BSc (Hons) Radiotherapy & Oncology; BSc Data Analytics and Actuarial Science; BSc Data Analytics and Actuarial Science with professional placement; BSc Finance and Actuarial Science; BSc International Business with Term Abroad and Professional Placement; BSc Mathematics and Finance with placement; BSc Mathematics with Data Science with placement; BSc Mathematics with Finance and Economics with placement; BSc Mathematics with placement; MSc Computer Games Technology with VR. Reasons: no course page under that name (renamed/discontinued, e.g. Engineering Systems, Engineering with Business, Data Analytics and Actuarial Science, Finance and Actuarial Science, Computer Games Technology with VR, Radiotherapy & Oncology), or the School of Science & Technology maths pages do not state a fee for the placement route, or International Business 'with Term Abroad' route not stated.",
+  "confidence": "high"
+ }
+]

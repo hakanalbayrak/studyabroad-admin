@@ -1,0 +1,10 @@
+[{"id": 146, "year": "2026/27", "currency": "USD",
+ "level_default": {"bachelor": 22888, "master": null},
+ "rules": [
+  {"level": "master", "regex": "^MS ", "fee": 20712, "basis": "FAU 2026-27 estimated nine-month budget, full-time Non-Florida-Resident graduate student: tuition and fees 20,712 (average full-time fall+spring enrolment x 1,125.06 per credit hour)"}
+ ],
+ "explicit": [],
+ "source_url": "https://www.fau.edu/financial-aid/cost-of-attendance/",
+ "basis_note": "FAU official 2026-27 nine-month cost-of-attendance tuition and fees for full-time Non-Florida-Resident students (fall+spring): undergraduate 22,888 (799.72 per credit hour), graduate 20,712 (1,125.06 per credit hour); calculated by FAU from average full-time fall and spring enrolment.",
+ "unassigned_reason": "MBA left out: FAU College of Business runs several MBA formats, some with market-rate programme pricing, and the listed MBA's format/rate is not stated.",
+ "confidence": "medium"}]

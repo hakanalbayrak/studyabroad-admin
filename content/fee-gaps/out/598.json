@@ -1,0 +1,33 @@
+[
+ {
+  "id": 598,
+  "year": "2026/27",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 57220,
+    "fee": 12045,
+    "basis": "https://www.ucr.nl/admissions/tuition-fees/ : UCR 2026-2027 tuition EUR 12,045 for students with a non-European nationality"
+   },
+   {
+    "program_id": 58585,
+    "fee": 25306,
+    "basis": "UU tuition-fees-per-programme 2026-2027 PDF, non-EU column: Sustainable Development EUR 25,306 (2027-28: 26,100); Earth System Governance is a track of MSc Sustainable Development (uu.nl/en/masters/sustainable-development)"
+   },
+   {
+    "program_id": 58587,
+    "fee": 21342,
+    "basis": "UU tuition-fees-per-programme 2026-2027 PDF, non-EU column: 'M&S for the Behavioural, Biomedical and Social Sciences' EUR 21,342 (2027-28: 22,000)"
+   }
+  ],
+  "source_url": "https://www.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+  "basis_note": "Utrecht University institutional fee 2026-2027 for non-EU students, per year; UCR fee from ucr.nl",
+  "unassigned_reason": "MSc Environmental Sciences, MSc Global Challenges for Sustainability and MSc International Economics and Business are not programmes in the 2026-27 UU fee PDF (no matching name).",
+  "confidence": "medium"
+ }
+]

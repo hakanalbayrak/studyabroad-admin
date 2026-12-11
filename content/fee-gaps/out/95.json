@@ -1,0 +1,11 @@
+[{"id": 95, "year": "2026/27", "currency": "USD",
+ "level_default": {"bachelor": null, "master": 16588},
+ "rules": [
+  {"level": "bachelor", "regex": "^B\\.S\\.? (Accountancy|Accounting) |^B\\.S\\. Business Administration|^B\\.S\\. Business Information Systems|Business Education|^B\\.S\\. Finance$|Insurance|^B\\.A\\. International Business$|^B\\.S\\. Management - |^B\\.S\\. Marketing - |^B\\.S\\.? (Electrical |Mechanical )?Engineering$|Computer Science|^B\\.S\\. Cybersecurity$", "fee": 29138, "basis": "Differential programmes (College of Business, College of Engineering, Computer Science, Cybersecurity, Nursing): official 2026-27 COA non-resident tuition $29,138 (15 credit hours fall + spring = 30 x $971.29), tuition only excl. fees $4,146"},
+  {"level": "bachelor", "regex": "^(?!.*(Big Data|Computer Networking|Computer Systems Technology|Information Systems - Artificial|Interdisciplinary Studies - Business Analytics|M\\.P\\.A\\.)).*", "fee": 25338, "basis": "General undergraduate: official 2026-27 COA non-resident tuition $25,338 (15 credit hours fall + spring = 30 x $844.60), tuition only excl. fees $4,146"}
+ ],
+ "explicit": [],
+ "source_url": "https://financialaid.illinoisstate.edu/paying/2026-2027-undergraduate/index.php",
+ "basis_note": "Non-resident (international) tuition per year 2026-27 from official Cost of Attendance tables (UG based on 15 hrs/semester; graduate https://financialaid.illinoisstate.edu/paying/2026-2027-graduate/index.php based on 9 hrs/semester = 18 x $921.61 = $16,588); mandatory fees excluded",
+ "unassigned_reason": "Programmes whose differential status is unclear (Big Data/Computational Intelligence, Computer Networking, Computer Systems Technology, Information Systems - AI, Interdisciplinary Studies - Business Analytics) and the integrated BS/MPA Accountancy left blank",
+ "confidence": "medium"}]

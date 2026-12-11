@@ -1,0 +1,17 @@
+[
+ {
+  "id": 359,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [],
+  "source_url": "https://www.mmu.ac.uk/study/international/before-you-apply/fees-and-funding/tuition-fees",
+  "basis_note": "no fee assigned",
+  "unassigned_reason": "Second pass: mmu.ac.uk course pages (/study/undergraduate/course/..., /study/postgraduate/course/...) returned Cloudflare 504 / timed out repeatedly from the user's Chrome (home page loads, course pages and sitemap do not respond within 15-45 s), so the 8 remaining programmes (BA Joint Honours History & International Relations, History & Politics, Politics & Philosophy; BSc Environmental Science, Fashion Business and Management, Fashion Buying and Merchandising, Fashion Marketing; MA Education Leadership) could not be read. No fee guessed; no bypass attempted.",
+  "confidence": "low"
+ }
+]

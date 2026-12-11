@@ -1,0 +1,28 @@
+[
+ {
+  "id": 589,
+  "year": "2026/27",
+  "currency": "CAD",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 56738,
+    "fee": 61022.01,
+    "basis": "Fall 2026 and Winter 2027 Graduate FT International fee schedules: MDA tuition CAD 20,340.67 per term x 3 terms (program length 3 terms full-time per https://grad.uwo.ca/admissions/program.cfm?p=272); tuition only, excl. ancillary fees"
+   },
+   {
+    "program_id": 56739,
+    "fee": 47151.99,
+    "basis": "Fall 2026 and Winter 2027 Graduate FT International fee schedules: MEng (all engineering departments, program-specific) tuition CAD 15,717.33 per term x 3 terms (program length 3 terms full-time per grad.uwo.ca MEng program pages); tuition only"
+   }
+  ],
+  "source_url": "https://www.registrar.uwo.ca/student_finances/fees_refunds/Fall-2026-Graduate-Fee-Schedules---FT-International.pdf",
+  "basis_note": "international full-time graduate tuition per term (Fall 2026/Winter 2027) x 3 terms = the 12-month full-time programme; ancillary fees excluded",
+  "unassigned_reason": "",
+  "confidence": "high"
+ }
+]
