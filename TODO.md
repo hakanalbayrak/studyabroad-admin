@@ -14,7 +14,7 @@ Updated 2026-12-04 (evening). Work order follows **Roadmap v2** at the top of RO
 - [ ] **Pathway category merge**: decide when to merge Pathway / Foundation / Preparation / Pre-Master into one "Hazırlık / Pathway" filter (after manual checks).
 - [ ] **Real affiliate links**: when IELTS / TOEFL / Duolingo / PTE / Cambridge accounts exist, paste links into admin > Affiliate Links (no deploy).
 - [ ] **Blog**: commission posts; Claude writes them as Markdown in `content/blog/`.
-- [ ] **Fee Gaps by hand**: admin > Fee Gaps lists 143 institutions / 6,838 programmes without a tuition fee, with official fee-page links ("Enter fees" per programme). Overview: `docs/fee-gaps.md`.
+- [ ] **Fee Gaps by hand**: 82 institutions / 637 programmes left (14 Dec 2026), mostly renamed or discontinued courses; see content/fee-gaps/out/SUMMARY.md.
 - [ ] **Mac mini session** (optional): run the browser session from `docs/mac-mini-agent.md` for the pages cloud fetchers cannot open (needs a fresh agent token from Claude; all earlier tokens are revoked).
 - [ ] **/modern-web-guidance** website analysis: run in a new session (the skill is not available in this one).
 
