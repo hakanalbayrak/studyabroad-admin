@@ -8,6 +8,14 @@ const db = require('./db');
 
 const app = express();
 app.use(cors());
+// Baseline security headers (no CSP yet: pages use inline scripts, Cesium and Google Maps)
+app.use((req, res, next) => {
+  res.setHeader('X-Content-Type-Options', 'nosniff');
+  res.setHeader('X-Frame-Options', 'SAMEORIGIN');
+  res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+  res.setHeader('Strict-Transport-Security', 'max-age=31536000');
+  next();
+});
 app.use(express.json({ limit: '5mb' }));
 const { chromeMiddleware, injectChrome } = require('./utils/chrome');
 const blog = require('./utils/blog');
@@ -389,8 +397,8 @@ app.get('/api/health', (req, res) => {
   res.json({ status: 'ok', timestamp: new Date().toISOString() });
 });
 
-// Database connection test (public) — open in a browser to diagnose DB problems
-app.get('/api/db-check', async (req, res) => {
+// Database connection test (admin only: the response exposes DB user, name and socket path)
+app.get('/api/db-check', requireRole('admin'), async (req, res) => {
   const mode = process.env.DB_SOCKET ? 'socket' : 'tcp';
   const config = {
     mode,
