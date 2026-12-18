@@ -1033,7 +1033,8 @@ app.get('/api/public/programs/search', async (req, res) => {
     if (eng.length) {
       where.push('COALESCE(p.english_req_type, "None") IN (' + eng.map(() => '?').join(',') + ')'); vals.push(...eng);
     }
-    const B = { free: '(p.tuition_fee IS NULL OR p.tuition_fee = 0)', lt5: 'p.tuition_fee >= 0 AND p.tuition_fee < 5000',
+    // "free" = fee explicitly 0. NULL means the fee is unknown, so it must not count as free.
+    const B = { free: 'p.tuition_fee = 0', lt5: 'p.tuition_fee >= 0 AND p.tuition_fee < 5000',
       '5-10': 'p.tuition_fee >= 5000 AND p.tuition_fee < 10000', '10-15': 'p.tuition_fee >= 10000 AND p.tuition_fee < 15000', gt15: 'p.tuition_fee >= 15000' };
     if (B[req.query.budget]) where.push('(' + B[req.query.budget] + ')');
 
