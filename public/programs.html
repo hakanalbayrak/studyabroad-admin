@@ -242,7 +242,6 @@
       <div class="fgroup"><span class="lbl" data-i18n="p.country.lbl">Ülke</span><div class="chip-row" id="countryChips"></div><button class="more-btn" id="countryMore" type="button" onclick="toggleMore('countryChips','countryMore')" hidden></button></div>
       <div class="fgroup"><span class="lbl" data-i18n="p.fee.lbl">Yıllık Ücret</span>
         <div class="chip-row" id="budgetChips">
-          <div class="fchip" role="button" tabindex="0" data-budget="free" data-i18n="p.free">Ücretsiz</div>
           <div class="fchip" role="button" tabindex="0" data-budget="lt5">&lt;5k</div>
           <div class="fchip" role="button" tabindex="0" data-budget="5-10">5k–10k</div>
           <div class="fchip" role="button" tabindex="0" data-budget="10-15">10k–15k</div>
@@ -380,7 +379,7 @@ function normalizeType(t) {
 const PER_PAGE = 24;
 const state = { q: '', types: new Set(), categories: new Set(), fields: new Set(), faculties: new Set(), countries: new Set(),
   budget: null, scholarship: false, engTypes: new Set(), sort: 'default', page: 1 };
-const BUDGET_LABEL = { free: 'Ücretsiz', lt5: '<5k', '5-10': '5k–10k', '10-15': '10k–15k', gt15: '15k+' };
+const BUDGET_LABEL = { lt5: '<5k', '5-10': '5k–10k', '10-15': '10k–15k', gt15: '15k+' };
 let bucketRaw = {};            // normalized bucket -> raw program_type names
 let allPrograms = [];          // rows currently held in memory (one page, or the eligibility set)
 let totalCount = 0;
