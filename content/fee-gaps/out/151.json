@@ -1,0 +1,17 @@
+[
+ {
+  "id": 151,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [],
+  "source_url": "https://www.surrey.ac.uk/undergraduate/microbiology",
+  "basis_note": "no fee assigned",
+  "unassigned_reason": "BSc Microbiology course page (2027 entry) states the programme has been withdrawn and is no longer available for entry; no fee published.",
+  "confidence": "low"
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "id": 543,
+  "year": "2026/27",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [],
+  "source_url": "https://www.iesa.edu/paris/financing",
+  "basis_note": "",
+  "unassigned_reason": "No tuition amounts published on iesa.edu programme pages (Bachelor Arts Management, MBA/MSc programmes, MAGMa) or the financing page; fees by request only.",
+  "confidence": "low"
+ }
+]

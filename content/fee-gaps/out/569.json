@@ -1,0 +1,36 @@
+[
+ {
+  "id": 569,
+  "year": "2026/27",
+  "currency": "USD",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [
+   {
+    "level": "master",
+    "regex": "Drug Regulatory|Pharmaceutics|Pharmacology",
+    "fee": 29934,
+    "basis": "Pharmacy graduate tuition $1,663/credit x 18 (full-time 9 credits/semester x 2)"
+   },
+   {
+    "level": "master",
+    "regex": "Speech[- ]Language Pathology",
+    "fee": 26316,
+    "basis": "RDN / Speech-Language Pathology / PA graduate tuition $1,462/credit x 18 (full-time 9 credits/semester x 2)"
+   },
+   {
+    "level": "master",
+    "regex": ".*",
+    "fee": 25830,
+    "basis": "Graduate tuition $1,435/credit x 18 (full-time 9 credits/semester x 2)"
+   }
+  ],
+  "explicit": [],
+  "source_url": "https://liu.edu/registration-and-financial-aid/tuition-fees",
+  "basis_note": "LIU 2026-27 master's tuition per credit (university-wide, same for international students) x 18 credits: official LIU financial aid FAQ (https://liu.edu/registration-and-financial-aid/financial-aid/financial-aid-faq) defines graduate full-time as nine credits or more per semester (fall + spring); university fee excluded",
+  "unassigned_reason": "",
+  "confidence": "medium"
+ }
+]

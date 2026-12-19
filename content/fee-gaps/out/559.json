@@ -1,0 +1,36 @@
+[
+ {
+  "id": 559,
+  "year": "2026/27",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [
+   {
+    "level": "bachelor",
+    "regex": "criminology|sociology",
+    "fee": 25400,
+    "basis": "Overseas 2026/27 Band 1: primarily library-based Humanities & Social Sciences courses (Department of Social & Policy Sciences; not listed as an exception)"
+   },
+   {
+    "level": "bachelor",
+    "regex": "\\bMPharm\\b|pharmacy",
+    "fee": 32000,
+    "basis": "Overseas 2026/27 Band 3: all Science, Engineering, Health courses (pre-registration Year 5 also GBP 32,000)"
+   },
+   {
+    "level": "master",
+    "regex": "^MSc International Development$",
+    "fee": 28900,
+    "basis": "https://www.bath.ac.uk/corporate-information/faculty-of-humanities-social-sciences-taught-postgraduate-tuition-fees-2027-28/ MSc International Development full-time overseas, 1 year"
+   }
+  ],
+  "explicit": [],
+  "source_url": "https://www.bath.ac.uk/corporate-information/tuition-fees-for-undergraduate-students-who-started-in-2026/",
+  "basis_note": "overseas tuition per year: UG band fees for 2026 starters (2027 UG fees not yet published on course pages); MSc fee from the 2027-28 HSS taught postgraduate fees page",
+  "unassigned_reason": "",
+  "confidence": "high"
+ }
+]

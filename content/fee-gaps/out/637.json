@@ -1,0 +1,17 @@
+[
+ {
+  "id": 637,
+  "year": "2026/27",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [],
+  "source_url": "https://www.un-ihe.org/education/master-programmes/msc-programme-water-and-sustainable-development/tuition-and-scholarships",
+  "basis_note": "",
+  "unassigned_reason": "Joint/double-degree and Erasmus Mundus programmes (Flood Risk, GroundWatCh, COASTHazar, IMETE, Limnology, Hydropower, Water Science Engineering) have fees only on consortium/partner websites; IHE's own MSc in Water and Sustainable Development fee (EUR 21,210) is a total for an 18-month programme with no annual figure, so tracks such as Water and Health / Water Resources and Ecosystem Health are not converted.",
+  "confidence": "low"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "id": 596,
+  "year": "2026/27",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 58251,
+    "fee": 14449,
+    "basis": "https://www.rotterdamuas.com/programmes/master/master-in-consultancy-and-entrepreneurship-fulltime/programme-costs/ : institutional fee 2026-2027 EUR 14,449 (non-EEA), one-year full-time master"
+   }
+  ],
+  "source_url": "https://www.rotterdamuas.com/programmes/master/master-in-consultancy-and-entrepreneurship-fulltime/programme-costs/",
+  "basis_note": "Rotterdam UAS institutional tuition fee 2026-2027 (non-EEA), per year",
+  "unassigned_reason": "",
+  "confidence": "high"
+ }
+]

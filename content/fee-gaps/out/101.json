@@ -1,0 +1,858 @@
+[
+ {
+  "id": 101,
+  "year": "2026/27",
+  "currency": "USD",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 52756,
+    "fee": 42609,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); W. P. Carey School of Business, college fee 5; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52765,
+    "fee": 42609,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); W. P. Carey School of Business, college fee 5; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52819,
+    "fee": 42609,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); W. P. Carey School of Business, college fee 5; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52836,
+    "fee": 42609,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); W. P. Carey School of Business, college fee 5; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52843,
+    "fee": 42609,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); W. P. Carey School of Business, college fee 5; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52866,
+    "fee": 42609,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); W. P. Carey School of Business, college fee 5; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52755,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52768,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52769,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52771,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52775,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52778,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52779,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52780,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52783,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52781,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52782,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52785,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52799,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52801,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52802,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52803,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52804,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52806,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52805,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52807,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52808,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52809,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52810,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52813,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52811,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52812,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52839,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52844,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Herberger Institute for Design and the Arts, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52762,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Cronkite School of Journalism, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52777,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Cronkite School of Journalism, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52776,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Cronkite School of Journalism, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52794,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Cronkite School of Journalism, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52795,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Cronkite School of Journalism, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52797,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Cronkite School of Journalism, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52830,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Cronkite School of Journalism, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52763,
+    "fee": 40829,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); The College of Liberal Arts and Sciences, humanities and social sciences, college fee 2; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52770,
+    "fee": 40829,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); The College of Liberal Arts and Sciences, humanities and social sciences, college fee 2; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52772,
+    "fee": 40829,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); The College of Liberal Arts and Sciences, humanities and social sciences, college fee 2; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52774,
+    "fee": 40829,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); The College of Liberal Arts and Sciences, humanities and social sciences, college fee 2; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52786,
+    "fee": 40829,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); The College of Liberal Arts and Sciences, humanities and social sciences, college fee 2; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52787,
+    "fee": 40829,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); The College of Liberal Arts and Sciences, humanities and social sciences, college fee 2; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52788,
+    "fee": 40829,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); The College of Liberal Arts and Sciences, humanities and social sciences, college fee 2; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52842,
+    "fee": 40829,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); The College of Liberal Arts and Sciences, humanities and social sciences, college fee 2; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52852,
+    "fee": 40829,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); The College of Liberal Arts and Sciences, humanities and social sciences, college fee 2; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52764,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); The College of Liberal Arts and Sciences, sciences, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52790,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); The College of Liberal Arts and Sciences, sciences, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52831,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); The College of Liberal Arts and Sciences, sciences, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52832,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); The College of Liberal Arts and Sciences, sciences, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52851,
+    "fee": 42479,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); The College of Liberal Arts and Sciences, sciences, college fee 4; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52789,
+    "fee": 36513,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); New College (West Valley), humanities and social sciences, college fee 1; first-year rate from the New College freshman/sophomore schedule (juniors/seniors pay 40,419); college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52793,
+    "fee": 36513,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); New College (West Valley), humanities and social sciences, college fee 1; first-year rate from the New College freshman/sophomore schedule (juniors/seniors pay 40,419); college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52796,
+    "fee": 36513,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); New College (West Valley), humanities and social sciences, college fee 1; first-year rate from the New College freshman/sophomore schedule (juniors/seniors pay 40,419); college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52815,
+    "fee": 36513,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); New College (West Valley), humanities and social sciences, college fee 1; first-year rate from the New College freshman/sophomore schedule (juniors/seniors pay 40,419); college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52856,
+    "fee": 36513,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); New College (West Valley), humanities and social sciences, college fee 1; first-year rate from the New College freshman/sophomore schedule (juniors/seniors pay 40,419); college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52760,
+    "fee": 36923,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); New College (West Valley), sciences, college fee 2; first-year rate from the New College freshman/sophomore schedule (juniors/seniors pay 40,829); college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52766,
+    "fee": 36923,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); New College (West Valley), sciences, college fee 2; first-year rate from the New College freshman/sophomore schedule (juniors/seniors pay 40,829); college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52820,
+    "fee": 36923,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); New College (West Valley), sciences, college fee 2; first-year rate from the New College freshman/sophomore schedule (juniors/seniors pay 40,829); college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52837,
+    "fee": 36923,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); New College (West Valley), sciences, college fee 2; first-year rate from the New College freshman/sophomore schedule (juniors/seniors pay 40,829); college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52849,
+    "fee": 36923,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); New College (West Valley), sciences, college fee 2; first-year rate from the New College freshman/sophomore schedule (juniors/seniors pay 40,829); college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52850,
+    "fee": 36923,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); New College (West Valley), sciences, college fee 2; first-year rate from the New College freshman/sophomore schedule (juniors/seniors pay 40,829); college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52798,
+    "fee": 40419,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Mary Lou Fulton Teachers College, college fee 1; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52800,
+    "fee": 40419,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Mary Lou Fulton Teachers College, college fee 1; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52823,
+    "fee": 42609,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Ira A. Fulton Schools of Engineering (Tempe), college fee 5; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52840,
+    "fee": 38703,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Ira A. Fulton Schools of Engineering at Polytechnic campus, college fee 5; first-year rate from the Polytechnic freshman/sophomore schedule (juniors/seniors pay 42,609); college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52841,
+    "fee": 38703,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Ira A. Fulton Schools of Engineering at Polytechnic campus, college fee 5; first-year rate from the Polytechnic freshman/sophomore schedule (juniors/seniors pay 42,609); college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52868,
+    "fee": 38703,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Ira A. Fulton Schools of Engineering at Polytechnic campus, college fee 5; first-year rate from the Polytechnic freshman/sophomore schedule (juniors/seniors pay 42,609); college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52817,
+    "fee": 41909,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); College of Health Solutions, college fee 3; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52821,
+    "fee": 41909,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); College of Health Solutions, college fee 3; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52828,
+    "fee": 41909,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); College of Health Solutions, college fee 3; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52845,
+    "fee": 41909,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); College of Health Solutions, college fee 3; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52869,
+    "fee": 41909,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); College of Health Solutions, college fee 3; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52858,
+    "fee": 41909,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); School of Technology for Public Health, college fee 3; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52827,
+    "fee": 40829,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Watts College of Public Service and Community Solutions, college fee 2; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52833,
+    "fee": 40829,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Watts College of Public Service and Community Solutions, college fee 2; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52848,
+    "fee": 40829,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Watts College of Public Service and Community Solutions, college fee 2; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52859,
+    "fee": 40829,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Watts College of Public Service and Community Solutions, college fee 2; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52861,
+    "fee": 40829,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Watts College of Public Service and Community Solutions, college fee 2; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52860,
+    "fee": 40829,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Watts College of Public Service and Community Solutions, college fee 2; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52862,
+    "fee": 40829,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Watts College of Public Service and Community Solutions, college fee 2; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52863,
+    "fee": 40829,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Watts College of Public Service and Community Solutions, college fee 2; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52864,
+    "fee": 40829,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Watts College of Public Service and Community Solutions, college fee 2; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52865,
+    "fee": 40829,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Watts College of Public Service and Community Solutions, college fee 2; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52867,
+    "fee": 40829,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Watts College of Public Service and Community Solutions, college fee 2; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52822,
+    "fee": 40829,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Rob Walton College of Global Futures, college fee 2; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52846,
+    "fee": 40829,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Rob Walton College of Global Futures, college fee 2; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52847,
+    "fee": 40829,
+    "basis": "ASU tuition estimator 2026-27, International, first-year (Fall 2026 admit), 12+ credit hours flat rate, fall+spring: tuition + surcharge + college fee + student-initiated + advanced technology fees (health insurance and international student fee excluded); Rob Walton College of Global Futures, college fee 2; college from degrees.apps.asu.edu"
+   },
+   {
+    "program_id": 52876,
+    "fee": 44132,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); general graduate international tuition and fees, no programme fee"
+   },
+   {
+    "program_id": 52877,
+    "fee": 44132,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); general graduate international tuition and fees, no programme fee"
+   },
+   {
+    "program_id": 52879,
+    "fee": 44132,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); general graduate international tuition and fees, no programme fee"
+   },
+   {
+    "program_id": 52881,
+    "fee": 44132,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); general graduate international tuition and fees, no programme fee"
+   },
+   {
+    "program_id": 52882,
+    "fee": 44132,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); general graduate international tuition and fees, no programme fee"
+   },
+   {
+    "program_id": 52929,
+    "fee": 44132,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); general graduate international tuition and fees, no programme fee"
+   },
+   {
+    "program_id": 52928,
+    "fee": 44132,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); general graduate international tuition and fees, no programme fee"
+   },
+   {
+    "program_id": 52933,
+    "fee": 44132,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); general graduate international tuition and fees, no programme fee"
+   },
+   {
+    "program_id": 52934,
+    "fee": 44132,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); general graduate international tuition and fees, no programme fee"
+   },
+   {
+    "program_id": 52950,
+    "fee": 44132,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); general graduate international tuition and fees, no programme fee"
+   },
+   {
+    "program_id": 52878,
+    "fee": 46132,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Cronkite School graduate programme fee"
+   },
+   {
+    "program_id": 52883,
+    "fee": 46132,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Cronkite School graduate programme fee"
+   },
+   {
+    "program_id": 52884,
+    "fee": 46132,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Cronkite School graduate programme fee"
+   },
+   {
+    "program_id": 52885,
+    "fee": 46132,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Cronkite School graduate programme fee"
+   },
+   {
+    "program_id": 52886,
+    "fee": 46132,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Cronkite School graduate programme fee"
+   },
+   {
+    "program_id": 52949,
+    "fee": 46132,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Cronkite School graduate programme fee"
+   },
+   {
+    "program_id": 52880,
+    "fee": 44932,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Herberger 'Arts, Graduates' programme fee"
+   },
+   {
+    "program_id": 52893,
+    "fee": 44932,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Herberger 'Arts, Graduates' programme fee"
+   },
+   {
+    "program_id": 52894,
+    "fee": 44932,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Herberger 'Arts, Graduates' programme fee"
+   },
+   {
+    "program_id": 52895,
+    "fee": 44932,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Herberger 'Arts, Graduates' programme fee"
+   },
+   {
+    "program_id": 52896,
+    "fee": 44932,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Herberger 'Arts, Graduates' programme fee"
+   },
+   {
+    "program_id": 52897,
+    "fee": 44932,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Herberger 'Arts, Graduates' programme fee"
+   },
+   {
+    "program_id": 52959,
+    "fee": 48252,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Design (Space Architecture and Extreme Environments) MSD programme fee"
+   },
+   {
+    "program_id": 52887,
+    "fee": 62404,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); MBA Evening (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52888,
+    "fee": 52052,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Counseling (School Counseling) MC programme fee"
+   },
+   {
+    "program_id": 52900,
+    "fee": 46892,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Master of Public Administration programme fee"
+   },
+   {
+    "program_id": 52899,
+    "fee": 46892,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Master of Public Administration programme fee"
+   },
+   {
+    "program_id": 52901,
+    "fee": 46892,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Master of Public Administration programme fee"
+   },
+   {
+    "program_id": 52902,
+    "fee": 46892,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Master of Public Administration programme fee"
+   },
+   {
+    "program_id": 52903,
+    "fee": 46892,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Master of Public Administration programme fee"
+   },
+   {
+    "program_id": 52906,
+    "fee": 46892,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Master of Public Policy programme fee"
+   },
+   {
+    "program_id": 52907,
+    "fee": 46892,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Master of Public Policy programme fee"
+   },
+   {
+    "program_id": 52909,
+    "fee": 46892,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Master of Public Policy programme fee"
+   },
+   {
+    "program_id": 52908,
+    "fee": 46892,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Master of Public Policy programme fee"
+   },
+   {
+    "program_id": 52904,
+    "fee": 49632,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Public Health Technology MPH programme fee"
+   },
+   {
+    "program_id": 52954,
+    "fee": 50780,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); MS Public Health Technology programme fee"
+   },
+   {
+    "program_id": 52905,
+    "fee": 47972,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Master of Project Management programme fee"
+   },
+   {
+    "program_id": 52910,
+    "fee": 62852,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Master of Real Estate Development programme fee"
+   },
+   {
+    "program_id": 52912,
+    "fee": 45192,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Fulton Schools of Engineering graduate degree programmes (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52911,
+    "fee": 45192,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Fulton Schools of Engineering graduate degree programmes (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52915,
+    "fee": 45192,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Fulton Schools of Engineering graduate degree programmes (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52914,
+    "fee": 45192,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Fulton Schools of Engineering graduate degree programmes (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52913,
+    "fee": 45192,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Fulton Schools of Engineering graduate degree programmes (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52916,
+    "fee": 45192,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Fulton Schools of Engineering graduate degree programmes (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52917,
+    "fee": 45192,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Fulton Schools of Engineering graduate degree programmes (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52918,
+    "fee": 45192,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Fulton Schools of Engineering graduate degree programmes (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52919,
+    "fee": 45192,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Fulton Schools of Engineering graduate degree programmes (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52921,
+    "fee": 45192,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Fulton Schools of Engineering graduate degree programmes (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52920,
+    "fee": 45192,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Fulton Schools of Engineering graduate degree programmes (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52922,
+    "fee": 45192,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Fulton Schools of Engineering graduate degree programmes (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52923,
+    "fee": 45192,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Fulton Schools of Engineering graduate degree programmes (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52924,
+    "fee": 45192,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Fulton Schools of Engineering graduate degree programmes (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52927,
+    "fee": 45192,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Fulton Schools of Engineering graduate degree programmes (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52932,
+    "fee": 45192,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Fulton Schools of Engineering graduate degree programmes (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52935,
+    "fee": 45192,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Fulton Schools of Engineering graduate degree programmes (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52937,
+    "fee": 45192,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Fulton Schools of Engineering graduate degree programmes (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52936,
+    "fee": 45192,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Fulton Schools of Engineering graduate degree programmes (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52938,
+    "fee": 45192,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Fulton Schools of Engineering graduate degree programmes (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52939,
+    "fee": 45192,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Fulton Schools of Engineering graduate degree programmes (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52940,
+    "fee": 45192,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Fulton Schools of Engineering graduate degree programmes (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52941,
+    "fee": 45192,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Fulton Schools of Engineering graduate degree programmes (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52946,
+    "fee": 45192,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Fulton Schools of Engineering graduate degree programmes (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52947,
+    "fee": 45192,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Fulton Schools of Engineering graduate degree programmes (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52956,
+    "fee": 45192,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Fulton Schools of Engineering graduate degree programmes (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52957,
+    "fee": 45192,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); Fulton Schools of Engineering graduate degree programmes (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52925,
+    "fee": 65012,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); MS Artificial Intelligence in Business programme fee"
+   },
+   {
+    "program_id": 52944,
+    "fee": 60620,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); MS Economics programme fee"
+   },
+   {
+    "program_id": 52943,
+    "fee": 56900,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); MS Entrepreneurship and Innovation programme fee"
+   },
+   {
+    "program_id": 52958,
+    "fee": 63596,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); MS Supply Chain Management (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52926,
+    "fee": 49892,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); MS Biological Data Science programme fee"
+   },
+   {
+    "program_id": 52931,
+    "fee": 49132,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); MS Biostatistics programme fee"
+   },
+   {
+    "program_id": 52948,
+    "fee": 45132,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); College of Health Solutions graduates programme fee"
+   },
+   {
+    "program_id": 52951,
+    "fee": 44948,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); MS Psychology (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52952,
+    "fee": 44948,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); MS Psychology (admitted Fall 2026+) programme fee"
+   },
+   {
+    "program_id": 52953,
+    "fee": 46532,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); MS Positive Psychology programme fee"
+   },
+   {
+    "program_id": 52955,
+    "fee": 46532,
+    "basis": "ASU tuition estimator 2026-27, International Graduate, 12 credit hours per semester (estimator default; flat rate at 12+ on catalog schedule), fall+spring: international tuition + surcharge + program fee + graduate support, student-initiated and technology fees (health insurance and international student fee excluded); MS Sport Psychology programme fee"
+   }
+  ],
+  "source_url": "https://tuition.asu.edu/cost/tuition-estimator",
+  "basis_note": "ASU international tuition and mandatory fees 2026-27 per year (fall+spring) from the official ASU tuition estimator, consistent with catalog.asu.edu/tuitionandfees/fall26international and fall26graduate schedules (12+ hours flat rate). Undergraduate: college fee tier by the major's college (degrees.apps.asu.edu); first-year rate shown (New College and Polytechnic engineering freshmen/sophomores pay a lower schedule). Graduate: general rate plus the programme fee listed in the estimator for the programme's campus/college. Health insurance and international student fee excluded.",
+  "unassigned_reason": "Left out: majors in the College of Integrative Sciences and Arts and the School of Interdisciplinary Forensics, Psychology majors offered by several colleges, CLA Psychology and New College Environmental Studies (humanities vs sciences fee tier not determinable); Professional Flight (separate flight fee); Thunderbird MGM programmes (estimator gives a 7-credit-hour programme-tuition basis, no annual full-time figure); MNS Natural Science (Physics), MS Entertainment Engineering, MS Indigenous Placekeeping and Design and MS Biomedical Informatics and Data Science (programme fee assignment unclear).",
+  "confidence": "medium"
+ }
+]

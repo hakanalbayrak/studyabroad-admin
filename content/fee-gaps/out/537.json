@@ -1,0 +1,168 @@
+[
+ {
+  "id": 537,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 49321,
+    "fee": 24000,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/law-with-environmental-law-governance-and-policy (full-time international, academic year 2027-28)"
+   },
+   {
+    "program_id": 49323,
+    "fee": 24000,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/law-with-international-intellectual-property (full-time international, academic year 2027-28)"
+   },
+   {
+    "program_id": 49325,
+    "fee": 24000,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/criminal-law-and-criminal-justice (full-time international, academic year 2027-28)"
+   },
+   {
+    "program_id": 49327,
+    "fee": 21780,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/ai-ethics-and-society (full-time international, academic year 2027-28)"
+   },
+   {
+    "program_id": 49330,
+    "fee": 24000,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/classical-civilisation (full-time international, academic year 2027-28)"
+   },
+   {
+    "program_id": 49333,
+    "fee": 23220,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/contemporary-history-and-politics (full-time international, academic year 2027-28)"
+   },
+   {
+    "program_id": 49337,
+    "fee": 21780,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/culture-diaspora-ethnicity (full-time international, academic year 2027-28)"
+   },
+   {
+    "program_id": 49344,
+    "fee": 21780,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/global-history-empires-states-and-cultures (full-time international, academic year 2027-28)"
+   },
+   {
+    "program_id": 49346,
+    "fee": 21780,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/historical-research (full-time international, academic year 2027-28)"
+   },
+   {
+    "program_id": 49350,
+    "fee": 21780,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/medical-and-health-humanities (full-time international, academic year 2027-28)"
+   },
+   {
+    "program_id": 49351,
+    "fee": 21780,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/modern-languages-and-comparative-literatures (full-time international, academic year 2027-28)"
+   },
+   {
+    "program_id": 49352,
+    "fee": 24000,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/museum-cultures (full-time international, academic year 2027-28)"
+   },
+   {
+    "program_id": 49353,
+    "fee": 24000,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/museum-cultures-with-curating (full-time international, academic year 2027-28)"
+   },
+   {
+    "program_id": 49357,
+    "fee": 21780,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/public-history-and-heritage (full-time international, academic year 2027-28)"
+   },
+   {
+    "program_id": 49360,
+    "fee": 21780,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/language-teaching-english-to-speakers-of-other-languages-tesol (full-time international, academic year 2027-28)"
+   },
+   {
+    "program_id": 49363,
+    "fee": 21780,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/gender-and-sexuality-studies (full-time international, academic year 2027-28)"
+   },
+   {
+    "program_id": 49365,
+    "fee": 21780,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/theatre-directing (full-time international, academic year 2027-28) (2-year MFA, fee per year)"
+   },
+   {
+    "program_id": 49369,
+    "fee": 21780,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/analytical-bioscience (full-time international, academic year 2027-28)"
+   },
+   {
+    "program_id": 49370,
+    "fee": 21780,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/analytical-chemistry (full-time international, academic year 2027-28)"
+   },
+   {
+    "program_id": 49373,
+    "fee": 24000,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/astrobiology (full-time international, academic year 2027-28)"
+   },
+   {
+    "program_id": 49377,
+    "fee": 21780,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/climate-futures-solutions (full-time international, academic year 2027-28)"
+   },
+   {
+    "program_id": 49384,
+    "fee": 21780,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/environment-and-sustainability (full-time international, academic year 2027-28)"
+   },
+   {
+    "program_id": 49387,
+    "fee": 23220,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/educational-neuroscience (full-time international, academic year 2027-28) (MSc award; MA is 21,780)"
+   },
+   {
+    "program_id": 49399,
+    "fee": 21780,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/international-security-and-global-governance (full-time international, academic year 2027-28)"
+   },
+   {
+    "program_id": 49408,
+    "fee": 24000,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/organizational-governance-and-sustainability (full-time international, academic year 2027-28)"
+   },
+   {
+    "program_id": 49409,
+    "fee": 23220,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/political-communication (full-time international, academic year 2027-28)"
+   },
+   {
+    "program_id": 49410,
+    "fee": 24000,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/organizational-studies (full-time international, academic year 2027-28)"
+   },
+   {
+    "program_id": 49411,
+    "fee": 23220,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/politics-philosophy-and-economics (full-time international, academic year 2027-28)"
+   },
+   {
+    "program_id": 49425,
+    "fee": 21780,
+    "basis": "https://www.bbk.ac.uk/courses/postgraduate/sustainable-cities (full-time international, academic year 2027-28)"
+   },
+   {
+    "program_id": 49318,
+    "fee": 19320,
+    "basis": "https://www.bbk.ac.uk/courses/undergraduate/economics-msci (full-time international, years 1-3 per year, 2027-28; year 4 is 16,000)"
+   }
+  ],
+  "source_url": "https://www.bbk.ac.uk/international/finance/fees",
+  "basis_note": "Full-time international fee per year from each course page, academic year 2027-28 (October 2027 start)",
+  "unassigned_reason": "LLM Qualifying Law Degree is 2 years with different yearly fees (year 1 14,520, year 2 18,150); MA History of Photography and MSc Organizational Behaviour have no current course page; MSc Structural Molecular Biology only matches an MRes Structural Biology page (different award).",
+  "confidence": "high"
+ }
+]

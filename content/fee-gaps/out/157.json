@@ -1,0 +1,23 @@
+[
+ {
+  "id": 157,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 52700,
+    "fee": 24200,
+    "basis": "https://www.sussex.ac.uk/study/masters/courses/education-full-time-ma/september-2027 (international, per year full-time, 1 year, September 2027 entry)"
+   }
+  ],
+  "source_url": "https://www.sussex.ac.uk/study/fees-funding/tuition-fees",
+  "basis_note": "international full-time tuition per year from course page, September 2027 entry",
+  "unassigned_reason": "BEng Mechanical Engineering with Robotics, BEng Sustainable Automotive Engineering and MA International Journalism are not in Sussex's current course lists (only Mechanical Engineering, Robotic and Mechatronic Engineering, and other journalism MAs are offered); not mapped to different programmes.",
+  "confidence": "high"
+ }
+]

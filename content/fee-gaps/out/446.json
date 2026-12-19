@@ -1,0 +1,10 @@
+[{"id": 446, "year": "2026/27", "currency": "USD",
+ "level_default": {"bachelor": null, "master": 20767},
+ "rules": [
+  {"level": "master", "regex": "^M\\.B\\.A", "fee": 23767, "basis": "Graduate non-resident 1,153.70 per credit hour x 9 hours x 2 semesters = 20,767 plus Full-Time MBA Program Fee 1,500 in each of the first two semesters (bursar Miscellaneous Course Fees)"}
+ ],
+ "explicit": [],
+ "source_url": "https://www.ou.edu/bursar/tuition_fees",
+ "basis_note": "OU Norman graduate non-resident tuition and hourly mandatory fees 2026/27: 1,153.70 per credit hour (405.75 tuition + 740.00 non-resident tuition + 7.45 mandatory fee) x 9 credit hours (Graduate College full-time load for fall and spring, ou.edu/gradcollege/forms-and-policies/enrollment-information) x 2 semesters = 20,767. Per-credit college technology/program fees (109-156 per hour depending on college) and the international student fee are listed separately and excluded.",
+ "unassigned_reason": "",
+ "confidence": "medium"}]

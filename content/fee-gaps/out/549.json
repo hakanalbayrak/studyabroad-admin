@@ -1,0 +1,17 @@
+[
+ {
+  "id": 549,
+  "year": "2026/27",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [],
+  "source_url": "https://www.mjm-design.com",
+  "basis_note": "",
+  "unassigned_reason": "No tuition published on mjm-design.com (international programmes page, bachelor programme page); fees via 'Documentation & tarifs' request form; several pages (CGV, interior architecture bachelor) return HTTP 403.",
+  "confidence": "low"
+ }
+]

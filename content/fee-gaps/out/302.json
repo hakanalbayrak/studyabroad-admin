@@ -1,0 +1,17 @@
+[
+ {
+  "id": 302,
+  "year": "2025/26",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [],
+  "source_url": "https://www.psbedu.paris/en/admission/tuition-fees",
+  "basis_note": "",
+  "unassigned_reason": "PSB fee page (still 2025-2026) lists each MSc in both a 90 ECTS and a 120 ECTS version with different totals (e.g. Intl Management & Business Development 15,790 vs 18,790), and does not say which applies or over how many months; MSc Performance for Business Leadership and AI, Cybersecurity and Business Analytics have no separate line; not converted to annual.",
+  "confidence": "low"
+ }
+]

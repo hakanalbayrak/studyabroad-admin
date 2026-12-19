@@ -1,0 +1,183 @@
+[
+ {
+  "id": 153,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 50111,
+    "fee": 27000,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/history/history-crusader-studies"
+   },
+   {
+    "program_id": 50113,
+    "fee": 24000,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/history/history"
+   },
+   {
+    "program_id": 50114,
+    "fee": 24000,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/history/holocaust-studies"
+   },
+   {
+    "program_id": 50118,
+    "fee": 24000,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/history/public-history"
+   },
+   {
+    "program_id": 50119,
+    "fee": 28100,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/business-school/accounting-and-financial-management"
+   },
+   {
+    "program_id": 50123,
+    "fee": 28100,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/electronic-engineering/engineering-management"
+   },
+   {
+    "program_id": 50124,
+    "fee": 28100,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/business-school/entrepreneurship-and-innovation"
+   },
+   {
+    "program_id": 50125,
+    "fee": 28100,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/business-school/human-resource-management"
+   },
+   {
+    "program_id": 50130,
+    "fee": 24000,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/politics-and-international-relations/international-relations"
+   },
+   {
+    "program_id": 50131,
+    "fee": 23200,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/politics-and-international-relations/international-security"
+   },
+   {
+    "program_id": 50133,
+    "fee": 24000,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/politics-and-international-relations/media-power-and-public-affairs"
+   },
+   {
+    "program_id": 51916,
+    "fee": 24000,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/classics/ancient-history"
+   },
+   {
+    "program_id": 51917,
+    "fee": 24000,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/classics/classics"
+   },
+   {
+    "program_id": 51918,
+    "fee": 24000,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/english/creative-writing"
+   },
+   {
+    "program_id": 51919,
+    "fee": 24000,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/english/english-literature"
+   },
+   {
+    "program_id": 51920,
+    "fee": 24000,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/history/history-hellenic-studies"
+   },
+   {
+    "program_id": 51921,
+    "fee": 24000,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/digital-media-arts/international-media-management"
+   },
+   {
+    "program_id": 51922,
+    "fee": 24000,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/film-television-and-screen/producing-film-and-television"
+   },
+   {
+    "program_id": 51923,
+    "fee": 24000,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/drama-and-theatre/theatre-directing"
+   },
+   {
+    "program_id": 51924,
+    "fee": 24000,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/music/music-composition-pathway"
+   },
+   {
+    "program_id": 51925,
+    "fee": 28100,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/business-school/ai-for-business-msc"
+   },
+   {
+    "program_id": 51926,
+    "fee": 25500,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/computer-science/artificial-intelligence-with-a-year-in-industry (2-year MSc with year in industry: listed course fee; the industry year is charged at 20% of the course fee)"
+   },
+   {
+    "program_id": 51927,
+    "fee": 25500,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/computer-science/artificial-intelligence"
+   },
+   {
+    "program_id": 51928,
+    "fee": 28100,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/business-school/business-analytics"
+   },
+   {
+    "program_id": 51929,
+    "fee": 25500,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/computer-science/data-science-and-analytics"
+   },
+   {
+    "program_id": 51930,
+    "fee": 25500,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/computer-science/data-science-and-analytics-with-a-year-in-industry (2-year MSc with year in industry: listed course fee; the industry year is charged at 20% of the course fee)"
+   },
+   {
+    "program_id": 51931,
+    "fee": 28100,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/business-school/digital-marketing-msc"
+   },
+   {
+    "program_id": 51932,
+    "fee": 28100,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/economics/economics"
+   },
+   {
+    "program_id": 51933,
+    "fee": 28100,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/economics/finance"
+   },
+   {
+    "program_id": 51935,
+    "fee": 28100,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/biological-sciences/msc-food-security-sustainability-and-biodiversity"
+   },
+   {
+    "program_id": 51937,
+    "fee": 28100,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/business-school/logistics-and-supply-chain-management"
+   },
+   {
+    "program_id": 51939,
+    "fee": 25500,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/law-school/terrorism-and-counter-terrorism-studies"
+   },
+   {
+    "program_id": 50112,
+    "fee": 24000,
+    "basis": "https://www.royalholloway.ac.uk/studying-here/postgraduate/history/history-hellenic-studies (page title: Hellenic Studies MA)"
+   }
+  ],
+  "source_url": "https://www.royalholloway.ac.uk/studying-here/fees-and-funding/postgraduate/tuition-fees",
+  "basis_note": "International/EU full-time fee per course page, for students starting in 2027/28",
+  "unassigned_reason": "No current course page found for MA Consumption, Culture and Marketing, MA Marketing, MA Politics of Development (410 gone), MSc Business Information Systems, MSc Contemporary Political Theory, MSc Digital Innovation and Analytics, MSc International Supply Chain Management, MSc Sustainability and Management; MA Late Antique and Byzantine Studies redirects to the general History MA; MSc Information Security (and Year in Business) and MSc International Public Policy only redirect to differently named courses (Information and Cyber Security; International Policy and Development), so not mapped.",
+  "confidence": "high"
+ }
+]

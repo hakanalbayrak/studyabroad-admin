@@ -1,0 +1,11 @@
+[{"id": 564, "year": "2026/27", "currency": "USD",
+ "level_default": {"bachelor": null, "master": null},
+ "rules": [
+  {"level": "master", "regex": "^MBA|^MS (Business Analytics|Supply Chain)", "fee": 30048, "basis": "Kellstadt Graduate School of Business 1,252 per credit hour x 8 quarter hours (graduate full-time load) x 3 quarters (autumn, winter, spring) = 30,048"},
+  {"level": "master", "regex": "^MS (Artificial Intelligence|Health Informatics)", "fee": 24072, "basis": "Jarvis College of Computing and Digital Media 1,003 per credit hour x 8 quarter hours (graduate full-time load) x 3 quarters = 24,072 (Health Informatics curriculum is HIT/DSC/CSC Jarvis courses)"}
+ ],
+ "explicit": [],
+ "source_url": "https://www.depaul.edu/tuition-and-aid/graduate-and-professional-tuition-and-fees",
+ "basis_note": "DePaul 2026-27 graduate tuition per credit hour by college, annualised at the official graduate full-time load of 8 quarter hours (catalog.depaul.edu graduate handbook, Registration, Student Enrollment Classifications) over the three-quarter academic year. Tuition only.",
+ "unassigned_reason": "",
+ "confidence": "medium"}]

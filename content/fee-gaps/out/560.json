@@ -1,0 +1,38 @@
+[
+ {
+  "id": 560,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 50471,
+    "fee": 18750,
+    "basis": "https://www.lancashire.ac.uk/undergraduate/courses/aerospace-engineering-beng-foundation (2027/28 international full-time, first year and per year)"
+   },
+   {
+    "program_id": 50473,
+    "fee": 18750,
+    "basis": "https://www.lancashire.ac.uk/undergraduate/courses/aerospace-pilot-beng-foundation ('Aerospace Engineering & Pilot Studies - Foundation'; 2027/28 international full-time, first year and per year)"
+   },
+   {
+    "program_id": 50506,
+    "fee": 18500,
+    "basis": "https://www.lancashire.ac.uk/undergraduate/courses/nursing-with-registered-nurse-adult-bsc (international full-time 18,500 per year in both 2026/27 and 2027/28)"
+   },
+   {
+    "program_id": 50530,
+    "fee": 49950,
+    "basis": "https://www.lancashire.ac.uk/undergraduate/courses/medicine-mbbs-foundation (2027/28 international: years 1-5 GBP 49,950 per year; the foundation year is GBP 31,500)"
+   }
+  ],
+  "source_url": "https://www.lancashire.ac.uk/study/fees-and-finance/eu-and-international-students",
+  "basis_note": "international full-time tuition per year from each course page (fees and funding section), 2027/28 entry",
+  "unassigned_reason": "Counselling & Psychotherapy BSc and Leadership Through Outdoor Adventure BA pages show only a UK fee (no international fee). Accounting and Financial Studies, Criminology & Criminal Justice, Criminology & Sociology, Education with Humanities, International Tourism Management, Psychology with Psychotherapy & Counselling and MComp Games Development have no current course page (not in the site's course list); the general page gives only a range GBP 17,750-19,500.",
+  "confidence": "high"
+ }
+]

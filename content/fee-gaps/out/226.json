@@ -1,0 +1,198 @@
+[
+ {
+  "id": 226,
+  "year": "2026/27",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 51942,
+    "fee": 29500,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): Agricultural Science DN250"
+   },
+   {
+    "program_id": 51941,
+    "fee": 29500,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): Agricultural Systems Technology DN250 - ETS2"
+   },
+   {
+    "program_id": 51943,
+    "fee": 29500,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): Animal & Crop Production DN250 - CPS1"
+   },
+   {
+    "program_id": 51944,
+    "fee": 29500,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): Animal Science - Equine DN250 - EQS1"
+   },
+   {
+    "program_id": 51940,
+    "fee": 29500,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): Animal Science DN250 - ANS1"
+   },
+   {
+    "program_id": 51945,
+    "fee": 29500,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): Bachelor of Architectural Sc DN100 - ATS4"
+   },
+   {
+    "program_id": 51946,
+    "fee": 22600,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): BA Humanities DN530"
+   },
+   {
+    "program_id": 51947,
+    "fee": 22600,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): BA Joint Honours FT DN500"
+   },
+   {
+    "program_id": 51964,
+    "fee": 29500,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): Engineering DN150 - NUS1"
+   },
+   {
+    "program_id": 51965,
+    "fee": 29500,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): Engineering DN150 - NUS1"
+   },
+   {
+    "program_id": 51948,
+    "fee": 29500,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): Architectural Science SSS1 / DN100"
+   },
+   {
+    "program_id": 51949,
+    "fee": 29500,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): BSc Biomed, Health & Life Sci DN440"
+   },
+   {
+    "program_id": 51950,
+    "fee": 23170,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): BSc Business DNBUS"
+   },
+   {
+    "program_id": 51951,
+    "fee": 22600,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): BSc City Planning & Env Policy DN130"
+   },
+   {
+    "program_id": 51952,
+    "fee": 29500,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): Computer Science DN201"
+   },
+   {
+    "program_id": 51954,
+    "fee": 22600,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): BSc Economics DN710"
+   },
+   {
+    "program_id": 51953,
+    "fee": 29500,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): BSc Food Science DN261"
+   },
+   {
+    "program_id": 51955,
+    "fee": 29500,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): Landscape Architecture DN120"
+   },
+   {
+    "program_id": 51956,
+    "fee": 22600,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): Law with Economics DN600 - LWW4"
+   },
+   {
+    "program_id": 51957,
+    "fee": 36250,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): BSc Radiography DN410"
+   },
+   {
+    "program_id": 51958,
+    "fee": 29500,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): Science DN200"
+   },
+   {
+    "program_id": 51960,
+    "fee": 22600,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): BSc Social Sciences DN700"
+   },
+   {
+    "program_id": 51959,
+    "fee": 29500,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): BSc in Health & Performance Sc DN425 - MDSK (Sport, Health & Exercise Science course page MAJR=MDSK)"
+   },
+   {
+    "program_id": 51961,
+    "fee": 22600,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): BSc Sports&Exercise Management DN430"
+   },
+   {
+    "program_id": 51962,
+    "fee": 29500,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): Engineering DN150 (all engineering/architecture codes 29,500)"
+   },
+   {
+    "program_id": 51963,
+    "fee": 26200,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): BSc Sustainability DN240"
+   },
+   {
+    "program_id": 51966,
+    "fee": 22600,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): Business & Law DN610"
+   },
+   {
+    "program_id": 51967,
+    "fee": 29500,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): Engineering DN150"
+   },
+   {
+    "program_id": 51968,
+    "fee": 29500,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): Engineering DN150"
+   },
+   {
+    "program_id": 51969,
+    "fee": 23170,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): Commerce DN650"
+   },
+   {
+    "program_id": 51970,
+    "fee": 29500,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): Engineering DN150"
+   },
+   {
+    "program_id": 51972,
+    "fee": 29500,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): Food & Agribusiness Management DN250"
+   },
+   {
+    "program_id": 51971,
+    "fee": 29500,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): BAgrSc Food Business w/Chinese DN250 - FAW1"
+   },
+   {
+    "program_id": 51973,
+    "fee": 22600,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): Law DN600"
+   },
+   {
+    "program_id": 51974,
+    "fee": 29500,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): Engineering DN150"
+   },
+   {
+    "program_id": 51975,
+    "fee": 22600,
+    "basis": "UCD non-EU UG fee table 2026/27 (sisweb FEESLEVEL NONEU UG ACYR=2026): BSocSc Social Policy&Sociology DN750"
+   }
+  ],
+  "source_url": "https://sisweb.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=FEESLEVEL&RESD=NONEU&DGLEV=UG&ACYR=2026",
+  "basis_note": "UCD international (non-EU) undergraduate fee 2026/27, full time per year (incl. student centre levy), from the official fee table embedded in ucd.ie/students/fees/noneucoursefees/internationalnon-euundergraduatefees202627/",
+  "unassigned_reason": "",
+  "confidence": "high"
+ }
+]

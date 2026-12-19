@@ -1,0 +1,17 @@
+[
+ {
+  "id": 616,
+  "year": "2026/27",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [],
+  "source_url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/enrolment/tuition-fees/tuition-fees-2026-2027/",
+  "basis_note": "",
+  "unassigned_reason": "Fee page lists Leading International Vaccinology Education and Applied Ecohydrology as Erasmus Mundus exceptions pointing to external consortium sites (no amount); Oceans & Lakes is an inter-university programme (enrolling institution not confirmed), so the standard non-EEA master rate (EUR 7,800/60 credits) is not applied.",
+  "confidence": "low"
+ }
+]

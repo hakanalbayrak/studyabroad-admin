@@ -1,0 +1,23 @@
+[
+ {
+  "id": 239,
+  "year": "2026/27",
+  "currency": "CAD",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 53526,
+    "fee": 39792,
+    "basis": "International viewbook 2026-27: 'Planning' is listed among Faculty of Science BSc (Major/Honors) areas of study (Dept of Earth and Atmospheric Sciences, Faculty of Science); Faculty of Science guaranteed international tuition CAD 39,792 per year for Fall 2026 entrants"
+   }
+  ],
+  "source_url": "https://www.ualberta.ca/en/admissions/media-library/uai-assets/docs/viewbook-2026-27/viewbook-international-2026-27-web.pdf",
+  "basis_note": "guaranteed international undergraduate tuition per year (Fall 2026 entrants), Faculty of Science",
+  "unassigned_reason": "",
+  "confidence": "high"
+ }
+]

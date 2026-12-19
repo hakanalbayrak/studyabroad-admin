@@ -1,0 +1,233 @@
+[
+ {
+  "id": 561,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 50783,
+    "fee": 30200,
+    "basis": "https://www.southampton.ac.uk/courses/maritime-law-masters-llm"
+   },
+   {
+    "program_id": 50784,
+    "fee": 30200,
+    "basis": "https://www.southampton.ac.uk/courses/laws-masters-llm"
+   },
+   {
+    "program_id": 50787,
+    "fee": 32000,
+    "basis": "https://www.southampton.ac.uk/courses/communication-design-masters-ma"
+   },
+   {
+    "program_id": 50789,
+    "fee": 32000,
+    "basis": "https://www.southampton.ac.uk/courses/contemporary-curating-masters-ma"
+   },
+   {
+    "program_id": 50793,
+    "fee": 32000,
+    "basis": "https://www.southampton.ac.uk/courses/design-innovation-technology-masters-ma"
+   },
+   {
+    "program_id": 50795,
+    "fee": 32000,
+    "basis": "https://www.southampton.ac.uk/courses/digital-media-masters-ma"
+   },
+   {
+    "program_id": 50799,
+    "fee": 37000,
+    "basis": "https://www.southampton.ac.uk/courses/fashion-marketing-branding-masters-ma"
+   },
+   {
+    "program_id": 50801,
+    "fee": 37000,
+    "basis": "https://www.southampton.ac.uk/courses/global-advertising-branding-masters-ma"
+   },
+   {
+    "program_id": 50808,
+    "fee": 29500,
+    "basis": "https://www.southampton.ac.uk/courses/languages-cultures-masters-ma"
+   },
+   {
+    "program_id": 50810,
+    "fee": 29100,
+    "basis": "https://www.southampton.ac.uk/courses/tesol-masters-ma"
+   },
+   {
+    "program_id": 50811,
+    "fee": 32000,
+    "basis": "https://www.southampton.ac.uk/courses/textile-design-masters-ma"
+   },
+   {
+    "program_id": 50812,
+    "fee": 29100,
+    "basis": "https://www.southampton.ac.uk/courses/tesol-for-experienced-teachers-masters-ma"
+   },
+   {
+    "program_id": 50826,
+    "fee": 34700,
+    "basis": "https://www.southampton.ac.uk/courses/advanced-audiology-masters-msc"
+   },
+   {
+    "program_id": 50829,
+    "fee": 35200,
+    "basis": "https://www.southampton.ac.uk/courses/applied-geographical-information-systems-remote-sensing-masters-msc (redirects from old applied-GIS URL to renamed course)"
+   },
+   {
+    "program_id": 50837,
+    "fee": 37000,
+    "basis": "https://www.southampton.ac.uk/courses/banking-finance-masters-msc"
+   },
+   {
+    "program_id": 50845,
+    "fee": 35800,
+    "basis": "https://www.southampton.ac.uk/courses/creative-technologies-masters-msc"
+   },
+   {
+    "program_id": 50847,
+    "fee": 36800,
+    "basis": "https://www.southampton.ac.uk/courses/cyber-security-masters-msc"
+   },
+   {
+    "program_id": 50852,
+    "fee": 37000,
+    "basis": "https://www.southampton.ac.uk/courses/digital-marketing-masters-msc"
+   },
+   {
+    "program_id": 50855,
+    "fee": 35800,
+    "basis": "https://www.southampton.ac.uk/courses/digital-strategy-information-systems-masters-msc"
+   },
+   {
+    "program_id": 50859,
+    "fee": 36200,
+    "basis": "https://www.southampton.ac.uk/courses/energy-sustainability-energy-resources-climate-change-masters-msc"
+   },
+   {
+    "program_id": 50860,
+    "fee": 36200,
+    "basis": "https://www.southampton.ac.uk/courses/energy-sustainability-energy-environment-buildings-masters-msc"
+   },
+   {
+    "program_id": 50863,
+    "fee": 38100,
+    "basis": "https://www.southampton.ac.uk/courses/finance-masters-msc"
+   },
+   {
+    "program_id": 50866,
+    "fee": 38100,
+    "basis": "https://www.southampton.ac.uk/courses/finance-investment-masters-msc"
+   },
+   {
+    "program_id": 50868,
+    "fee": 35300,
+    "basis": "https://www.southampton.ac.uk/courses/genomics-masters-msc"
+   },
+   {
+    "program_id": 50870,
+    "fee": 35300,
+    "basis": "https://www.southampton.ac.uk/courses/genomics-masters-msc (Genomic Medicine pathway of MSc Genomics, same course page fee)"
+   },
+   {
+    "program_id": 50869,
+    "fee": 35300,
+    "basis": "https://www.southampton.ac.uk/courses/genomics-masters-msc (Informatics pathway of MSc Genomics, same course page fee)"
+   },
+   {
+    "program_id": 50873,
+    "fee": 29900,
+    "basis": "https://www.southampton.ac.uk/courses/global-sociology-challenges-interventions-action-masters-msc"
+   },
+   {
+    "program_id": 50875,
+    "fee": 38100,
+    "basis": "https://www.southampton.ac.uk/courses/international-accounting-sustainability-masters-msc"
+   },
+   {
+    "program_id": 50876,
+    "fee": 38100,
+    "basis": "https://www.southampton.ac.uk/courses/international-accounting-governance-masters-msc"
+   },
+   {
+    "program_id": 50877,
+    "fee": 29900,
+    "basis": "https://www.southampton.ac.uk/courses/international-criminology-criminal-justice-masters-msc"
+   },
+   {
+    "program_id": 50880,
+    "fee": 29900,
+    "basis": "https://www.southampton.ac.uk/courses/international-security-risk-masters-msc"
+   },
+   {
+    "program_id": 50881,
+    "fee": 36200,
+    "basis": "https://www.southampton.ac.uk/courses/logistics-supply-chain-analytics-masters-msc"
+   },
+   {
+    "program_id": 50884,
+    "fee": 36800,
+    "basis": "https://www.southampton.ac.uk/courses/internet-of-things-masters-msc"
+   },
+   {
+    "program_id": 50890,
+    "fee": 36800,
+    "basis": "https://www.southampton.ac.uk/courses/microelectronics-systems-design-masters-msc"
+   },
+   {
+    "program_id": 50893,
+    "fee": 37000,
+    "basis": "https://www.southampton.ac.uk/courses/marketing-analytics-masters-msc"
+   },
+   {
+    "program_id": 50896,
+    "fee": 30100,
+    "basis": "https://www.southampton.ac.uk/courses/operational-research-finance-masters-msc"
+   },
+   {
+    "program_id": 50901,
+    "fee": 38100,
+    "basis": "https://www.southampton.ac.uk/courses/risk-finance-masters-msc"
+   },
+   {
+    "program_id": 50902,
+    "fee": 38100,
+    "basis": "https://www.southampton.ac.uk/courses/shipping-finance-masters-msc"
+   },
+   {
+    "program_id": 50904,
+    "fee": 30100,
+    "basis": "https://www.southampton.ac.uk/courses/social-research-methods-with-demography-masters-msc"
+   },
+   {
+    "program_id": 50912,
+    "fee": 38100,
+    "basis": "https://www.southampton.ac.uk/courses/sustainable-finance-masters-msc"
+   },
+   {
+    "program_id": 50913,
+    "fee": 36200,
+    "basis": "https://www.southampton.ac.uk/courses/sustainable-energy-technologies-masters-msc"
+   },
+   {
+    "program_id": 50914,
+    "fee": 35000,
+    "basis": "https://www.southampton.ac.uk/courses/systems-control-signal-processing-masters-msc"
+   },
+   {
+    "program_id": 50834,
+    "fee": 34700,
+    "basis": "https://www.southampton.ac.uk/courses/audiology-with-clinical-placement-masters-msc (2-year MSc: year 1 fee; year 2 (clinical placement) charged at 20% of the 28/29 fee)"
+   }
+  ],
+  "source_url": "https://www.southampton.ac.uk/courses/postgraduate-taught",
+  "basis_note": "EU and international fee for a year's study, per course page, entry Sept 2027 (a few pages still show Sept 2026 entry)",
+  "unassigned_reason": "LLM International Commercial and Corporate Law not found in current course finder; Biodiversity and Conservation, Environmental Consultancy, Environmental Monitoring and Assessment, Environmental Pollution Control, Sustainability and Mobile Communications and Smart Networking now redirect to different courses (discontinued).",
+  "confidence": "high"
+ }
+]

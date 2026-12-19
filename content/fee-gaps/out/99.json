@@ -1,0 +1,7 @@
+[{"id": 99, "year": "2026/27", "currency": "USD",
+ "level_default": {"bachelor": null, "master": null},
+ "rules": [], "explicit": [],
+ "source_url": "https://www.simmons.edu/admission-aid/tuition-costs/tuition-and-fees-graduate-students",
+ "basis_note": "Simmons 2026-27 graduate tuition is per credit by programme (e.g. Library and Information Science 1,445, Children's Literature/History 1,275, Public Policy 1,225, Social Work 1,205, Nutrition 1,330, Behavior Analysis 1,152 per credit; LIS+Children's Lit dual 1,300; LIS+History dual 1,350).",
+ "unassigned_reason": "All listed programmes are master's priced per credit; the official graduate cost of attendance is based on half-time enrolment (6 credits per semester) and no full-time load or annual/programme total is published (the MS+Dietetic Internship total of 41,230 + 11,970 has no stated duration), so no annual fee can be derived without guessing; catalog.simmons.edu could not be reached through the proxy.",
+ "confidence": "low"}]

@@ -1,0 +1,13 @@
+SECOND BROWSER PASS (on the Mac, with Claude in Chrome)
+
+Input: content/fee-gaps/remaining2.json = only the programmes that are STILL without a fee after the cloud pass.
+Institutions with "blocked_in_cloud": true come first (their sites blocked the cloud browser: Essex, Portsmouth, Kingston, Aston, Manchester Met, KU Leuven, Zuyd, Fisher, Drew). Do those first, then the others.
+"cloud_pass_reason" says why each programme is still empty; many are discontinued courses or have no yearly fee: do not force them.
+
+Follow every rule in content/fee-gaps/spec.txt (official pages only, international annual fee, never guess, Turkey where a country is asked, no CAPTCHA solving).
+
+IMPORTANT, output: content/fee-gaps/out/<id>.json ALREADY EXISTS for every institution. Do NOT delete what is in it.
+Read the file, ADD new "explicit" entries (or rules that match ONLY still-empty programmes), keep all existing entries, and update unassigned_reason / confidence.
+Check with python that json.load works and every regex compiles. Commit and push to claude/check-system-availability-WOEF3 after every 2-3 institutions.
+At the end, update the lines of the changed institutions in content/fee-gaps/out/SUMMARY.md, commit and push.
+Do NOT change the database or the website.

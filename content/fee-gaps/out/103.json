@@ -1,0 +1,143 @@
+[
+ {
+  "id": 103,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 55098,
+    "fee": 18685,
+    "basis": "https://www.westminster.ac.uk/law-courses/2027-28/september/full-time/corporate-finance-law-llm (international, full-time, 2027/28, price per academic year)"
+   },
+   {
+    "program_id": 55099,
+    "fee": 18685,
+    "basis": "https://www.westminster.ac.uk/law-courses/2027-28/september/full-time/entertainment-law-llm (international, full-time, 2027/28, price per academic year)"
+   },
+   {
+    "program_id": 55100,
+    "fee": 18685,
+    "basis": "https://www.westminster.ac.uk/law-courses/2027-28/september/full-time/international-commercial-and-corporate-law-llm (international, full-time, 2027/28, price per academic year)"
+   },
+   {
+    "program_id": 55101,
+    "fee": 18685,
+    "basis": "https://www.westminster.ac.uk/law-courses/2027-28/september/full-time/international-law-llm (international, full-time, 2027/28, price per academic year)"
+   },
+   {
+    "program_id": 55102,
+    "fee": 18685,
+    "basis": "https://www.westminster.ac.uk/computer-science-and-engineering-data-science-and-informatics-media-and-communication-courses/2027-28/september/full-time/ai-data-and-communication-ma (international, full-time, 2027/28, price per academic year)"
+   },
+   {
+    "program_id": 55103,
+    "fee": 18685,
+    "basis": "https://www.westminster.ac.uk/media-and-communication-courses/2027-28/september/full-time/digital-media-storytelling-and-production-ma (international, full-time, 2027/28, price per academic year)"
+   },
+   {
+    "program_id": 55104,
+    "fee": 15570,
+    "basis": "https://www.westminster.ac.uk/business-and-management-courses/2027-28/september/full-time/human-resource-management-ma (international, full-time, 2027/28, price per academic year)"
+   },
+   {
+    "program_id": 55105,
+    "fee": 18685,
+    "basis": "https://www.westminster.ac.uk/media-and-communication-courses/2027-28/september/full-time/media-and-communication-ma (international, full-time, 2027/28, price per academic year)"
+   },
+   {
+    "program_id": 55106,
+    "fee": 18685,
+    "basis": "https://www.westminster.ac.uk/media-and-communication-courses/2027-28/september/full-time/media-communication-and-development-ma (international, full-time, 2027/28, price per academic year)"
+   },
+   {
+    "program_id": 55107,
+    "fee": 18685,
+    "basis": "https://www.westminster.ac.uk/media-and-communication-courses/2027-28/september/full-time/public-relations-ma-msc (international, full-time, 2027/28, price per academic year)"
+   },
+   {
+    "program_id": 55108,
+    "fee": 18685,
+    "basis": "https://www.westminster.ac.uk/english-and-creative-writing-courses/2027-28/september/full-time/teaching-english-to-speakers-of-other-languages-tesol-ma (international, full-time, 2027/28, price per academic year)"
+   },
+   {
+    "program_id": 55109,
+    "fee": 20760,
+    "basis": "https://www.westminster.ac.uk/business-and-management-marketing-courses/2027-28/september/full-time/marketing-communications-ma-msc (international, full-time, 2027/28, price per academic year)"
+   },
+   {
+    "program_id": 55110,
+    "fee": 20760,
+    "basis": "https://www.westminster.ac.uk/business-and-management-marketing-courses/2027-28/september/full-time/marketing-management-ma-msc (international, full-time, 2027/28, price per academic year)"
+   },
+   {
+    "program_id": 55111,
+    "fee": 18685,
+    "basis": "https://www.westminster.ac.uk/media-and-communication-courses/2027-28/september/full-time/media-business-and-creative-enterprise-ma-msc (international, full-time, 2027/28, price per academic year)"
+   },
+   {
+    "program_id": 55112,
+    "fee": 18685,
+    "basis": "https://www.westminster.ac.uk/biological-and-biomedical-sciences-courses/2027-28/september/full-time/applied-biotechnology-msc (international, full-time, 2027/28, price per academic year)"
+   },
+   {
+    "program_id": 55113,
+    "fee": 16610,
+    "basis": "https://www.westminster.ac.uk/business-and-management-psychology-courses/2027-28/september/full-time/business-and-organisational-psychology-msc (international, full-time, 2027/28, price per academic year)"
+   },
+   {
+    "program_id": 55115,
+    "fee": 20760,
+    "basis": "https://www.westminster.ac.uk/computer-science-and-engineering-data-science-and-informatics-courses/2027-28/september/full-time/data-science-and-analytics-msc (international, full-time, 2027/28, price per academic year)"
+   },
+   {
+    "program_id": 55114,
+    "fee": 20760,
+    "basis": "https://www.westminster.ac.uk/marketing-courses/2027-28/september/full-time/digital-marketing-management-msc (international, full-time, 2027/28, price per academic year)"
+   },
+   {
+    "program_id": 55116,
+    "fee": 14535,
+    "basis": "https://www.westminster.ac.uk/economics-courses/2027-28/september/full-time/economic-policy-and-analysis-msc (international, full-time, 2027/28, price per academic year)"
+   },
+   {
+    "program_id": 55119,
+    "fee": 18685,
+    "basis": "https://www.westminster.ac.uk/health-courses/2027-28/september/full-time/global-public-health-nutrition-msc (international, full-time, 2027/28, price per academic year)"
+   },
+   {
+    "program_id": 55123,
+    "fee": 14535,
+    "basis": "https://www.westminster.ac.uk/business-and-management-economics-courses/2027-28/september/full-time/international-development-management-msc (international, full-time, 2027/28, price per academic year)"
+   },
+   {
+    "program_id": 55125,
+    "fee": 18685,
+    "basis": "https://www.westminster.ac.uk/accounting-and-finance-courses/2027-28/january/full-time/investment-and-financial-risk-management-msc (international, full-time, 2027/28, price per academic year)"
+   },
+   {
+    "program_id": 55126,
+    "fee": 18685,
+    "basis": "https://www.westminster.ac.uk/business-and-management-courses/2027-28/september/full-time/project-management-msc (international, full-time, 2027/28, price per academic year)"
+   },
+   {
+    "program_id": 55127,
+    "fee": 18685,
+    "basis": "https://www.westminster.ac.uk/health-courses/2027-28/september/full-time/sport-and-exercise-nutrition-msc (international, full-time, 2027/28, price per academic year)"
+   },
+   {
+    "program_id": 55128,
+    "fee": 16610,
+    "basis": "https://www.westminster.ac.uk/transport-and-logistics-courses/2027-28/september/full-time/transport-planning-msc (international, full-time, 2027/28, price per academic year)"
+   }
+  ],
+  "source_url": "https://www.westminster.ac.uk/study/fees-and-funding/fees",
+  "basis_note": "international full-time tuition fee per academic year from each course page, entry 2027/28 (September; January 2028 for Investment and Financial Risk Management)",
+  "unassigned_reason": "MBA with Professional Experience: page gives first-year fee GBP 20,760 with second year GBP 1,000 (no flat annual fee), left unassigned.",
+  "confidence": "high"
+ }
+]

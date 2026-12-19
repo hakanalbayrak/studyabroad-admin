@@ -1,0 +1,28 @@
+[
+ {
+  "id": 621,
+  "year": "2027/28",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 57784,
+    "fee": 10951,
+    "basis": "amsterdamuas.com tuition-fees page: institutional tuition fee 2027-2028 EUR 10,951 (applies to all programmes except European School of Physiotherapy and the listed non-funded masters Global Sustainable Business Management and Structural Engineering); Master Digital Design is a 1-year full-time funded master"
+   },
+   {
+    "program_id": 57786,
+    "fee": 10951,
+    "basis": "amsterdamuas.com tuition-fees page: institutional tuition fee 2027-2028 EUR 10,951 (applies to all programmes except European School of Physiotherapy and the listed non-funded masters Global Sustainable Business Management and Structural Engineering); Master Digital Design is a 1-year full-time funded master"
+   }
+  ],
+  "source_url": "https://www.amsterdamuas.com/study/international-admissions/tuition-fees",
+  "basis_note": "AUAS institutional tuition fee 2027-2028 (non-EU/EEA), per year",
+  "unassigned_reason": "",
+  "confidence": "high"
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "id": 546,
+  "year": "2025/26",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [],
+  "source_url": "https://www.lisaa.com/en/tuition-fees",
+  "basis_note": "",
+  "unassigned_reason": "LISAA Paris Fashion fee table (2025-2026) lists Master's in Fashion Communication & Image only under French/EU students (EUR 10,900/yr); the Non-EU International Students list does not include this master, so the non-EU rate is not stated.",
+  "confidence": "low"
+ }
+]

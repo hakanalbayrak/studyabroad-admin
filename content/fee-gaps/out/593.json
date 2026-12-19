@@ -1,0 +1,33 @@
+[
+ {
+  "id": 593,
+  "year": "2027/28",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 57971,
+    "fee": 2771,
+    "basis": "EUR tuition fee 2027-2028 page, bachelor deviating rates: ESPhil Philosophy of a specific discipline equal to statutory fee EUR 2,771 (institutional fee for all students)"
+   },
+   {
+    "program_id": 57967,
+    "fee": 2771,
+    "basis": "EUR tuition fee 2027-2028 page, bachelor deviating rates: ESPhil Philosophy of a specific discipline equal to statutory fee EUR 2,771 (institutional fee for all students); double degree with Philosophy = Philosophy of a specific discipline"
+   },
+   {
+    "program_id": 57960,
+    "fee": 70000,
+    "basis": "https://www.rsm.nl/education/mba/international-full-time-mba/fees-and-finance/ : tuition for the 12-month International Full-time MBA starting January 2027 is EUR 70,000 (total; programme is 12 months)"
+   }
+  ],
+  "source_url": "https://www.eur.nl/en/education/practical-matters/registration/tuition-fee/tuition-fee-2027-2028",
+  "basis_note": "EUR institutional fees 2027-2028 (non-EEA); RSM MBA programme fee",
+  "unassigned_reason": "RASL dual degree, Genomics in Society research master (faculty not confirmed; Erasmus MC research master rate EUR 24,500 not confirmed to apply), MSc Marketing (ambiguous: ESE Economics & Business EUR 22,800 vs RSM EUR 28,000), Urban Governance (IHS programme page shows no fee), and joint/Erasmus Mundus programmes EMLE, IMARC, Mundus Public Policy are not on the EUR fee page.",
+  "confidence": "medium"
+ }
+]

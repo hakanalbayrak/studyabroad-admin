@@ -1,0 +1,353 @@
+[
+ {
+  "id": 368,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 43131,
+    "fee": 24600,
+    "basis": "https://www.qub.ac.uk/courses/undergraduate/archaeology-ba-v402/"
+   },
+   {
+    "program_id": 43166,
+    "fee": 24600,
+    "basis": "https://www.qub.ac.uk/courses/undergraduate/drama-ba-w400/"
+   },
+   {
+    "program_id": 43178,
+    "fee": 24600,
+    "basis": "https://www.qub.ac.uk/courses/undergraduate/film-theatre-making-ba-ww65/"
+   },
+   {
+    "program_id": 43179,
+    "fee": 24600,
+    "basis": "https://www.qub.ac.uk/courses/undergraduate/film-studies-production-ba-w600/"
+   },
+   {
+    "program_id": 43130,
+    "fee": 28500,
+    "basis": "https://www.qub.ac.uk/courses/undergraduate/archaeologypalaeoecology-bsc-v400/"
+   },
+   {
+    "program_id": 43135,
+    "fee": 28500,
+    "basis": "https://www.qub.ac.uk/courses/undergraduate/biochemistry-bsc-c700/"
+   },
+   {
+    "program_id": 43134,
+    "fee": 28500,
+    "basis": "https://www.qub.ac.uk/courses/undergraduate/biochemistry-bsc-c704/"
+   },
+   {
+    "program_id": 43180,
+    "fee": 24600,
+    "basis": "https://www.qub.ac.uk/courses/undergraduate/finance-year-industry-bsc-n300/"
+   },
+   {
+    "program_id": 43186,
+    "fee": 24600,
+    "basis": "https://www.qub.ac.uk/courses/undergraduate/games-technologies-bsc-g455/"
+   },
+   {
+    "program_id": 43213,
+    "fee": 28500,
+    "basis": "https://www.qub.ac.uk/courses/undergraduate/microbiology-bsc-c500/"
+   },
+   {
+    "program_id": 43212,
+    "fee": 28500,
+    "basis": "https://www.qub.ac.uk/courses/undergraduate/microbiology-bsc-c504/"
+   },
+   {
+    "program_id": 43215,
+    "fee": 28500,
+    "basis": "https://www.qub.ac.uk/courses/undergraduate/midwifery-bsc-b720/"
+   },
+   {
+    "program_id": 43235,
+    "fee": 28500,
+    "basis": "https://www.qub.ac.uk/courses/undergraduate/professional-nursing-adult-nursing-bsc-b740/"
+   },
+   {
+    "program_id": 43236,
+    "fee": 28500,
+    "basis": "https://www.qub.ac.uk/courses/undergraduate/professional-nursing-children-young-people-bsc-b730/"
+   },
+   {
+    "program_id": 43237,
+    "fee": 28500,
+    "basis": "https://www.qub.ac.uk/courses/undergraduate/professional-nursing-mental-health-nursing-bsc-b760/"
+   },
+   {
+    "program_id": 43239,
+    "fee": 28500,
+    "basis": "https://www.qub.ac.uk/courses/undergraduate/professional-nursing-learning-disabilities-nursing-bsc-b761/"
+   },
+   {
+    "program_id": 43254,
+    "fee": 28500,
+    "basis": "https://www.qub.ac.uk/courses/undergraduate/zoology-bsc-c300/"
+   },
+   {
+    "program_id": 43253,
+    "fee": 28500,
+    "basis": "https://www.qub.ac.uk/courses/undergraduate/zoology-bsc-c301/"
+   },
+   {
+    "program_id": 43181,
+    "fee": 24600,
+    "basis": "https://www.qub.ac.uk/courses/undergraduate/european-planning-mplan-k490/"
+   },
+   {
+    "program_id": 43214,
+    "fee": 28500,
+    "basis": "https://www.qub.ac.uk/courses/undergraduate/microbiology-msci-c502/"
+   },
+   {
+    "program_id": 43255,
+    "fee": 28500,
+    "basis": "https://www.qub.ac.uk/courses/undergraduate/zoology-msci-c302/"
+   },
+   {
+    "program_id": 43272,
+    "fee": 24400,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/criminology-criminal-justice-llm/"
+   },
+   {
+    "program_id": 43288,
+    "fee": 24400,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/international-commercial-business-law-llm/"
+   },
+   {
+    "program_id": 43289,
+    "fee": 24400,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/international-human-rights-law-llm/"
+   },
+   {
+    "program_id": 43292,
+    "fee": 24400,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/law-technology-llm/"
+   },
+   {
+    "program_id": 43269,
+    "fee": 24400,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/conflict-transformation-social-justice-ma/"
+   },
+   {
+    "program_id": 43277,
+    "fee": 24400,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/film-ma/"
+   },
+   {
+    "program_id": 43282,
+    "fee": 24400,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/geopolitics-ma/"
+   },
+   {
+    "program_id": 43283,
+    "fee": 24400,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/history-ma/"
+   },
+   {
+    "program_id": 43291,
+    "fee": 24400,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/international-relations-ma/"
+   },
+   {
+    "program_id": 43290,
+    "fee": 24400,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/interpreting-ma/"
+   },
+   {
+    "program_id": 43295,
+    "fee": 24400,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/linguistics-ma/"
+   },
+   {
+    "program_id": 43298,
+    "fee": 24400,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/media-broadcast-production-ma/"
+   },
+   {
+    "program_id": 43301,
+    "fee": 24400,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/politics-ma/"
+   },
+   {
+    "program_id": 43303,
+    "fee": 24400,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/public-history-ma/"
+   },
+   {
+    "program_id": 43308,
+    "fee": 24400,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/translation-ma/"
+   },
+   {
+    "program_id": 43309,
+    "fee": 24400,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/violence-terrorism-security-ma/"
+   },
+   {
+    "program_id": 43263,
+    "fee": 25000,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/master-business-administration-mba/"
+   },
+   {
+    "program_id": 43276,
+    "fee": 24400,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/education-studies-med/"
+   },
+   {
+    "program_id": 43285,
+    "fee": 24400,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/inclusion-special-educational-needs-med/"
+   },
+   {
+    "program_id": 43302,
+    "fee": 24400,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/public-health-mph/"
+   },
+   {
+    "program_id": 43257,
+    "fee": 27800,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/accounting-finance-analytics-msc/"
+   },
+   {
+    "program_id": 43258,
+    "fee": 27800,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/ai-business-msc/"
+   },
+   {
+    "program_id": 43259,
+    "fee": 29000,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/applied-developmental-psychology-msc/"
+   },
+   {
+    "program_id": 43264,
+    "fee": 27800,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/business-analytics-msc/"
+   },
+   {
+    "program_id": 43265,
+    "fee": 24400,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/childrens-rights-msc/"
+   },
+   {
+    "program_id": 43266,
+    "fee": 24400,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/city-planning-design-msc/"
+   },
+   {
+    "program_id": 43267,
+    "fee": 29000,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/climate-change-msc/"
+   },
+   {
+    "program_id": 43268,
+    "fee": 29000,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/clinical-health-psychology-msc/"
+   },
+   {
+    "program_id": 43271,
+    "fee": 24400,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/construction-project-management-msc/"
+   },
+   {
+    "program_id": 43273,
+    "fee": 27800,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/digital-business-msc/"
+   },
+   {
+    "program_id": 43274,
+    "fee": 27800,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/digital-marketing-analytics-msc/"
+   },
+   {
+    "program_id": 43275,
+    "fee": 24400,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/educational-leadership-msc/"
+   },
+   {
+    "program_id": 43278,
+    "fee": 27800,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/finance-msc/"
+   },
+   {
+    "program_id": 43279,
+    "fee": 27800,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/finance-trading-msc/"
+   },
+   {
+    "program_id": 43280,
+    "fee": 27800,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/financial-analytics-msc/"
+   },
+   {
+    "program_id": 43281,
+    "fee": 27800,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/financial-risk-management-msc/"
+   },
+   {
+    "program_id": 43284,
+    "fee": 27800,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/human-resource-management-msc/"
+   },
+   {
+    "program_id": 43287,
+    "fee": 27800,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/international-business-msc/"
+   },
+   {
+    "program_id": 43294,
+    "fee": 24400,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/leadership-sustainable-development-msc/"
+   },
+   {
+    "program_id": 43296,
+    "fee": 27800,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/management-msc/"
+   },
+   {
+    "program_id": 43297,
+    "fee": 27800,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/marketing-msc/"
+   },
+   {
+    "program_id": 43299,
+    "fee": 24400,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/planning-development-msc/"
+   },
+   {
+    "program_id": 43300,
+    "fee": 29000,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/psychological-science-msc/"
+   },
+   {
+    "program_id": 43304,
+    "fee": 24400,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/sociology-global-inequality-msc/"
+   },
+   {
+    "program_id": 43306,
+    "fee": 27800,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/technology-management-msc/"
+   },
+   {
+    "program_id": 43310,
+    "fee": 24400,
+    "basis": "https://www.qub.ac.uk/courses/postgraduate-taught/youth-justice-msc/"
+   }
+  ],
+  "source_url": "https://www.qub.ac.uk/courses/",
+  "basis_note": "International tuition fee from each QUB course page (2027/28 entry; undergraduate per year, 1-year full-time masters). MBA at list price 25,000 (scholarship discount not deducted).",
+  "unassigned_reason": "No matching QUB course for: BA Broadcast Production, LLM Intellectual Property Law, MA Arts Management, MSc Autism Spectrum Disorders, MSc Software Development, MSc TESOL and Applied Linguistics. Two-year full-time programmes (MBA with Internship, MSc Construction and Project Management with Industrial Internship, MLaw) left out because the page fee is not stated as annual or total.",
+  "confidence": "high"
+ }
+]

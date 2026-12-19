@@ -1,0 +1,88 @@
+[
+ {
+  "id": 577,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 54395,
+    "fee": 31515,
+    "basis": "https://www.gla.ac.uk/postgraduate/taught/applied-neuropsychology/ (Tuition fees for 2027-28, MSc full-time, International & EU; 12 months)"
+   },
+   {
+    "program_id": 54396,
+    "fee": 31515,
+    "basis": "https://www.gla.ac.uk/postgraduate/taught/cardiovascular-metabolic-disease/ (Tuition fees for 2027-28, MSc full-time, International & EU; 12 months)"
+   },
+   {
+    "program_id": 54399,
+    "fee": 31515,
+    "basis": "https://www.gla.ac.uk/postgraduate/taught/medical-genetics-genomics/ (Tuition fees for 2027-28, MSc full-time, International & EU; 12 months)"
+   },
+   {
+    "program_id": 54414,
+    "fee": 33708,
+    "basis": "https://www.gla.ac.uk/postgraduate/taught/cancer-research-with-specialism/ (Tuition fees for 2027-28, MSc full-time, International & EU; 12 months)"
+   },
+   {
+    "program_id": 54413,
+    "fee": 33708,
+    "basis": "https://www.gla.ac.uk/postgraduate/taught/cancer-research-precision-oncology/ (Tuition fees for 2027-28, MSc full-time, International & EU; 12 months)"
+   },
+   {
+    "program_id": 54431,
+    "fee": 27390,
+    "basis": "https://www.gla.ac.uk/postgraduate/taught/ecology-environmental-monitoring/ (Tuition fees for 2027-28, MSc full-time, International & EU; 12 months)"
+   },
+   {
+    "program_id": 54442,
+    "fee": 31515,
+    "basis": "https://www.gla.ac.uk/postgraduate/taught/infectiousdiseasesantimicrobialresistance/ (Tuition fees for 2027-28, MSc full-time, International & EU; 12 months)"
+   },
+   {
+    "program_id": 54451,
+    "fee": 31515,
+    "basis": "https://www.gla.ac.uk/postgraduate/taught/geoinformation-technology-cartography/ (Tuition fees for 2027-28, MSc full-time, International & EU; 12 months)"
+   },
+   {
+    "program_id": 54461,
+    "fee": 31515,
+    "basis": "https://www.gla.ac.uk/postgraduate/taught/immunologyinflammatorydisease/ (Tuition fees for 2027-28, MSc full-time, International & EU; 12 months)"
+   },
+   {
+    "program_id": 54464,
+    "fee": 31515,
+    "basis": "https://www.gla.ac.uk/postgraduate/taught/infectionbiologywithspecialisms/ (Tuition fees for 2027-28, MSc full-time, International & EU; 12 months)"
+   },
+   {
+    "program_id": 54463,
+    "fee": 31515,
+    "basis": "https://www.gla.ac.uk/postgraduate/taught/infectionbiologywithspecialisms/ (Tuition fees for 2027-28, MSc full-time, International & EU; 12 months)"
+   },
+   {
+    "program_id": 54481,
+    "fee": 34815,
+    "basis": "https://www.gla.ac.uk/postgraduate/taught/medtech-innovation/ (Tuition fees for 2027-28, MSc full-time, International & EU; 12 months)"
+   },
+   {
+    "program_id": 54489,
+    "fee": 31515,
+    "basis": "https://www.gla.ac.uk/postgraduate/taught/precision-medicine/ (Tuition fees for 2027-28, MSc full-time, International & EU; 12 months)"
+   },
+   {
+    "program_id": 54505,
+    "fee": 27390,
+    "basis": "https://www.gla.ac.uk/postgraduate/taught/tourism-heritage/ (Tuition fees for 2027-28, MSc full-time, International & EU; 12 months)"
+   }
+  ],
+  "source_url": "https://www.gla.ac.uk/postgraduate/taught/",
+  "basis_note": "International & EU full-time MSc tuition fee 2027-28 from each programme page (12-month programmes)",
+  "unassigned_reason": "",
+  "confidence": "high"
+ }
+]

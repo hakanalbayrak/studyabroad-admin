@@ -1,0 +1,66 @@
+[
+ {
+  "id": 443,
+  "year": "2026/27",
+  "currency": "USD",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [
+   {
+    "level": "bachelor",
+    "regex": "^BS (Accounting|Distribution|Economics|Entrepreneurship|Finance|Human Resource Management|Information Systems|Management|Marketing)$",
+    "fee": 32970,
+    "basis": "Collat School of Business international UG $1,099/semester hour x 30 (official COA load: 15 credit hours fall + spring)"
+   },
+   {
+    "level": "bachelor",
+    "regex": "^BS Engineering|^BS (Biomedical Sciences|Health Care Management|Medical Laboratory Science|Nutrition Sciences|Public Health)$",
+    "fee": 37920,
+    "basis": "Engineering / Health Professions / Nursing / Public Health international UG $1,264/semester hour x 30 (15 hrs fall + spring per official COA)"
+   },
+   {
+    "level": "bachelor",
+    "regex": "^(?!.*Disability Studies)(BA |BFA |BGS |BSSW |Music Pre|BS (Biology|Chemistry|Community Health|Criminal Justice|Digital Forensics|Early Childhood|Elementary|eSports|Genetics|Kinesiology|Mathematics|Medical Sociology|Natural Science|Physics|Pre-|Psychology|Secondary Education))",
+    "fee": 32490,
+    "basis": "Arts and Sciences / Education / Joint Health Sciences international UG $1,083/semester hour x 30; matches official COA international tuition & fees $32,490 (15 credit hours fall + spring)"
+   },
+   {
+    "level": "master",
+    "regex": "^MBA ",
+    "fee": 24408,
+    "basis": "Collat School of Business international graduate $1,356/semester hour x 18 (catalogue full-time = 9 semester hours per semester; fall + spring)"
+   },
+   {
+    "level": "master",
+    "regex": "^MPH ",
+    "fee": 24732,
+    "basis": "School of Public Health international graduate $1,374/semester hour x 18 (9 hrs full-time x fall + spring)"
+   },
+   {
+    "level": "master",
+    "regex": "^MS (Civil|Electrical|Materials|Mechanical) .*Engineering|^MS Artificial Intelligence in Medicine|^MS Healthcare Innovation|^MS Biotechnology",
+    "fee": 30312,
+    "basis": "Engineering / Medicine / Health Professions international graduate $1,684/semester hour x 18 (9 hrs full-time x fall + spring)"
+   },
+   {
+    "level": "master",
+    "regex": "^MPA |^MS Artificial Intelligence \\(Data Science\\)|^MS Computer Science|^MS Cyber Security|^MS Physics",
+    "fee": 24048,
+    "basis": "Arts and Sciences / Graduate School international graduate $1,336/semester hour x 18 (9 hrs full-time x fall + spring)"
+   },
+   {
+    "level": "master",
+    "regex": "^MS Multidisciplinary Biomedical Sciences",
+    "fee": 23166,
+    "basis": "Joint Health Sciences (catalogue: graduate/jointhealthscience/multidisciplinarybiomedicalscience) international graduate $1,287/semester hour x 18 (9 hrs full-time x fall + spring)"
+   }
+  ],
+  "explicit": [],
+  "source_url": "https://www.uab.edu/cost-aid/cost/detailed-tuition-fees",
+  "basis_note": "International per-semester-hour tuition 2026-27 annualised: UG x30 (official COA https://www.uab.edu/admissions/cost/estimated-costs: 15 credit hours fall + spring, international tuition & fees $32,490 = 30 x $1,083); graduate x18 (graduate catalogue https://catalog.uab.edu/graduate/enrollment/: full-time = at least 9 semester hours per semester; fall + spring)",
+  "unassigned_reason": "School unclear or shared: BS Disability Studies and Rehabilitation Science, MS Global Health (joint Medicine/Public Health)",
+  "confidence": "medium"
+ }
+]

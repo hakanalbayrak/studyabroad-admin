@@ -1,0 +1,14 @@
+[{"id": 440, "year": "2026/27", "currency": "USD",
+ "level_default": {"bachelor": null, "master": null},
+ "rules": [
+  {"level": "master", "regex": "^L\\.?L\\.?M", "fee": 66480, "basis": "LLM $2,770/credit x 24 credits (LLM pages: 24 credits required, one academic year full-time; F-1 students must be full-time) = total for a one-year programme"},
+  {"level": "master", "regex": "Mental Health Counseling", "fee": 43800, "basis": "MS Mental Health Counseling $1,460/credit, stated full-time 15 credits/semester x 2 semesters = 30 credits"},
+  {"level": "master", "regex": "^M\\.H\\.A\\. Health Administration$", "fee": 36480, "basis": "Master of Healthcare Administration $1,520/credit x 24 (Sawyer full-time stated as 12-15 credits/semester; minimum 12 x fall + spring)"},
+  {"level": "master", "regex": "^M\\.P\\.A\\. Public Administration$", "fee": 24000, "basis": "MPA (incoming students Fall 2026) $1,000/credit x 24 (Sawyer full-time 12-15 credits/semester; minimum 12 x fall + spring)"},
+  {"level": "master", "regex": "^M\\.B\\.A\\. Business Administration$|^M\\.B\\.A\\. Business Analytics \\(M\\.S\\.B\\.A\\.\\)/Business Administration|^M\\.S\\.A\\. (Business Administration \\(M\\.B\\.A\\.\\)/Accounting|Business Analytics \\(M\\.S\\.B\\.A\\.\\)/Accounting|Master of Science in Accounting)$|^M\\.S\\.B\\.A\\. Business Analytics$|^M\\.S\\.F\\. |^M\\.S\\.M\\. ", "fee": 47280, "basis": "Sawyer MBA / MS Accounting, Business Analytics, Finance, Marketing and their listed duals $1,970/credit x 24 (stated full-time 12-15 credits/semester; minimum 12 x fall + spring)"}
+ ],
+ "explicit": [],
+ "source_url": "https://www.suffolk.edu/about/directory/student-account-services/tuition-fees/tuition-rates-2026-27",
+ "basis_note": "Suffolk 2026-27 graduate per-credit tuition (same for international students) annualised at the full-time load stated on the official rates page (Sawyer: 'Full-time: 12-15 credits/semester' -> lower bound 24 credits/yr; MHC: 15 credits/semester); LLM = 24-credit one-year total; mandatory fees excluded",
+ "unassigned_reason": "College of Arts & Sciences masters (Applied Politics, Global Public Policy, Crime and Justice Studies, MPA/MAAP and MPA/MAGPP duals) and the MBA/MHA and MSBA/MHA duals are per credit with no stated full-time load; 'MS Accounting Essentials' not on the rates page",
+ "confidence": "medium"}]

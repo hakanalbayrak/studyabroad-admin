@@ -1,0 +1,12 @@
+[{"id": 98, "year": "2026/27", "currency": "USD",
+ "level_default": {"bachelor": null, "master": null},
+ "rules": [],
+ "explicit": [
+  {"program_id": 53303, "fee": 58924, "basis": "Stage Management, BA is in the Sands College of Performing Arts (catalog.pace.edu); Sands School of Performing Arts full-time flat-rate tuition 2026-27 (tentative) 58,924 per year"},
+  {"program_id": 53317, "fee": 31140, "basis": "Seidenberg School MS degree programmes 1,730 per credit (2026-27 tentative) x 9 credits per semester (graduate full-time status, catalog.pace.edu student enrollment status) x 2 semesters"},
+  {"program_id": 53319, "fee": 29250, "basis": "Lubin School of Business MBA/MS programmes 1,625 per credit (2026-27 tentative) x 9 credits per semester (graduate full-time status) x 2 semesters"}
+ ],
+ "source_url": "https://catalog.pace.edu/graduate/general-university/tuition-fees/tentative-tuition-fees/tentative-tuition-fees.pdf",
+ "basis_note": "Pace University tentative tuition 2026-27 (Fall 2026/Spring 2027): undergraduate Sands flat rate per year; graduate per-credit rates by school annualised at the catalog's graduate full-time load of 9 credits per semester x 2 semesters. Tuition only; standard per-semester fees excluded.",
+ "unassigned_reason": "MS Economic Analysis and Data Science (Dyson): not listed by name in the fee schedule; it is unclear whether the Dyson general rate (1,625) or the 'Applied Quantitative Economics Analysis and Policy, MS' rate (1,500) applies.",
+ "confidence": "medium"}]

@@ -1,0 +1,213 @@
+[
+ {
+  "id": 572,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 52378,
+    "fee": 24100,
+    "basis": "https://www.strath.ac.uk/courses/undergraduate/journalismmediacommunicationlaw/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52430,
+    "fee": 24100,
+    "basis": "https://www.strath.ac.uk/courses/undergraduate/dataanalytics/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52433,
+    "fee": 31100,
+    "basis": "https://www.strath.ac.uk/courses/undergraduate/immunologymicrobiology/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52448,
+    "fee": 32100,
+    "basis": "https://www.strath.ac.uk/courses/undergraduate/prostheticsorthotics/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52453,
+    "fee": 26650,
+    "basis": "https://www.strath.ac.uk/courses/undergraduate/law/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52454,
+    "fee": 27550,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/constructionlaw/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52455,
+    "fee": 27550,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/criminaljusticepenalchange/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52456,
+    "fee": 27750,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/humanrightslaw/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52457,
+    "fee": 27550,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/internationalcommerciallaw/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52459,
+    "fee": 27550,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/lawtechnologyandinnovation/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52461,
+    "fee": 27550,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/architecturaldesigninternational/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52493,
+    "fee": 24950,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/appliedgenderstudies/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52494,
+    "fee": 28500,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/appliedstatisticsinfinanceoncampus/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52496,
+    "fee": 32800,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/architecturaldesignfortheconservationofbuiltheritage/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52498,
+    "fee": 24950,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/autismmsc/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52503,
+    "fee": 34800,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/cancertherapies/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52504,
+    "fee": 32600,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/chemistrywithartificialintelligence/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52507,
+    "fee": 24950,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/criminologysocialpolicy/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52518,
+    "fee": 27550,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/economicspolicyofenergyclimatechange/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52521,
+    "fee": 24950,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/educationstudiesmsc/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52529,
+    "fee": 24950,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/healthsocialpolicy/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52537,
+    "fee": 27550,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/internationalmaritimelaw/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52539,
+    "fee": 24950,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/internationalsocialwelfare/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52541,
+    "fee": 24950,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/literatureculturesociety/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52547,
+    "fee": 24950,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/mediacrimeviolence/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52548,
+    "fee": 34800,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/molecularmicrobiology/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52550,
+    "fee": 35800,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/neurosciencementalhealth/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52551,
+    "fee": 32800,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/offshorewindenergy/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52552,
+    "fee": 34800,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/pharmaceuticalanalysis/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52554,
+    "fee": 24950,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/politicalresearch/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52558,
+    "fee": 24950,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/publichealthsocialinnovation/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52561,
+    "fee": 32800,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/renewableenergydecarbonisationtechnologies/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52563,
+    "fee": 32800,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/shipoffshorestructures/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52566,
+    "fee": 24950,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/socialpolicyresearchmethods/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52568,
+    "fee": 27550,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/sportdataanalytics/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52573,
+    "fee": 32800,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/sustainabilityenvironmentalstudies/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52581,
+    "fee": 24950,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/tesolinterculturalcommunication/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52508,
+    "fee": 32100,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/msccybersecurity/ (International, 2027/28 tab)"
+   },
+   {
+    "program_id": 52564,
+    "fee": 34600,
+    "basis": "https://www.strath.ac.uk/courses/postgraduatetaught/shipoffshoretechnology/ (International; page shows only 2026/27 fee)"
+   }
+  ],
+  "source_url": "https://www.strath.ac.uk/courses/postgraduatetaught/",
+  "basis_note": "International full-time fee per academic year from each course page, 2027/28 tab (one course only shows 2026/27)",
+  "unassigned_reason": "",
+  "confidence": "high"
+ }
+]

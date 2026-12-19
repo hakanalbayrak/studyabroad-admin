@@ -1,0 +1,23 @@
+[
+ {
+  "id": 304,
+  "year": "2026/27",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 49578,
+    "fee": 19500,
+    "basis": "https://student.kedge.edu/programmes/finance/admission-funding : MSc Finance (tracks incl. 'Private Markets & Sustainable Finance', Paris) short track, 1 year, EUR 19,500"
+   }
+  ],
+  "source_url": "https://student.kedge.edu/programmes/finance/admission-funding",
+  "basis_note": "KEDGE MSc Finance tuition, one-year short track (same fee used earlier for MSc Corporate Finance)",
+  "unassigned_reason": "",
+  "confidence": "medium"
+ }
+]

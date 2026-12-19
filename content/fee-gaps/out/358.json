@@ -1,0 +1,493 @@
+[
+ {
+  "id": 358,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 50536,
+    "fee": 34670,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/architecture-ba ('\u00a334,670 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50535,
+    "fee": 27650,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/criminology-ba ('\u00a327,650 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50537,
+    "fee": 27650,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/economics-ba ('\u00a327,650 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 52268,
+    "fee": 29570,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/english-and-music-ba ('\u00a329,570 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50538,
+    "fee": 29570,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/geography-ba ('\u00a329,570 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50539,
+    "fee": 27650,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/history-ba ('\u00a327,650 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50542,
+    "fee": 27650,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/philosophy-ba ('\u00a327,650 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 52270,
+    "fee": 27650,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/philosophy-religion-and-ethics-ba ('\u00a327,650 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50543,
+    "fee": 27650,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/politics-and-philosophy-ba ('\u00a327,650 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50545,
+    "fee": 27650,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/politics-and-sociology-ba ('\u00a327,650 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50547,
+    "fee": 27650,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/sociology-ba ('\u00a327,650 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50548,
+    "fee": 34670,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/aerospace-engineering-beng ('\u00a334,670 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50549,
+    "fee": 34670,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/biomedical-engineering-beng ('\u00a334,670 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50550,
+    "fee": 34670,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/chemical-engineering-beng ('\u00a334,670 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50551,
+    "fee": 34670,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/civil-engineering-beng ('\u00a334,670 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50552,
+    "fee": 34670,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/computer-systems-engineering-beng ('\u00a334,670 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50553,
+    "fee": 34670,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/general-engineering-beng-hons ('\u00a334,670 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50554,
+    "fee": 34670,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/mechanical-engineering-beng ('\u00a334,670 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 52271,
+    "fee": 29570,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/music-bmus ('\u00a329,570 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50555,
+    "fee": 34670,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/biochemistry-bsc ('\u00a334,670 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50556,
+    "fee": 34670,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/biological-sciences-bsc ('\u00a334,670 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50557,
+    "fee": 34670,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/biomedical-science-bsc ('\u00a334,670 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50558,
+    "fee": 34670,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/chemistry-bsc ('\u00a334,670 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50559,
+    "fee": 34670,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-bsc ('\u00a334,670 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50560,
+    "fee": 29570,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/data-science-bsc ('\u00a329,570 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50561,
+    "fee": 27650,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/economics-bsc ('\u00a327,650 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50562,
+    "fee": 27650,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/economics-finance-bsc ('\u00a327,650 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50564,
+    "fee": 29570,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/environmental-science-bsc ('\u00a329,570 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50565,
+    "fee": 32340,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/financial-mathematics-bsc ('\u00a332,340 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50566,
+    "fee": 29570,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/geography-bsc ('\u00a329,570 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50567,
+    "fee": 32340,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/mathematics-bsc ('\u00a332,340 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50569,
+    "fee": 32340,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/mathematics-and-philosophy-bsc ('\u00a332,340 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50570,
+    "fee": 34670,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/physics-bsc ('\u00a334,670 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50571,
+    "fee": 34670,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/psychology-bsc ('\u00a334,670 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50572,
+    "fee": 34670,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/theoretical-physics-bsc ('\u00a334,670 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 52269,
+    "fee": 34670,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/zoology-bsc ('\u00a334,670 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50573,
+    "fee": 29570,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/law-llb ('\u00a329,570 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50574,
+    "fee": 27650,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/law-and-criminology-llb ('\u00a327,650 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50575,
+    "fee": 34670,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/biochemistry-mbiolsci ('\u00a334,670 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50576,
+    "fee": 34670,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/biological-sciences-mbiolsci ('\u00a334,670 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50577,
+    "fee": 34670,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/chemistry-mchem ('\u00a334,670 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50579,
+    "fee": 34670,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-mcomp ('\u00a334,670 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50581,
+    "fee": 29570,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/landscape-architecture-mla ('\u00a329,570 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50582,
+    "fee": 32340,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/mathematics-mmath ('\u00a332,340 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50585,
+    "fee": 34670,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/physics-mphys ('\u00a334,670 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50586,
+    "fee": 34670,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/physics-and-astrophysics-mphys ('\u00a334,670 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50587,
+    "fee": 34670,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/theoretical-physics-mphys ('\u00a334,670 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 52273,
+    "fee": 34670,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/orthoptics-bmedsci ('\u00a334,670 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 52275,
+    "fee": 34550,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/electronic-and-electrical-engineering-msceng ('\u00a334,550 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52274,
+    "fee": 29145,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/llm-international-law-and-global-justice-llm ('\u00a329,145 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52279,
+    "fee": 27655,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/cognitive-science-and-philosophy-ai-ma ('\u00a327,655 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52276,
+    "fee": 32155,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/cultural-heritage-ma ('\u00a332,155 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52277,
+    "fee": 27655,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/education-ma ('\u00a327,655 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52280,
+    "fee": 28425,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/history-ma ('\u00a328,425 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52281,
+    "fee": 29145,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/international-journalism-ma ('\u00a329,145 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52282,
+    "fee": 32155,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/journalism-ma ('\u00a332,155 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52285,
+    "fee": 30650,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/musicology-ma ('\u00a330,650 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52286,
+    "fee": 27655,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/politics-and-media-east-asia-ma ('\u00a327,655 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52287,
+    "fee": 28425,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/politics-governance-and-public-policy-ma ('\u00a328,425 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52288,
+    "fee": 27655,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/psychology-and-education-ma ('\u00a327,655 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52290,
+    "fee": 30650,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/psychology-music-ma ('\u00a330,650 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52293,
+    "fee": 34550,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/aerospace-engineering-msc ('\u00a334,550 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52292,
+    "fee": 32155,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/astrophysics-msc ('\u00a332,155 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52294,
+    "fee": 34550,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/biomedical-engineering-msc ('\u00a334,550 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52296,
+    "fee": 36055,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/business-analytics-msc ('\u00a336,055 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52297,
+    "fee": 36055,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/cognitive-and-computational-neuroscience-msc ('\u00a336,055 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52295,
+    "fee": 36055,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/cognitive-neuroscience-and-human-neuroimaging-msc ('\u00a336,055 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52299,
+    "fee": 32155,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/digital-marketing-msc ('\u00a332,155 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52300,
+    "fee": 30650,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/east-asian-business-msc ('\u00a330,650 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52302,
+    "fee": 34550,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/finance-msc ('\u00a334,550 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52301,
+    "fee": 37630,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/finance-and-accounting-msc ('\u00a337,630 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52303,
+    "fee": 32155,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/information-management-msc ('\u00a332,155 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52304,
+    "fee": 32155,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/information-systems-msc ('\u00a332,155 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52305,
+    "fee": 34550,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/management-msc ('\u00a334,550 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52306,
+    "fee": 34550,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/pharmaceutical-engineering-msc ('\u00a334,550 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52307,
+    "fee": 34550,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/psychological-research-methods-msc ('\u00a334,550 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52308,
+    "fee": 28425,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/psychology-and-education-conversion-msc ('\u00a328,425 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52309,
+    "fee": 28425,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/real-estate-msc ('\u00a328,425 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52310,
+    "fee": 34550,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/robotics-msc ('\u00a334,550 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52312,
+    "fee": 36055,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/strategic-marketing-and-branding-msc ('\u00a336,055 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52313,
+    "fee": 29145,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/urban-and-regional-planning-msc ('\u00a329,145 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52311,
+    "fee": 29145,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/urban-design-and-planning-msc ('\u00a329,145 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52315,
+    "fee": 34550,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/process-safety-and-loss-prevention-msceng ('\u00a334,550 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 50533,
+    "fee": 27650,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/accounting-and-financial-management-and-economics-ba ('\u00a327,650 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50534,
+    "fee": 27650,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/business-management-and-economics-ba ('\u00a327,650 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50541,
+    "fee": 27650,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/politics-and-international-relations-ba ('\u00a327,650 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50544,
+    "fee": 27650,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/philosophy-politics-and-economics-ba ('\u00a327,650 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50546,
+    "fee": 27650,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/social-sciences-ba ('\u00a327,650 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50578,
+    "fee": 34670,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/biomedical-science-mbiomedsci ('\u00a334,670 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 50584,
+    "fee": 27650,
+    "basis": "course page https://sheffield.ac.uk/undergraduate/courses/2027/urban-planning-mplanug ('\u00a327,650 Overseas students 2027-28 tuition fee for year one')"
+   },
+   {
+    "program_id": 52272,
+    "fee": 34550,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/biological-and-bioprocess-engineering-msc ('\u00a334,550 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52284,
+    "fee": 30650,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/music-performance-studies-ma ('\u00a330,650 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52291,
+    "fee": 37630,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/mba-master-business-administration-mba ('\u00a337,630 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52316,
+    "fee": 34550,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/sustainability-and-energy-engineering-msc ('\u00a334,550 Overseas students 2027-28 tuition fee')"
+   },
+   {
+    "program_id": 52317,
+    "fee": 28425,
+    "basis": "course page https://sheffield.ac.uk/postgraduate/taught/courses/2027/translation-and-intercultural-studies-ma ('\u00a328,425 Overseas students 2027-28 tuition fee')"
+   }
+  ],
+  "source_url": "https://sheffield.ac.uk/undergraduate/courses/2027",
+  "basis_note": "overseas tuition fee for 2027-28 entry as shown on each course page (UG: year one, fixed for the course; PG: full-time course fee)",
+  "unassigned_reason": "No 2027 course page found for BA International Business Management with Study Abroad, BSc/MMath Mathematics & Statistics, MEng Architectural Engineering, MA English Literature (Creative Writing), MA Language and Linguistics, MA TESOL (only 'Applied Linguistics and TESOL' exists), Polymers and Composites MSc(Eng); BSc Education and Psychology and MSc Drug Discovery Science pages show no fee figure. Name-variant matches used: 'with Economics' -> '... and Economics' BA pages, BA International Relations and Politics -> Politics and International Relations BA, BA Social Science -> Social Sciences BA, MBiolSci Biomedical Science -> Biomedical Science MBiomedSci, Translation Studies and Intercultural Studies -> Translation and Intercultural Studies MA, MA Music Performance Studies (piano) -> Music Performance Studies MA.",
+  "confidence": "high"
+ }
+]

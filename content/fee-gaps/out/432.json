@@ -1,0 +1,328 @@
+[
+ {
+  "id": 432,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 42190,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/architecture-ba-hons-k100/"
+   },
+   {
+    "program_id": 42188,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/architecture-placement-year-ba-hons-k101/"
+   },
+   {
+    "program_id": 42189,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/architecture-study-abroad-ba-hons-k102/"
+   },
+   {
+    "program_id": 42231,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/criminology-ba-hons-m930/"
+   },
+   {
+    "program_id": 42226,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/criminology-placement-year-ba-hons-m931/"
+   },
+   {
+    "program_id": 42227,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/criminology-study-abroad-ba-hons-m932/"
+   },
+   {
+    "program_id": 42241,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/design-ba-hons-w281/"
+   },
+   {
+    "program_id": 42239,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/design-placement-year-ba-hons-w282/"
+   },
+   {
+    "program_id": 42240,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/design-study-abroad-ba-hons-w283/"
+   },
+   {
+    "program_id": 42284,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/film-and-creative-writing-ba-hons-pw38/"
+   },
+   {
+    "program_id": 42282,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/film-and-creative-writing-placement-year-ba-hons-pw39/"
+   },
+   {
+    "program_id": 42283,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/film-and-creative-writing-study-abroad-ba-hons-pw40/"
+   },
+   {
+    "program_id": 42290,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/film-studies-ba-hons-p303/"
+   },
+   {
+    "program_id": 42288,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/film-studies-placement-year-ba-hons-p304/"
+   },
+   {
+    "program_id": 42289,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/film-studies-study-abroad-ba-hons-p305/"
+   },
+   {
+    "program_id": 42293,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/film-media-and-cultural-studies-ba-hons-pl36/"
+   },
+   {
+    "program_id": 42291,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/film-media-and-cultural-studies-placement-year-ba-hons-pl37/"
+   },
+   {
+    "program_id": 42292,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/film-media-and-cultural-studies-study-abroad-ba-hons-pl38/"
+   },
+   {
+    "program_id": 42298,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-ba-hons-w100/"
+   },
+   {
+    "program_id": 42296,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-placement-year-ba-hons-w101/"
+   },
+   {
+    "program_id": 42297,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/fine-art-study-abroad-ba-hons-w102/"
+   },
+   {
+    "program_id": 42303,
+    "fee": 31700,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/geography-ba-hons-l700/"
+   },
+   {
+    "program_id": 42299,
+    "fee": 31700,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/geography-placement-year-ba-hons-l704/"
+   },
+   {
+    "program_id": 42300,
+    "fee": 31700,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/geography-study-abroad-ba-hons-l705/"
+   },
+   {
+    "program_id": 42323,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/international-relations-ba-hons-6t99/"
+   },
+   {
+    "program_id": 42321,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/international-relations-placement-year-ba-hons-6t91/"
+   },
+   {
+    "program_id": 42322,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/international-relations-study-abroad-ba-hons-6t92/"
+   },
+   {
+    "program_id": 42434,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/theatre-and-performing-ba-hons-w440/"
+   },
+   {
+    "program_id": 42432,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/theatre-and-performing-placement-year-ba-hons-w441/"
+   },
+   {
+    "program_id": 42433,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/theatre-and-performing-study-abroad-ba-hons-w442/"
+   },
+   {
+    "program_id": 42187,
+    "fee": 27100,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/advertising-and-digital-marketing-bsc-hons-n501/"
+   },
+   {
+    "program_id": 42185,
+    "fee": 27100,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/advertising-and-digital-marketing-industry-bsc-hons-n511/"
+   },
+   {
+    "program_id": 42186,
+    "fee": 27100,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/advertising-and-digital-marketing-study-abroad-bsc-hons-n512/"
+   },
+   {
+    "program_id": 42193,
+    "fee": 31700,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/biochemistry-bsc-hons-c700/"
+   },
+   {
+    "program_id": 42191,
+    "fee": 31700,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/biochemistry-placement-year-bsc-hons-c707/"
+   },
+   {
+    "program_id": 42192,
+    "fee": 31700,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/biochemistry-study-abroad-bsc-hons-c710/"
+   },
+   {
+    "program_id": 42234,
+    "fee": 31700,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/cyber-security-bsc-hons-i900/"
+   },
+   {
+    "program_id": 42232,
+    "fee": 31700,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/cyber-security-study-abroad-bsc-hons-i901/"
+   },
+   {
+    "program_id": 42304,
+    "fee": 31700,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/geography-bsc-hons-f800/"
+   },
+   {
+    "program_id": 42347,
+    "fee": 27100,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-bsc-hons-n500/"
+   },
+   {
+    "program_id": 42340,
+    "fee": 27100,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-industry-bsc-hons-n505/"
+   },
+   {
+    "program_id": 42339,
+    "fee": 27100,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-study-abroad-bsc-hons-n502/"
+   },
+   {
+    "program_id": 42343,
+    "fee": 26700,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-and-design-bsc-hons-nw52/"
+   },
+   {
+    "program_id": 42341,
+    "fee": 26700,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-and-design-industry-bsc-hons-nw53/"
+   },
+   {
+    "program_id": 42342,
+    "fee": 26700,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/marketing-and-design-study-abroad-bsc-hons-nw54/"
+   },
+   {
+    "program_id": 42379,
+    "fee": 31700,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/neuroscience-bsc-hons-b140/"
+   },
+   {
+    "program_id": 42378,
+    "fee": 31700,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/neuroscience-placement-year-bsc-hons-b142/"
+   },
+   {
+    "program_id": 42377,
+    "fee": 31700,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/neuroscience-study-abroad-bsc-hons-b143/"
+   },
+   {
+    "program_id": 42389,
+    "fee": 31700,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/pharmacology-bsc-hons-b210/"
+   },
+   {
+    "program_id": 42388,
+    "fee": 31700,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/pharmacology-placement-year-bsc-hons-b211/"
+   },
+   {
+    "program_id": 42387,
+    "fee": 31700,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/pharmacology-study-abroad-bsc-hons-b212/"
+   },
+   {
+    "program_id": 42332,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/law-llb-hons-m100/"
+   },
+   {
+    "program_id": 42328,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/law-clinical-learning-llb-hons-m103/"
+   },
+   {
+    "program_id": 42329,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/law-placement-year-llb-hons-m104/"
+   },
+   {
+    "program_id": 42333,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/law-with-criminology-llb-hons-mm12/"
+   },
+   {
+    "program_id": 42330,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/law-with-criminology-placement-year-llb-hons-mm14/"
+   },
+   {
+    "program_id": 42331,
+    "fee": 26300,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/law-with-criminology-study-abroad-llb-hons-mm15/"
+   },
+   {
+    "program_id": 42194,
+    "fee": 31700,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/biochemistry-msci-hons-c706/"
+   },
+   {
+    "program_id": 42233,
+    "fee": 31700,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/cyber-security-with-industrial-experience-msci-hons-i902/"
+   },
+   {
+    "program_id": 42305,
+    "fee": 31700,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/geography-msci-hons-4r61/"
+   },
+   {
+    "program_id": 42380,
+    "fee": 31700,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/neuroscience-msci-hons-b141/"
+   },
+   {
+    "program_id": 42390,
+    "fee": 31700,
+    "basis": "https://www.lancaster.ac.uk/study/undergraduate/courses/pharmacology-msci-hons-b213/"
+   }
+  ],
+  "source_url": "https://www.lancaster.ac.uk/study/undergraduate/courses/",
+  "basis_note": "International undergraduate tuition fee per year for 2027/28 from each Lancaster course page (placement/study-abroad variants show the same annual fee; the reduced placement/abroad-year charge is not used)",
+  "unassigned_reason": "",
+  "confidence": "high"
+ }
+]

@@ -1,0 +1,113 @@
+[
+ {
+  "id": 562,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 50960,
+    "fee": 19000,
+    "basis": "Postgraduate fees page, 'Postgraduate, International, full-time fee (2027/28)' GBP 19,000 course list (course named)"
+   },
+   {
+    "program_id": 50961,
+    "fee": 19000,
+    "basis": "Postgraduate fees page, 'Postgraduate, International, full-time fee (2027/28)' GBP 19,000 course list (course named)"
+   },
+   {
+    "program_id": 50962,
+    "fee": 19000,
+    "basis": "Postgraduate fees page, 'Postgraduate, International, full-time fee (2027/28)' GBP 19,000 course list (course named)"
+   },
+   {
+    "program_id": 50963,
+    "fee": 19000,
+    "basis": "Postgraduate fees page, 'Postgraduate, International, full-time fee (2027/28)' GBP 19,000 course list (course named)"
+   },
+   {
+    "program_id": 50964,
+    "fee": 19000,
+    "basis": "Postgraduate fees page, 'Postgraduate, International, full-time fee (2027/28)' GBP 19,000 course list (course named)"
+   },
+   {
+    "program_id": 50965,
+    "fee": 19000,
+    "basis": "Postgraduate fees page, 'Postgraduate, International, full-time fee (2027/28)' GBP 19,000 course list (course named)"
+   },
+   {
+    "program_id": 50967,
+    "fee": 19000,
+    "basis": "Postgraduate fees page, 'Postgraduate, International, full-time fee (2027/28)' GBP 19,000 course list (course named)"
+   },
+   {
+    "program_id": 50968,
+    "fee": 19000,
+    "basis": "Postgraduate fees page, 'Postgraduate, International, full-time fee (2027/28)' GBP 19,000 course list (course named)"
+   },
+   {
+    "program_id": 50971,
+    "fee": 19000,
+    "basis": "Postgraduate fees page, 'Postgraduate, International, full-time fee (2027/28)' GBP 19,000 course list (course named)"
+   },
+   {
+    "program_id": 50977,
+    "fee": 19000,
+    "basis": "Postgraduate fees page, 'Postgraduate, International, full-time fee (2027/28)' GBP 19,000 course list (course named)"
+   },
+   {
+    "program_id": 50981,
+    "fee": 19000,
+    "basis": "Postgraduate fees page, 'Postgraduate, International, full-time fee (2027/28)' GBP 19,000 course list (course named)"
+   },
+   {
+    "program_id": 50983,
+    "fee": 19000,
+    "basis": "Postgraduate fees page, 'Postgraduate, International, full-time fee (2027/28)' GBP 19,000 course list (course named)"
+   },
+   {
+    "program_id": 50984,
+    "fee": 19000,
+    "basis": "Postgraduate fees page, 'Postgraduate, International, full-time fee (2027/28)' GBP 19,000 course list (course named)"
+   },
+   {
+    "program_id": 50986,
+    "fee": 19000,
+    "basis": "Postgraduate fees page, 'Postgraduate, International, full-time fee (2027/28)' GBP 19,000 course list (course named)"
+   },
+   {
+    "program_id": 50989,
+    "fee": 19000,
+    "basis": "Postgraduate fees page, 'Postgraduate, International, full-time fee (2027/28)' GBP 19,000 course list (course named)"
+   },
+   {
+    "program_id": 50990,
+    "fee": 19000,
+    "basis": "Postgraduate fees page, 'Postgraduate, International, full-time fee (2027/28)' GBP 19,000 course list (course named)"
+   },
+   {
+    "program_id": 50991,
+    "fee": 19000,
+    "basis": "Postgraduate fees page, 'Postgraduate, International, full-time fee (2027/28)' GBP 19,000 course list (course named)"
+   },
+   {
+    "program_id": 50970,
+    "fee": 18000,
+    "basis": "Postgraduate fees page, 'Postgraduate, International, full-time fee (2026/27)' GBP 18,000 course list names MA Public Relations (not in the 2027/28 list)"
+   },
+   {
+    "program_id": 50987,
+    "fee": 18000,
+    "basis": "Postgraduate fees page, 'Postgraduate, International, full-time fee (2026/27)' GBP 18,000 course list names MSc Public Health (2027/28 list names 'MSc Public Health (Health Inequalities)' at GBP 19,000)"
+   }
+  ],
+  "source_url": "https://www.sunderland.ac.uk/postgraduate-fees",
+  "basis_note": "international full-time postgraduate fee per year from the official postgraduate fees table (course lists per fee band); 2027/28, except MA Public Relations and MSc Public Health which use the 2026/27 figure",
+  "unassigned_reason": "",
+  "confidence": "high"
+ }
+]

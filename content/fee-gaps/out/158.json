@@ -1,0 +1,58 @@
+[
+ {
+  "id": 158,
+  "year": "2026/27",
+  "currency": "CAD",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 56270,
+    "fee": 42210,
+    "basis": "Business Management (Ted Rogers) major per https://www.torontomu.ca/programs/undergraduate/business-management/ ; TMU 2026-27 Business Management International FT fee schedule (linked from https://www.torontomu.ca/current-students/tuition-fees/undergraduate/): Year 1 tuition CAD 21,105 per term at the full-time 5.00-7.00 unit rate x 2 terms (Fall 2026, Winter 2027) = 42,210, tuition only (with ancillaries/insurance ~44,485; international page TRSM range 44,476-44,532 incl. ancillary fees)"
+   },
+   {
+    "program_id": 56272,
+    "fee": 42210,
+    "basis": "Business Management (Ted Rogers) major per https://www.torontomu.ca/programs/undergraduate/business-management/ ; TMU 2026-27 Business Management International FT fee schedule (linked from https://www.torontomu.ca/current-students/tuition-fees/undergraduate/): Year 1 tuition CAD 21,105 per term at the full-time 5.00-7.00 unit rate x 2 terms (Fall 2026, Winter 2027) = 42,210, tuition only (with ancillaries/insurance ~44,485; international page TRSM range 44,476-44,532 incl. ancillary fees)"
+   },
+   {
+    "program_id": 56273,
+    "fee": 42210,
+    "basis": "Business Management (Ted Rogers) major per https://www.torontomu.ca/programs/undergraduate/business-management/ ; TMU 2026-27 Business Management International FT fee schedule (linked from https://www.torontomu.ca/current-students/tuition-fees/undergraduate/): Year 1 tuition CAD 21,105 per term at the full-time 5.00-7.00 unit rate x 2 terms (Fall 2026, Winter 2027) = 42,210, tuition only (with ancillaries/insurance ~44,485; international page TRSM range 44,476-44,532 incl. ancillary fees)"
+   },
+   {
+    "program_id": 56274,
+    "fee": 42210,
+    "basis": "Business Management (Ted Rogers) major per https://www.torontomu.ca/programs/undergraduate/business-management/ ; TMU 2026-27 Business Management International FT fee schedule (linked from https://www.torontomu.ca/current-students/tuition-fees/undergraduate/): Year 1 tuition CAD 21,105 per term at the full-time 5.00-7.00 unit rate x 2 terms (Fall 2026, Winter 2027) = 42,210, tuition only (with ancillaries/insurance ~44,485; international page TRSM range 44,476-44,532 incl. ancillary fees)"
+   },
+   {
+    "program_id": 56276,
+    "fee": 42210,
+    "basis": "Business Management (Ted Rogers) major per https://www.torontomu.ca/programs/undergraduate/business-management/ ; TMU 2026-27 Business Management International FT fee schedule (linked from https://www.torontomu.ca/current-students/tuition-fees/undergraduate/): Year 1 tuition CAD 21,105 per term at the full-time 5.00-7.00 unit rate x 2 terms (Fall 2026, Winter 2027) = 42,210, tuition only (with ancillaries/insurance ~44,485; international page TRSM range 44,476-44,532 incl. ancillary fees)"
+   },
+   {
+    "program_id": 56275,
+    "fee": 42210,
+    "basis": "Business Management (Ted Rogers) major per https://www.torontomu.ca/programs/undergraduate/business-management/ ; TMU 2026-27 Business Management International FT fee schedule (linked from https://www.torontomu.ca/current-students/tuition-fees/undergraduate/): Year 1 tuition CAD 21,105 per term at the full-time 5.00-7.00 unit rate x 2 terms (Fall 2026, Winter 2027) = 42,210, tuition only (with ancillaries/insurance ~44,485; international page TRSM range 44,476-44,532 incl. ancillary fees)"
+   },
+   {
+    "program_id": 56277,
+    "fee": 42210,
+    "basis": "Business Management (Ted Rogers) major per https://www.torontomu.ca/programs/undergraduate/business-management/ ; TMU 2026-27 Business Management International FT fee schedule (linked from https://www.torontomu.ca/current-students/tuition-fees/undergraduate/): Year 1 tuition CAD 21,105 per term at the full-time 5.00-7.00 unit rate x 2 terms (Fall 2026, Winter 2027) = 42,210, tuition only (with ancillaries/insurance ~44,485; international page TRSM range 44,476-44,532 incl. ancillary fees)"
+   },
+   {
+    "program_id": 56278,
+    "fee": 42210,
+    "basis": "Business Management (Ted Rogers) major per https://www.torontomu.ca/programs/undergraduate/business-management/ ; TMU 2026-27 Business Management International FT fee schedule (linked from https://www.torontomu.ca/current-students/tuition-fees/undergraduate/): Year 1 tuition CAD 21,105 per term at the full-time 5.00-7.00 unit rate x 2 terms (Fall 2026, Winter 2027) = 42,210, tuition only (with ancillaries/insurance ~44,485; international page TRSM range 44,476-44,532 incl. ancillary fees)"
+   }
+  ],
+  "source_url": "https://www.torontomu.ca/current-students/tuition-fees/undergraduate/",
+  "basis_note": "international full-time Year 1 tuition, Fall + Winter terms at the flat 5-7 unit rate, Business Management (BComm) 2026-27; excludes ancillary fees and health insurance",
+  "unassigned_reason": "",
+  "confidence": "medium"
+ }
+]

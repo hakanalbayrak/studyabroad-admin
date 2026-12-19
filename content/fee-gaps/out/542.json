@@ -1,0 +1,17 @@
+[
+ {
+  "id": 542,
+  "year": "2026/27",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [],
+  "source_url": "https://www.excelia-group.com/student-services/international-students/apply/cost-studying",
+  "basis_note": "",
+  "unassigned_reason": "Rechecked 2026-2027 fee page: MSc Tourism and Event Management and the tourism product/design MSc are listed as '100% Work-Study' with no tuition amount (employer-funded); the International Event/Hotel Management MSc fee does not apply.",
+  "confidence": "low"
+ }
+]

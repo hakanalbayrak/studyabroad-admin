@@ -1,0 +1,33 @@
+[
+ {
+  "id": 599,
+  "year": "2026/27",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 58607,
+    "fee": 24830,
+    "basis": "VU 2026 Instellingscollegeld Master EN PDF (2026-2027, non-EEA): M Theology & Religious Studies (60 EC) EUR 24,830; vu.nl master page: one-year programme with track Exploring a Discipline"
+   },
+   {
+    "program_id": 58620,
+    "fee": 24830,
+    "basis": "VU 2026 Instellingscollegeld Master EN PDF (2026-2027, non-EEA): M Theology & Religious Studies (60 EC) EUR 24,830; vu.nl master page: one-year programme with track Peace, Trauma and Religion"
+   },
+   {
+    "program_id": 57376,
+    "fee": 17480,
+    "basis": "VU 2026 Instellingscollegeld Master EN PDF (2026-2027, non-EEA): M Philosophy EUR 17,480; vu.nl/en/education/master/philosophy lists Ethics, Economics, and Policy (EEP) as a track of the MA Philosophy"
+   }
+  ],
+  "source_url": "https://vu.nl/en/education/more-about/tuition-fee-rates-masters",
+  "basis_note": "VU Amsterdam institutional tuition fee 2026-2027 for non-EEA students, per year (official fee PDF)",
+  "unassigned_reason": "Applied Linguistics, Football Behaviour Management, Language and Media, Creative Technology and Mechanical Engineering bachelors are not in the VU bachelor fee PDF; Biophysics in Sport, High Performance Coaching, Rehabilitation and Sport Psychology do not match the current Human Movement Sciences specialisations (60 EC EUR 34,440 vs research 120 EC EUR 24,150), so the fee line cannot be confirmed.",
+  "confidence": "medium"
+ }
+]

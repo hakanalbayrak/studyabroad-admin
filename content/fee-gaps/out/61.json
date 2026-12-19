@@ -1,0 +1,17 @@
+[
+ {
+  "id": 61,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [],
+  "source_url": "https://www.gold.ac.uk/media/docs/students/pg-fees-2027-28.pdf",
+  "basis_note": "no fee assigned",
+  "unassigned_reason": "MA Migration and Mobility is not listed in the Goldsmiths postgraduate fee schedules for 2026-27 or 2027-28 and has no course page (404); likely discontinued.",
+  "confidence": "low"
+ }
+]

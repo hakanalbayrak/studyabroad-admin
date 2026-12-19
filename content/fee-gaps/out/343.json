@@ -1,0 +1,38 @@
+[
+ {
+  "id": 343,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 44441,
+    "fee": 31500,
+    "basis": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-evolutionary-biology/ (variant 'With Professional Placement' on same page; international 2027 entry GBP 31,500 per year; placement year itself charged at 20% of the maximum fee)"
+   },
+   {
+    "program_id": 44442,
+    "fee": 31500,
+    "basis": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-evolutionary-biology/ (variant 'With Study Abroad' on same page; international 2027 entry GBP 31,500 per year; year abroad charged at 15% of the maximum fee)"
+   },
+   {
+    "program_id": 44461,
+    "fee": 31500,
+    "basis": "https://www.exeter.ac.uk/undergraduate-degrees/msci-marine-biology/ (international 2027 entry per year)"
+   },
+   {
+    "program_id": 44478,
+    "fee": 31500,
+    "basis": "https://www.exeter.ac.uk/undergraduate-degrees/msci-zoology/ (international 2027 entry per year)"
+   }
+  ],
+  "source_url": "https://www.exeter.ac.uk/undergraduate-degrees/fees/",
+  "basis_note": "international tuition fee per year for 2027 entry from each course page",
+  "unassigned_reason": "",
+  "confidence": "high"
+ }
+]

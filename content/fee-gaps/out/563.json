@@ -1,0 +1,148 @@
+[
+ {
+  "id": 563,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 51179,
+    "fee": 25700,
+    "basis": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/ai-and-digital-media-production-ma (overseas, 2027 entry, year one)"
+   },
+   {
+    "program_id": 51181,
+    "fee": 25700,
+    "basis": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/ma-creative-cultural-industries (overseas, 2027 entry, year one)"
+   },
+   {
+    "program_id": 51182,
+    "fee": 25700,
+    "basis": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/digital-media-and-society-ma (overseas, 2027 entry, year one)"
+   },
+   {
+    "program_id": 51185,
+    "fee": 25700,
+    "basis": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/international-public-relations-and-communication-ma (overseas, 2027 entry, year one)"
+   },
+   {
+    "program_id": 51186,
+    "fee": 25700,
+    "basis": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/journalism-media-and-communications-ma (overseas, 2027 entry, year one)"
+   },
+   {
+    "program_id": 51187,
+    "fee": 25700,
+    "basis": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/political-communication-ma (overseas, 2027 entry, year one)"
+   },
+   {
+    "program_id": 51189,
+    "fee": 31700,
+    "basis": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/msc-compound-semiconductor-physics (overseas, 2027 entry, year one)"
+   },
+   {
+    "program_id": 51191,
+    "fee": 33950,
+    "basis": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/computing-and-it-management-msc (overseas, 2027 entry, year one)"
+   },
+   {
+    "program_id": 51192,
+    "fee": 33950,
+    "basis": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/computing-And-it-management-with-placement-msc (overseas, 2027 entry, year one); placement year two charged 2,540"
+   },
+   {
+    "program_id": 51193,
+    "fee": 33950,
+    "basis": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/computing-with-placement-msc (overseas, 2027 entry, year one); placement year two charged 2,540"
+   },
+   {
+    "program_id": 51194,
+    "fee": 31700,
+    "basis": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/data-intensive-astrophysics-msc (overseas, 2027 entry, year one)"
+   },
+   {
+    "program_id": 51195,
+    "fee": 31700,
+    "basis": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/data-intensive-physics-msc (overseas, 2027 entry, year one)"
+   },
+   {
+    "program_id": 51196,
+    "fee": 29700,
+    "basis": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/digital-operations-and-logistics-management-msc (overseas, 2027 entry, year one)"
+   },
+   {
+    "program_id": 51197,
+    "fee": 31700,
+    "basis": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/economics-banking-and-finance-msc (overseas, 2027 entry, year one)"
+   },
+   {
+    "program_id": 51200,
+    "fee": 31700,
+    "basis": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/financial-economics-msc (overseas, 2027 entry, year one)"
+   },
+   {
+    "program_id": 51201,
+    "fee": 31700,
+    "basis": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/financial-technology-msc (overseas, 2027 entry, year one)"
+   },
+   {
+    "program_id": 51204,
+    "fee": 23700,
+    "basis": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/maritime-business-and-international-trade-msc (overseas, 2027 entry, year one)"
+   },
+   {
+    "program_id": 51206,
+    "fee": 31700,
+    "basis": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/physics-msc (overseas, 2027 entry, year one)"
+   },
+   {
+    "program_id": 51207,
+    "fee": 29700,
+    "basis": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/project-management-and-entrepreneurship-msc (overseas, 2027 entry, year one)"
+   },
+   {
+    "program_id": 51208,
+    "fee": 27200,
+    "basis": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/social-and-public-policy-msc (overseas, 2027 entry, year one)"
+   },
+   {
+    "program_id": 51209,
+    "fee": 33950,
+    "basis": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/software-engineering (overseas, 2027 entry, year one)"
+   },
+   {
+    "program_id": 51210,
+    "fee": 27200,
+    "basis": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/spatial-planning-and-development-msc (overseas, 2027 entry, year one)"
+   },
+   {
+    "program_id": 51211,
+    "fee": 29700,
+    "basis": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/strategic-entrepreneurship-and-innovation-msc (overseas, 2027 entry, year one)"
+   },
+   {
+    "program_id": 51212,
+    "fee": 27200,
+    "basis": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/sustainability-planning-and-environmental-policy-msc (overseas, 2027 entry, year one)"
+   },
+   {
+    "program_id": 51213,
+    "fee": 29700,
+    "basis": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/sustainable-supply-chain-management-msc (overseas, 2027 entry, year one)"
+   },
+   {
+    "program_id": 51214,
+    "fee": 27200,
+    "basis": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/transport-and-planning-msc (overseas, 2027 entry, year one)"
+   }
+  ],
+  "source_url": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses",
+  "basis_note": "Overseas-status tuition fee (year one) from each course page, 2027 entry",
+  "unassigned_reason": "No current course page for MA Global Heritage (redirects to Modern languages and translation subject page), MA Translation Studies, MSc Environment and Development, MSc International Planning and Development, MSc International Planning and Urban Design; MSc Urban and Regional Economic Development not in course list and its guessed URL returned a bot challenge.",
+  "confidence": "high"
+ }
+]

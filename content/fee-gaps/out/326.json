@@ -1,0 +1,48 @@
+[
+ {
+  "id": 326,
+  "year": "2027/28",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 58250,
+    "fee": 13812,
+    "basis": "https://www.ru.nl/en/education/masters/theology/tuition : 2027-2028 institutional tuition fee non-EEA EUR 13,812"
+   },
+   {
+    "program_id": 58218,
+    "fee": 13812,
+    "basis": "https://www.ru.nl/en/education/masters/theology/tuition : 2027-2028 institutional tuition fee non-EEA EUR 13,812; ru.nl/en/education/masters/history-of-church-and-theology now serves the Theology master page"
+   },
+   {
+    "program_id": 58217,
+    "fee": 13812,
+    "basis": "https://www.ru.nl/en/education/masters/theology/tuition : 2027-2028 institutional tuition fee non-EEA EUR 13,812; ru.nl/en/education/masters/practical-theology now serves the Theology master page"
+   },
+   {
+    "program_id": 58208,
+    "fee": 13812,
+    "basis": "https://www.ru.nl/en/education/masters/theology/tuition : 2027-2028 institutional tuition fee non-EEA EUR 13,812; ru.nl/en/education/masters/systematic-theology now serves the Theology master page"
+   },
+   {
+    "program_id": 58244,
+    "fee": 19555,
+    "basis": "https://www.ru.nl/en/education/masters/medical-data-science/tuition : 2027-2028 institutional tuition fee non-EEA EUR 19,555"
+   },
+   {
+    "program_id": 58238,
+    "fee": 19555,
+    "basis": "https://www.ru.nl/en/education/masters/european-master-in-neurotechnology/tuition : 2027-2028 institutional tuition fee non-EEA EUR 19,555"
+   }
+  ],
+  "source_url": "https://www.ru.nl/en/students/studying/tuition-fees/tuition-fee-amounts",
+  "basis_note": "Radboud institutional tuition fee non-EEA 2027-2028 per programme page (marked subject to change)",
+  "unassigned_reason": "",
+  "confidence": "medium"
+ }
+]

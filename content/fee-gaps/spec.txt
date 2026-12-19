@@ -1,0 +1,21 @@
+TASK (browser session): fill missing ANNUAL INTERNATIONAL tuition fees for the programmes listed in content/fee-gaps/remaining.json (one JSON list of institutions, largest first; each has id, name, country, website, links = official fee pages found earlier, note = what earlier research found (often 'Bands found: ...' with amounts and which subjects/courses each band covers), and programs = the programmes still without a fee: id, level (bachelor|master), name).
+
+FOR EACH INSTITUTION
+1. Read the note first: it usually already lists the official fee bands with year and basis. Re-open the official fee page(s) in links (WebFetch) to confirm band definitions and pick the most recent year (2026/27 or 2027/28). Use the real Chrome browser (Claude in Chrome) for every page: these sites block automated fetchers but open normally in a browser. Where a site shows the international fee only after choosing a country or fee status, choose Turkey / international. Never use third-party fee sites.
+2. Decide how each programme maps to a fee:
+   - one fee for the whole level -> a level default;
+   - subject/faculty bands -> rules: a Python regex (case-insensitive) on the programme NAME, with the band fee. Order rules from most specific to most general. Test your regexes on the programme names with python before writing the output, and check no programme lands in the wrong band.
+   - fees set per course -> open the course pages of the listed programmes (you may use the course-search page) and give explicit per-programme fees; do this for as many programmes as you reasonably can (prioritise the most common subjects); leave the rest.
+3. Annual international (non-EU/overseas; for US public universities the nonresident/international rate) tuition ONLY, excluding living costs and optional fees; include mandatory tuition-like fees only if the official page bundles them. Per-credit or per-term prices: convert to a year only when the official page states the full-time load (e.g. '15 credits per semester, two semesters'); state the calculation in basis. If a master's is shorter or longer than a year and only a total is given, use the total for programmes of 12 months or less, and leave longer ones unless an annual figure is given.
+4. Never guess. A programme you cannot map with confidence stays unassigned.
+
+OUTPUT: for EACH institution write content/fee-gaps/out/<institution id>.json containing a one-element list with this object (one file per institution so progress is saved as you go):
+{"id": <institution id>, "year": "2026/27", "currency": "GBP|USD|EUR|CAD|CHF",
+ "level_default": {"bachelor": <number|null>, "master": <number|null>},
+ "rules": [{"level": "bachelor|master|any", "regex": "<python regex on name>", "fee": <number>, "basis": "<band name / why>"}],
+ "explicit": [{"program_id": <id>, "fee": <number>, "basis": "<course page>"}],
+ "source_url": "<main official fee page>", "basis_note": "<short: what the fees are, e.g. 'international undergraduate fee 2026/27, per year'>",
+ "unassigned_reason": "<why some programmes stay without a fee, if any>", "confidence": "high|medium|low"}
+Precedence when applied: explicit > first matching rule > level_default. Use level_default ONLY when the fee really is the same for every programme of that level (or the official page gives a 'standard' fee that applies unless a programme is listed as an exception, with the exceptions as rules).
+Use single quotes inside text values; regexes must be valid Python (escape backslashes for JSON). Validate each file with python (json.load and re.compile every regex). Commit the out/ files every few institutions and push to the branch claude/check-system-availability-WOEF3. Do NOT change the database or the website; a cloud session applies the files.
+At the end, write content/fee-gaps/out/SUMMARY.md with one line per institution: id, name, programmes filled / total, confidence, and what blocked the rest.

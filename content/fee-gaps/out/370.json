@@ -1,0 +1,358 @@
+[
+ {
+  "id": 370,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 51226,
+    "fee": 30000,
+    "basis": "https://www.durham.ac.uk/study/courses/ancient-history-v110/"
+   },
+   {
+    "program_id": 51228,
+    "fee": 30500,
+    "basis": "https://www.durham.ac.uk/study/courses/ancient-history-and-archaeology-vf14/"
+   },
+   {
+    "program_id": 51229,
+    "fee": 30000,
+    "basis": "https://www.durham.ac.uk/study/courses/ancient-medieval-and-modern-history-v101/"
+   },
+   {
+    "program_id": 51227,
+    "fee": 29500,
+    "basis": "https://www.durham.ac.uk/study/courses/anthropology-l602/"
+   },
+   {
+    "program_id": 51231,
+    "fee": 29500,
+    "basis": "https://www.durham.ac.uk/study/courses/anthropology-and-sociology-ll36/"
+   },
+   {
+    "program_id": 51230,
+    "fee": 30500,
+    "basis": "https://www.durham.ac.uk/study/courses/archaeology-f400/"
+   },
+   {
+    "program_id": 51232,
+    "fee": 30500,
+    "basis": "https://www.durham.ac.uk/study/courses/archaeology-and-ancient-civilisations-vq48/"
+   },
+   {
+    "program_id": 51235,
+    "fee": 32500,
+    "basis": "https://www.durham.ac.uk/business/courses/business-and-management-n201/"
+   },
+   {
+    "program_id": 51236,
+    "fee": 30000,
+    "basis": "https://www.durham.ac.uk/study/courses/classical-civilisation-q820/"
+   },
+   {
+    "program_id": 51233,
+    "fee": 30000,
+    "basis": "https://www.durham.ac.uk/study/courses/classics-q801/"
+   },
+   {
+    "program_id": 51234,
+    "fee": 29500,
+    "basis": "https://www.durham.ac.uk/study/courses/combined-honours-in-social-sciences-lmv0/"
+   },
+   {
+    "program_id": 51237,
+    "fee": 29500,
+    "basis": "https://www.durham.ac.uk/study/courses/criminology-l370/"
+   },
+   {
+    "program_id": 51238,
+    "fee": 28000,
+    "basis": "https://www.durham.ac.uk/study/courses/education-studies-x305/"
+   },
+   {
+    "program_id": 51242,
+    "fee": 28000,
+    "basis": "https://www.durham.ac.uk/study/courses/education-studies---geography-x1f8/"
+   },
+   {
+    "program_id": 51240,
+    "fee": 28000,
+    "basis": "https://www.durham.ac.uk/study/courses/education-studies---psychology-x1c8/"
+   },
+   {
+    "program_id": 51243,
+    "fee": 28000,
+    "basis": "https://www.durham.ac.uk/study/courses/education-studies---sociology-xl33/"
+   },
+   {
+    "program_id": 51241,
+    "fee": 30000,
+    "basis": "https://www.durham.ac.uk/study/courses/english-literature-and-history-qv21/"
+   },
+   {
+    "program_id": 51244,
+    "fee": 30000,
+    "basis": "https://www.durham.ac.uk/study/courses/english-literature-and-philosophy-qv35/"
+   },
+   {
+    "program_id": 51248,
+    "fee": 30500,
+    "basis": "https://www.durham.ac.uk/study/courses/historical-archaeology-f411/"
+   },
+   {
+    "program_id": 51247,
+    "fee": 30000,
+    "basis": "https://www.durham.ac.uk/study/courses/liberal-arts-la01/"
+   },
+   {
+    "program_id": 51254,
+    "fee": 30000,
+    "basis": "https://www.durham.ac.uk/study/courses/philosophy-and-politics-lv25/"
+   },
+   {
+    "program_id": 51255,
+    "fee": 30000,
+    "basis": "https://www.durham.ac.uk/study/courses/philosophy-and-psychology-cv85/"
+   },
+   {
+    "program_id": 51256,
+    "fee": 30000,
+    "basis": "https://www.durham.ac.uk/study/courses/philosophy-and-theology-vv56/"
+   },
+   {
+    "program_id": 51253,
+    "fee": 29500,
+    "basis": "https://www.durham.ac.uk/study/courses/politics-and-international-relations-l253/"
+   },
+   {
+    "program_id": 51258,
+    "fee": 30000,
+    "basis": "https://www.durham.ac.uk/study/courses/religion-society-and-culture-v617/"
+   },
+   {
+    "program_id": 51259,
+    "fee": 32500,
+    "basis": "https://www.durham.ac.uk/study/courses/sport-exercise-and-physical-activity-c603/"
+   },
+   {
+    "program_id": 51261,
+    "fee": 30000,
+    "basis": "https://www.durham.ac.uk/study/courses/theology-and-religion-v614/"
+   },
+   {
+    "program_id": 51260,
+    "fee": 30000,
+    "basis": "https://www.durham.ac.uk/study/courses/visual-arts-and-film-va01/"
+   },
+   {
+    "program_id": 51262,
+    "fee": 36000,
+    "basis": "https://www.durham.ac.uk/study/courses/engineering-civil-h214/"
+   },
+   {
+    "program_id": 51263,
+    "fee": 36000,
+    "basis": "https://www.durham.ac.uk/study/courses/engineering-electrical-h514/"
+   },
+   {
+    "program_id": 51265,
+    "fee": 36000,
+    "basis": "https://www.durham.ac.uk/study/courses/engineering-mechanical-h314/"
+   },
+   {
+    "program_id": 51264,
+    "fee": 32500,
+    "basis": "https://www.durham.ac.uk/business/courses/accounting-n408/"
+   },
+   {
+    "program_id": 51268,
+    "fee": 32500,
+    "basis": "https://www.durham.ac.uk/business/courses/accounting-and-finance-nn43/"
+   },
+   {
+    "program_id": 51269,
+    "fee": 29500,
+    "basis": "https://www.durham.ac.uk/study/courses/anthropology-l601/"
+   },
+   {
+    "program_id": 51270,
+    "fee": 30500,
+    "basis": "https://www.durham.ac.uk/study/courses/archaeology-f402/"
+   },
+   {
+    "program_id": 51271,
+    "fee": 36000,
+    "basis": "https://www.durham.ac.uk/study/courses/biochemistry-c702/"
+   },
+   {
+    "program_id": 51272,
+    "fee": 36000,
+    "basis": "https://www.durham.ac.uk/study/courses/biological-sciences-c103/"
+   },
+   {
+    "program_id": 51276,
+    "fee": 36000,
+    "basis": "https://www.durham.ac.uk/study/courses/climate-science-f645/"
+   },
+   {
+    "program_id": 51278,
+    "fee": 35000,
+    "basis": "https://www.durham.ac.uk/study/courses/computer-science-and-mathematics-g411/"
+   },
+   {
+    "program_id": 51279,
+    "fee": 32500,
+    "basis": "https://www.durham.ac.uk/business/courses/economics-l100/"
+   },
+   {
+    "program_id": 51280,
+    "fee": 32500,
+    "basis": "https://www.durham.ac.uk/study/courses/economics-and-mathematics-l125/"
+   },
+   {
+    "program_id": 51283,
+    "fee": 36000,
+    "basis": "https://www.durham.ac.uk/study/courses/environmental-geoscience-f630/"
+   },
+   {
+    "program_id": 51282,
+    "fee": 32500,
+    "basis": "https://www.durham.ac.uk/business/courses/finance-2c77/"
+   },
+   {
+    "program_id": 51284,
+    "fee": 33000,
+    "basis": "https://www.durham.ac.uk/study/courses/geography-f800/"
+   },
+   {
+    "program_id": 51285,
+    "fee": 36000,
+    "basis": "https://www.durham.ac.uk/study/courses/geology-f600/"
+   },
+   {
+    "program_id": 51286,
+    "fee": 36000,
+    "basis": "https://www.durham.ac.uk/study/courses/geophysics-f665/"
+   },
+   {
+    "program_id": 51287,
+    "fee": 36000,
+    "basis": "https://www.durham.ac.uk/study/courses/geoscience-f643/"
+   },
+   {
+    "program_id": 51288,
+    "fee": 29500,
+    "basis": "https://www.durham.ac.uk/study/courses/health-and-human-sciences-b991/"
+   },
+   {
+    "program_id": 51289,
+    "fee": 32500,
+    "basis": "https://www.durham.ac.uk/business/courses/marketing-and-management-n513/"
+   },
+   {
+    "program_id": 51292,
+    "fee": 32500,
+    "basis": "https://www.durham.ac.uk/study/courses/mathematics-and-statistics-g111/"
+   },
+   {
+    "program_id": 51293,
+    "fee": 36000,
+    "basis": "https://www.durham.ac.uk/study/courses/natural-sciences-cfg0/"
+   },
+   {
+    "program_id": 51294,
+    "fee": 36000,
+    "basis": "https://www.durham.ac.uk/study/courses/natural-sciences-cfg0/"
+   },
+   {
+    "program_id": 51295,
+    "fee": 36000,
+    "basis": "https://www.durham.ac.uk/study/courses/natural-sciences-cfg0/"
+   },
+   {
+    "program_id": 51296,
+    "fee": 36000,
+    "basis": "https://www.durham.ac.uk/study/courses/natural-sciences-cfg0/"
+   },
+   {
+    "program_id": 51297,
+    "fee": 36000,
+    "basis": "https://www.durham.ac.uk/study/courses/natural-sciences-cfg0/"
+   },
+   {
+    "program_id": 51298,
+    "fee": 36000,
+    "basis": "https://www.durham.ac.uk/study/courses/natural-sciences-cfg0/"
+   },
+   {
+    "program_id": 51299,
+    "fee": 36000,
+    "basis": "https://www.durham.ac.uk/study/courses/natural-sciences-cfg0/"
+   },
+   {
+    "program_id": 51300,
+    "fee": 36000,
+    "basis": "https://www.durham.ac.uk/study/courses/natural-sciences-cfg0/"
+   },
+   {
+    "program_id": 51303,
+    "fee": 36000,
+    "basis": "https://www.durham.ac.uk/study/courses/psychological-and-behavioural-science-c807/"
+   },
+   {
+    "program_id": 51305,
+    "fee": 36000,
+    "basis": "https://www.durham.ac.uk/study/courses/psychology-and-anthropology-cl86/"
+   },
+   {
+    "program_id": 51306,
+    "fee": 32500,
+    "basis": "https://www.durham.ac.uk/study/courses/sport-and-exercise-sciences-c606/"
+   },
+   {
+    "program_id": 40635,
+    "fee": 32500,
+    "basis": "https://www.durham.ac.uk/business/courses/economics-and-politics-ll12/"
+   },
+   {
+    "program_id": 40642,
+    "fee": 32500,
+    "basis": "https://www.durham.ac.uk/business/courses/economics-with-management-l133/"
+   },
+   {
+    "program_id": 40637,
+    "fee": 32500,
+    "basis": "https://www.durham.ac.uk/business/courses/economics-with-management-with-placement-year-l134/"
+   },
+   {
+    "program_id": 40640,
+    "fee": 32500,
+    "basis": "https://www.durham.ac.uk/business/courses/economics-with-management-with-study-abroad-l135/"
+   },
+   {
+    "program_id": 40645,
+    "fee": 32500,
+    "basis": "https://www.durham.ac.uk/business/courses/economics-with-placement-year-l131/"
+   },
+   {
+    "program_id": 51307,
+    "fee": 31000,
+    "basis": "https://www.durham.ac.uk/study/courses/law-m101/"
+   },
+   {
+    "program_id": 40632,
+    "fee": 32500,
+    "basis": "https://www.durham.ac.uk/business/courses/philosophy-politics-and-economics-vl52/"
+   }
+  ],
+  "source_url": "https://www.durham.ac.uk/study/courses/",
+  "basis_note": "international (full-time) tuition fee per year from each Durham course page, September 2027 entry",
+  "unassigned_reason": "Not found as a course page with these names: BA Geography (no BA page reachable), BS Anthropology and Archaeology (degree type unclear), BSc Biology and Chemistry, BSc Biology and Psychology, BSc Mathematics and Philosophy, BSc Philosophy and Physics, BSc Economics and Politics (only a BA exists). Natural Sciences pathway programmes take the single Natural Sciences BSc (CFG0) fee shown on its page.",
+  "confidence": "medium"
+ }
+]

@@ -1,0 +1,88 @@
+[
+ {
+  "id": 558,
+  "year": "2027/28",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 58434,
+    "fee": 25900,
+    "basis": "UvA tuition-fees page, 2027-28 institutional fee for non-EEA students: Faculty of Humanities, Master's (one year) EUR 25,900"
+   },
+   {
+    "program_id": 58443,
+    "fee": 25900,
+    "basis": "UvA tuition-fees page, 2027-28 institutional fee for non-EEA students: Faculty of Humanities, Master's (one year) EUR 25,900"
+   },
+   {
+    "program_id": 58417,
+    "fee": 25900,
+    "basis": "UvA tuition-fees page, 2027-28 institutional fee for non-EEA students: Faculty of Humanities, Master's (one year) EUR 25,900"
+   },
+   {
+    "program_id": 58446,
+    "fee": 25900,
+    "basis": "UvA tuition-fees page, 2027-28 institutional fee for non-EEA students: Faculty of Humanities, Master's (one year) EUR 25,900"
+   },
+   {
+    "program_id": 58450,
+    "fee": 25900,
+    "basis": "UvA tuition-fees page, 2027-28 institutional fee for non-EEA students: Faculty of Humanities, Master's (one year) EUR 25,900"
+   },
+   {
+    "program_id": 58451,
+    "fee": 25900,
+    "basis": "UvA tuition-fees page, 2027-28 institutional fee for non-EEA students: Faculty of Humanities, Master's (one year) EUR 25,900"
+   },
+   {
+    "program_id": 58453,
+    "fee": 25900,
+    "basis": "UvA tuition-fees page, 2027-28 institutional fee for non-EEA students: Faculty of Humanities, Master's (one year) EUR 25,900"
+   },
+   {
+    "program_id": 58439,
+    "fee": 24970,
+    "basis": "UvA tuition-fees page, 2027-28 institutional fee for non-EEA students: Faculty of Science, Master's Computer Science (joint degree with VU) EUR 24,970"
+   },
+   {
+    "program_id": 58435,
+    "fee": 24970,
+    "basis": "UvA tuition-fees page, 2027-28 institutional fee for non-EEA students: Faculty of Science, Master's Bioinformatics and Systems Biology (joint degree) EUR 24,970"
+   },
+   {
+    "program_id": 58438,
+    "fee": 24500,
+    "basis": "UvA tuition-fees page, 2027-28 institutional fee for non-EEA students: Faculty of Economics and Business, Master's (Amsterdam Business School) EUR 24,500; BITM is a 12-month ABS master"
+   },
+   {
+    "program_id": 50301,
+    "fee": 24500,
+    "basis": "UvA tuition-fees page, 2027-28 institutional fee for non-EEA students: Faculty of Economics and Business one-year master EUR 24,500 (same for ASE and ABS non-Finance); DSBA is a 12-month FEB master"
+   },
+   {
+    "program_id": 58402,
+    "fee": 26000,
+    "basis": "UvA tuition-fees page, 2027-28 institutional fee for non-EEA students: Faculty of Science, Master's (two years) EUR 26,000; Biomedical Sciences is a two-year Faculty of Science master"
+   },
+   {
+    "program_id": 58458,
+    "fee": 26000,
+    "basis": "UvA tuition-fees page, 2027-28 institutional fee for non-EEA students: Faculty of Science, Master's (two years) EUR 26,000; BCS research master (IIS, 2 years) tuition page refers to Faculty of Science"
+   },
+   {
+    "program_id": 58428,
+    "fee": 26000,
+    "basis": "UvA tuition-fees page, 2027-28 institutional fee for non-EEA students: Faculty of Science, Master's (two years) EUR 26,000; CS&P is 120 EC / 24 months (IIS), tuition page refers to Faculty of Science"
+   }
+  ],
+  "source_url": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees/tuition-fees.html",
+  "basis_note": "UvA institutional fee for non-EEA students 2027-28, per year, by faculty (official tuition-fees page); resolves the 25,900/26,000 Annex 1 conflict: Humanities one-year masters EUR 25,900",
+  "unassigned_reason": "Erasmus Mundus Journalism, Media and Globalisation is a joint Erasmus Mundus degree with its own consortium fee, not on the UvA table.",
+  "confidence": "medium"
+ }
+]

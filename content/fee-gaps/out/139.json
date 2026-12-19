@@ -1,0 +1,48 @@
+[
+ {
+  "id": 139,
+  "year": "2026/27",
+  "currency": "USD",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [
+   {
+    "level": "master",
+    "regex": "^MBA Business Administration",
+    "fee": 17100,
+    "basis": "Fixed-price MBA (all residency statuses) $950/credit x 18 (international students must take minimum 9 credits per semester, fall + spring)"
+   },
+   {
+    "level": "master",
+    "regex": "^M\\.S\\. (Business Analytics and Artificial Intelligence|Digital Marketing Analytics|Human Resource Analytics)|^M\\.B\\.A\\. Dual Degree: Business Analytics|^Dual Degree Program- Master of Public Health/Master of Business",
+    "fee": 15750,
+    "basis": "Fixed-price programme $875/credit x 18 (international minimum 9 credits per semester, fall + spring)"
+   },
+   {
+    "level": "master",
+    "regex": "^M\\.M\\. Performance|^Performance: Jazz Studies",
+    "fee": 17316,
+    "basis": "Fixed-price MM in Performance $962/credit x 18 (international minimum 9 credits per semester, fall + spring)"
+   },
+   {
+    "level": "master",
+    "regex": "^MSW ",
+    "fee": 13500,
+    "basis": "Fixed-price MSW $750/credit x 18 (international minimum 9 credits per semester, fall + spring)"
+   },
+   {
+    "level": "master",
+    "regex": "^(M\\.A\\.|M\\.S\\.|M\\.P\\.H\\.) ",
+    "fee": 19386,
+    "basis": "General master's international (F1/J1) tuition $1,077/credit x 18 (official page: international students are required to take a minimum of 9 credits per semester; fall + spring); mandatory fees $37.02/credit excluded"
+   }
+  ],
+  "explicit": [],
+  "source_url": "https://www.montclair.edu/admissions-aid/tuition-and-fees/graduate-student-costs",
+  "basis_note": "2026-27 graduate per-credit tuition annualised at 18 credits (official statement on the graduate costs page: 'International students are required to take a minimum of 9 credits per semester'); fixed-price programmes use their stated per-credit rate (same for all residency statuses)",
+  "unassigned_reason": "MBA/MS Nutrition and Food Science dual degree has no listed rate (not in fixed-price table; mix of general and MBA rates)",
+  "confidence": "medium"
+ }
+]

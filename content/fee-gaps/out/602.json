@@ -1,0 +1,17 @@
+[
+ {
+  "id": 602,
+  "year": "2026/27",
+  "currency": "EUR",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [],
+  "source_url": "https://www.ugent.be/ps/en/degree-students/tuition_fee_non_eea",
+  "basis_note": "UGent non-EEA tuition 2026-27 (tariff B, EUR 7,079.40 for 60 credits) applies to regular masters only",
+  "unassigned_reason": "UGent's non-EEA fee PDF (2026-27) states that International Joint Master Degrees have their own tuition fee and refers to the joint-master page, which gives no amounts; the UGent study guide pages for these programmes show no fee either. Fees are only on the consortium websites (not UGent domain).",
+  "confidence": "low"
+ }
+]

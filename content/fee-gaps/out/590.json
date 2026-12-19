@@ -1,0 +1,33 @@
+[
+ {
+  "id": 590,
+  "year": "2026/27",
+  "currency": "CAD",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 56752,
+    "fee": 36624,
+    "basis": "Financial Mathematics and Analytics (Honours BA): 2026/27 international tuition for two terms (fall+winter, full course load of 2.5 credits per term): CAD 36,624 applies to Arts, Human and Social Sciences, Liberal Arts, MLUC, Music, Social Work and all Science programmes other than Computer Science/Data Science; programme is not Business, Economics, CS or DS"
+   },
+   {
+    "program_id": 56760,
+    "fee": 36624,
+    "basis": "Science (Honours BSc) and LLB (Sussex) stream, Laurier Science years: 2026/27 international tuition for two terms (fall+winter, full course load of 2.5 credits per term): CAD 36,624 applies to Arts, Human and Social Sciences, Liberal Arts, MLUC, Music, Social Work and all Science programmes other than Computer Science/Data Science; programme is not Business, Economics, CS or DS"
+   },
+   {
+    "program_id": 56761,
+    "fee": 36624,
+    "basis": "User Experience Design (BDes): 2026/27 international tuition for two terms (fall+winter, full course load of 2.5 credits per term): CAD 36,624 applies to Arts, Human and Social Sciences, Liberal Arts, MLUC, Music, Social Work and all Science programmes other than Computer Science/Data Science; programme is not Business, Economics, CS or DS"
+   }
+  ],
+  "source_url": "https://www.wlu.ca/future-students/undergraduate/applicants/international/tuition-and-finances.html",
+  "basis_note": "international undergraduate tuition for two terms (one academic year, full course load), 2026/27, by faculty band",
+  "unassigned_reason": "Computer Science and Psychology (Honours BSc) could fall in the Computer Science band (CAD 39,470) or the other-Science band (CAD 36,624); not stated.",
+  "confidence": "medium"
+ }
+]

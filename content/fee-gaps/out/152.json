@@ -1,0 +1,63 @@
+[
+ {
+  "id": 152,
+  "year": "2027/28",
+  "currency": "GBP",
+  "level_default": {
+   "bachelor": null,
+   "master": null
+  },
+  "rules": [],
+  "explicit": [
+   {
+    "program_id": 54524,
+    "fee": 28000,
+    "basis": "https://www.liverpool.ac.uk/courses/communication-and-media-with-game-design-studies-ba-hons-2 (international, full-time per year, 2027/28)"
+   },
+   {
+    "program_id": 54652,
+    "fee": 31000,
+    "basis": "https://www.liverpool.ac.uk/courses/advanced-architecture-* (all four MA Advanced Architecture pathways: international full-time per year 31,000, 2027/28)"
+   },
+   {
+    "program_id": 54680,
+    "fee": 34000,
+    "basis": "https://www.liverpool.ac.uk/courses/biomedical-engineering-with-management-healthcare-msc-eng (2027/28)"
+   },
+   {
+    "program_id": 54678,
+    "fee": 34000,
+    "basis": "https://www.liverpool.ac.uk/courses/biomedical-engineering-msc-eng (current Biomedical Engineering MSc(Eng); every Biomedical Engineering MSc(Eng) variant is 34,000, 2027/28)"
+   },
+   {
+    "program_id": 54679,
+    "fee": 34000,
+    "basis": "https://www.liverpool.ac.uk/courses/biomedical-engineering-with-management-healthcare-msc-eng (only current Biomedical Engineering with Management MSc(Eng); 34,000 as for all variants, 2027/28)"
+   },
+   {
+    "program_id": 54682,
+    "fee": 34000,
+    "basis": "https://www.liverpool.ac.uk/courses/mechanical-engineering-with-management-msc-eng (2027/28)"
+   },
+   {
+    "program_id": 54707,
+    "fee": 32000,
+    "basis": "https://www.liverpool.ac.uk/courses/digital-chemistry-msc (2027/28)"
+   },
+   {
+    "program_id": 54711,
+    "fee": 31000,
+    "basis": "https://www.liverpool.ac.uk/courses/entrepreneurship-and-innovation-management-msc (page: Entrepreneurship and Innovation MSc, 2027/28)"
+   },
+   {
+    "program_id": 54719,
+    "fee": 31000,
+    "basis": "https://www.liverpool.ac.uk/courses/human-resource-management-msc (page: Human Resource Management and Strategic Organisation MSc, 2027/28)"
+   }
+  ],
+  "source_url": "https://www.liverpool.ac.uk/study/fees-and-funding/tuition-fees/",
+  "basis_note": "International full-time fee per year from each course page, academic year 2027/28",
+  "unassigned_reason": "Honours Select 50:50 combined degrees (13) have no course page or combination fee (combined-degrees pages list no fees); BA Design Studies, MA English Language, MA Global Media and Politics, MA Music Management, MSc Advanced Bioscience Techniques and Research Facility Management have no current course page (404); BSc Archaeology URL redirects to Archaeological Science BSc (different title), not mapped.",
+  "confidence": "medium"
+ }
+]
